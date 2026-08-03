@@ -1733,7 +1733,7 @@
     <item suffix="friendhudtipandroid">Собирай награды и уродуй строения </item>
     <item suffix="friendinteractiontext_name">{Attacker} уничтожил это здание! Отплати тем же!</item>
     <item suffix="friendpoint">Очко дружбы (FP)</item>
-    <item suffix="friends_addoriginfriends">Добавить друзей из EA</item>
+    <item suffix="friends_addoriginfriends">Добавить друзей из Origin</item>
     <item suffix="friends_facebookingame_sec_sub_title">Друзей не из Facebook нет в игре</item>
     <item suffix="friends_facebookingame_sec_title">Друзей из Facebook нет в игре</item>
     <item suffix="friends_facebookingamelog_sec_sub_title">Зарегистрируйся в Facebook, чтобы увидеть друзей</item>
@@ -1743,8 +1743,8 @@
     <item suffix="friends_neighbours_sec_sub_title">Соседей нет</item>
     <item suffix="friends_neighbours_sec_title">Соседи</item>
     <item suffix="friends_notingame_sec_title">Друзья не в сети</item>
-    <item suffix="friends_originingame_sec_sub_title">Друзей не из EA нет в игре</item>
-    <item suffix="friends_originingame_sec_title">Друзей из EA нет в игре</item>
+    <item suffix="friends_originingame_sec_sub_title">Друзей не из Origin нет в игре</item>
+    <item suffix="friends_originingame_sec_title">Друзей из Origin нет в игре</item>
     <item suffix="friends_originingamelog_sec_sub_title">Войти в учётную запись ЕА для просмотра друзей </item>
     <item suffix="friends_panel_title">Друзья</item>
     <item suffix="friends_reqrec_sec_sub_title">Ни одного запроса на дружбу не получено</item>
@@ -4428,7 +4428,7 @@
     <item suffix="pro_level">Уровень:</item>
     <item suffix="pro_never">Никогда</item>
     <item suffix="pro_nonapplicable">Н/Д</item>
-    <item suffix="pro_originfriends">Друзья из EA:</item>
+    <item suffix="pro_originfriends">Друзья из Origin:</item>
     <item suffix="pro_underhour">Менее часа назад</item>
     <item suffix="pro_unfriendbutton">Разорвать дружбу в Origin</item>
     <item suffix="pro_unfriendtext">Ты точно хочешь удалить {0} из списка друзей из EA?</item>

@@ -1733,7 +1733,7 @@
     <item suffix="friendhudtipandroid">收取奖励，任意破坏建筑</item>
     <item suffix="friendinteractiontext_name">{Attacker}摧毁了该建筑！还以颜色！</item>
     <item suffix="friendpoint">好友积分</item>
-    <item suffix="friends_addoriginfriends">添加EA好友</item>
+    <item suffix="friends_addoriginfriends">添加Origin好友</item>
     <item suffix="friends_facebookingame_sec_sub_title">没有Facebook好友正在进行游戏</item>
     <item suffix="friends_facebookingame_sec_title">没有玩游戏的Facebook好友</item>
     <item suffix="friends_facebookingamelog_sec_sub_title">登录Facebook查看Facebook好友</item>
@@ -1743,9 +1743,9 @@
     <item suffix="friends_neighbours_sec_sub_title">没有邻居</item>
     <item suffix="friends_neighbours_sec_title">邻居</item>
     <item suffix="friends_notingame_sec_title">未在游戏中的好友</item>
-    <item suffix="friends_originingame_sec_sub_title">没有EA好友正在进行游戏</item>
-    <item suffix="friends_originingame_sec_title">没有玩游戏的EA好友</item>
-    <item suffix="friends_originingamelog_sec_sub_title">登录您的EA帐户查看EA好友</item>
+    <item suffix="friends_originingame_sec_sub_title">没有Origin好友正在进行游戏</item>
+    <item suffix="friends_originingame_sec_title">没有玩游戏的Origin好友</item>
+    <item suffix="friends_originingamelog_sec_sub_title">登录您的Origin帐户查看Origin好友</item>
     <item suffix="friends_panel_title">好友</item>
     <item suffix="friends_reqrec_sec_sub_title">没有收到任何好友请求</item>
     <item suffix="friends_reqrec_sec_title">收到的好友请求</item>
@@ -4067,12 +4067,12 @@ b) 在合并库的显眼位置给出通知，声明库的部分内容是基于�
 Springfield。</item>
     <item suffix="origin_existingtown_prompt">这座Springfield是您的吗？</item>
     <item suffix="origin_newtown">创建一座新的Springfield</item>
-    <item suffix="origin_newtown_message">您即将为您的EA帐户创建一座全新的Springfield。您稍后仍然可以退出EA帐户来进入另一座Springfield。</item>
-    <item suffix="origin_savetown">保存至此EA帐户</item>
-    <item suffix="origin_savetown_message">您即将保存这座Springfield至您的EA帐户。登录您的EA帐户，您就可以在任何设备上玩到您的Springfield。</item>
-    <item suffix="origin_welcome">欢迎来到EA</item>
-    <item suffix="originunavailablemessage">当前无法连接EA网络。请稍后再试。</item>
-    <item suffix="originunavailabletitle">EA网络不可用</item>
+    <item suffix="origin_newtown_message">您即将为您的Origin帐户创建一座全新的Springfield。您稍后仍然可以退出Origin帐户来进入另一座Springfield。</item>
+    <item suffix="origin_savetown">保存至此Origin帐户</item>
+    <item suffix="origin_savetown_message">您即将保存这座Springfield至您的Origin帐户。登录您的Origin帐户，您就可以在任何设备上玩到您的Springfield。</item>
+    <item suffix="origin_welcome">欢迎来到Origin</item>
+    <item suffix="originunavailablemessage">当前无法连接Origin网络。请稍后再试。</item>
+    <item suffix="originunavailabletitle">Origin网络不可用</item>
     <item suffix="osakaflu_bottomtip">探访朋友来将大板流感传播到他们的镇子上，在： {0}天 {1}时 {2}分之内</item>
     <item suffix="osakaflu_levelbar">感染严重程度</item>
     <item suffix="osakaflu_percentageinfected">世界的{0}%已经被大阪流感感染</item>
@@ -4360,7 +4360,7 @@ Springfield。</item>
     <item suffix="pro_level">级别：</item>
     <item suffix="pro_never">从未有</item>
     <item suffix="pro_nonapplicable">不适用</item>
-    <item suffix="pro_originfriends">EA好友：</item>
+    <item suffix="pro_originfriends">Origin好友：</item>
     <item suffix="pro_underhour">少于一小时</item>
     <item suffix="pro_unfriendbutton">在Origin中解除好友</item>
     <item suffix="pro_unfriendtext">确定要将{0}从您的EA好友列表中删除吗？</item>
