@@ -1,8 +1,8 @@
 ﻿<Quests>
 	<MasterList>
-		<DataID id="285000" name="DonutsAreATappersBestFriend_1" />
-		<DataID id="285001" name="DonutsAreATappersBestFriend_2" />
-		<DataID id="285002" name="DonutsAreATappersBestFriend_3" />
+		<DataID id="285000" name="DonutsAreATappersBestFriend_1" status="deprecated" onDeprecated="delete" />
+		<DataID id="285001" name="DonutsAreATappersBestFriend_2" status="deprecated" onDeprecated="delete" />
+		<DataID id="285002" name="DonutsAreATappersBestFriend_3" status="deprecated" onDeprecated="delete" />
 		<DataID id="285003" name="FamilyGameNight_1" />
 		<DataID id="285004" name="FamilyGameNight_2" />
 		<DataID id="285005" name="FamilyGameNight_3" />
