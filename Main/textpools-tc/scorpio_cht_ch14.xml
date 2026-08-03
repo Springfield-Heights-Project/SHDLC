@@ -7399,8 +7399,8 @@
     <item suffix="tnt_search">搜尋</item>
     <item suffix="tnt_searching">搜尋中</item>
     <item suffix="tnt_sendingfriendrequest">好友邀請發送中</item>
-    <item suffix="tnt_shareagreement">透過登入，即代表我同意他人可以藉由我的電子郵件搜尋到我，並且立刻連接至遊戲，和我的 EA 好友分享 {0}。這些選項可在個人檔案設定中更改。</item>
-    <item suffix="tnt_shareagreementv2">透過登入，即代表我同意他人可以藉由我的電子郵件搜尋到我，並且立刻連接至遊戲，和我的 EA 好友分享 {0}。這些選項可在個人檔案設定中更改。</item>
+    <item suffix="tnt_shareagreement">透過登入，即代表我同意他人可以藉由我的電子郵件搜尋到我，並且立刻連接至遊戲，和我的 Origin 好友分享 {0}。這些選項可在個人檔案設定中更改。</item>
+    <item suffix="tnt_shareagreementv2">透過登入，即代表我同意他人可以藉由我的電子郵件搜尋到我，並且立刻連接至遊戲，和我的 Origin 好友分享 {0}。這些選項可在個人檔案設定中更改。</item>
     <item suffix="tnt_sharegames">遊戲</item>
     <item suffix="tnt_sharegamesdetails">和好友分享的遊戲包含了你所安裝的 EA 遊戲，以及你的相關成就、分數、遊戲進展及活動的通知，還有你最後一次在相關連結平台上登入 EA 帳號的時間和日期。這項資訊也能用來鼓勵你朋友來遊玩你正在玩的遊戲！你任何時候都可以在個人檔案設定中將這項分享功能關閉。</item>
     <item suffix="tnt_signuptip">沒有帳號嗎？點擊以登錄，建立一個新帳號！</item>

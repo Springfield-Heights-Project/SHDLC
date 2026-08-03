@@ -7295,8 +7295,8 @@ DNA {1}개</item>
     <item suffix="tnt_search">검색</item>
     <item suffix="tnt_searching">검색 중</item>
     <item suffix="tnt_sendingfriendrequest">친구 요청 전송 중</item>
-    <item suffix="tnt_shareagreement">로그인을 함으로써 이메일을 통한 검색을 허용하며 EA 친구들과 즉석 플레이 연결 및 {0} 공유에 동의합니다. 이 옵션은 프로필 설정에서 변경할 수 있습니다.</item>
-    <item suffix="tnt_shareagreementv2">로그인하면 이메일을 통해 검색되며, 바로 연결하여 플레이하고, EA 친구들과 {0}을(를) 공유하는 데 동의하게 됩니다. {1}의 개인정보 설정에서 이 옵션을 변경할 수 있습니다.</item>
+    <item suffix="tnt_shareagreement">로그인을 함으로써 이메일을 통한 검색을 허용하며 Origin 친구들과 즉석 플레이 연결 및 {0} 공유에 동의합니다. 이 옵션은 프로필 설정에서 변경할 수 있습니다.</item>
+    <item suffix="tnt_shareagreementv2">로그인하면 이메일을 통해 검색되며, 바로 연결하여 플레이하고, Origin 친구들과 {0}을(를) 공유하는 데 동의하게 됩니다. {1}의 개인정보 설정에서 이 옵션을 변경할 수 있습니다.</item>
     <item suffix="tnt_sharegames">게임</item>
     <item suffix="tnt_sharegamesdetails">게임을 친구와 공유하면 설치된 EA 게임, 관련 업적, 점수, 게임 진행 및 이벤트 알림뿐 아니라 연결 플랫폼에서 EA 계정에 최종 로그인한 날짜와 시간이 포함됩니다. 또한, 이 정보는 사용자가 소유하고 플레이하는 게임을 친구들도 플레이하도록 독려하는 데 사용할 수 있습니다. 원하지 않으면 언제든 프로필 설정에서 공유 옵션을 취소해 주십시오.</item>
     <item suffix="tnt_signuptip">계정이 없습니까? 회원 가입하여 새로운 계정을 생성하세요!</item>

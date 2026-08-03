@@ -7381,8 +7381,8 @@ Marge Bruxa</item>
     <item suffix="tnt_search">Busca</item>
     <item suffix="tnt_searching">Buscando</item>
     <item suffix="tnt_sendingfriendrequest">Solicitando amizade</item>
-    <item suffix="tnt_shareagreement">Ao fazer login, concordo em aparecer em pesquisas de e-mail e conectar instantaneamente, jogar e compartilhar {0} com amigos do EA. Pode alterar estas opções em configurações do Perfil.</item>
-    <item suffix="tnt_shareagreementv2">Ao fazer o login, eu concordo em aparecer em pesquisas com e-mail e conectar instantaneamente, jogar e compartilhar {0} com meus amigos do EA. Estas opções podem ser alteradas nas Configurações de privacidade em {1}.</item>
+    <item suffix="tnt_shareagreement">Ao fazer login, concordo em aparecer em pesquisas de e-mail e conectar instantaneamente, jogar e compartilhar {0} com amigos do Origin. Pode alterar estas opções em configurações do Perfil.</item>
+    <item suffix="tnt_shareagreementv2">Ao fazer o login, eu concordo em aparecer em pesquisas com e-mail e conectar instantaneamente, jogar e compartilhar {0} com meus amigos do Origin. Estas opções podem ser alteradas nas Configurações de privacidade em {1}.</item>
     <item suffix="tnt_sharegames">jogos</item>
     <item suffix="tnt_sharegamesdetails">Jogos compartilhados com seus amigos incluem jogos da EA instalados e suas conquistas relacionadas, pontuações e notificações do progresso do jogo e eventos, além da data e horário do seu último login na Conta EA nas plataformas conectadas. Estas informações podem ser usadas para incentivar seus amigos a se divertirem com os mesmos jogos que você tem! Você pode cancelar o compartilhamento nas configurações do Perfil.</item>
     <item suffix="tnt_signuptip">Não tem uma conta? Clique em Entrar para criar uma nova conta!</item>

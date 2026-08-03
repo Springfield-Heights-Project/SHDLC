@@ -7392,8 +7392,8 @@ Krusty说话玩偶</item>
     <item suffix="tnt_search">搜索</item>
     <item suffix="tnt_searching">正在搜索</item>
     <item suffix="tnt_sendingfriendrequest">正在发送好友请求</item>
-    <item suffix="tnt_shareagreement">通过登录，我同意可以通过电子邮件地址搜索到我，并立即连接进行游戏，以及与我的EA好友分享{0}。这些选项可以在“个人资料”设置中进行更改。</item>
-    <item suffix="tnt_shareagreementv2">通过登录，我同意可以通过电子邮件地址搜索到我，并立即连接进行游戏，以及与我的EA好友分享{0}。这些选项可以在{1}的“隐私”设置中进行更改。</item>
+    <item suffix="tnt_shareagreement">通过登录，我同意可以通过电子邮件地址搜索到我，并立即连接进行游戏，以及与我的Origin好友分享{0}。这些选项可以在“个人资料”设置中进行更改。</item>
+    <item suffix="tnt_shareagreementv2">通过登录，我同意可以通过电子邮件地址搜索到我，并立即连接进行游戏，以及与我的Origin好友分享{0}。这些选项可以在{1}的“隐私”设置中进行更改。</item>
     <item suffix="tnt_sharegames">游戏</item>
     <item suffix="tnt_sharegamesdetails">与好友分享的游戏包括：安装的EA游戏和相关成就、分数、游戏进度和活动的通知、在所连接平台上登录EA帐户的最后日期和时间。这些信息可能还会用于帮助鼓励您的好友玩您正在玩的游戏！您随时可以在“个人资料”设置中选择取消分享。</item>
     <item suffix="tnt_signuptip">还没有账户吗？点击“注册”可以创建一个新账户！</item>

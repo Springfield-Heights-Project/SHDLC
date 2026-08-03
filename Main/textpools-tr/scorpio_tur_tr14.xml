@@ -7397,8 +7397,8 @@ Cadı Marge</item>
     <item suffix="tnt_search">Ara</item>
     <item suffix="tnt_searching">Aranıyor</item>
     <item suffix="tnt_sendingfriendrequest">Arkadaşlık isteği gönderiliyor</item>
-    <item suffix="tnt_shareagreement">Giriş yaparak e-postayla bulunabilir olmayı ve anında oyuna bağlanmayı ve EA arkadaşlarımla {0} paylaşmayı kabul ediyorum. Bu seçenekler Profil ayarlarından değiştirilebilir.</item>
-    <item suffix="tnt_shareagreementv2">Giriş yaparak e-postayla bulunabilir olmayı ve anında oyuna bağlanmayı ve EA arkadaşlarımla {0} paylaşmayı kabul ediyorum. Bu seçenekler {1} üzerindeki Profil ayarlarından değiştirilebilir.</item>
+    <item suffix="tnt_shareagreement">Giriş yaparak e-postayla bulunabilir olmayı ve anında oyuna bağlanmayı ve Origin arkadaşlarımla {0} paylaşmayı kabul ediyorum. Bu seçenekler Profil ayarlarından değiştirilebilir.</item>
+    <item suffix="tnt_shareagreementv2">Giriş yaparak e-postayla bulunabilir olmayı ve anında oyuna bağlanmayı ve Origin arkadaşlarımla {0} paylaşmayı kabul ediyorum. Bu seçenekler {1} üzerindeki Profil ayarlarından değiştirilebilir.</item>
     <item suffix="tnt_sharegames">oyunlar</item>
     <item suffix="tnt_sharegamesdetails">Arkadaşlarınla paylaşılan oyunlara; yüklenen EA oyunları ve onlarla alakalı başarılar, oyun ilerleme bildirimleri ve puanlar ve bağlantılı platformlarda EA Hesabına en son giriş yaptığınız tarih ve etkinlikler dahildir. Bu bilgiler arkadaşların seninle aynı oyunları oynamaya teşvik etmek için kullanılabilir! Paylaşım işlevini dilediğin zaman Profil ayarlarından kapatabilirsin.</item>
     <item suffix="tnt_signuptip">Hesabın yok mu? Yeni bir hesap oluşturmak için kaydol!</item>

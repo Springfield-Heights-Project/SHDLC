@@ -7374,8 +7374,8 @@ Witch Marge</item>
     <item suffix="tnt_search">Search</item>
     <item suffix="tnt_searching">Searching</item>
     <item suffix="tnt_sendingfriendrequest">Sending friend request</item>
-    <item suffix="tnt_shareagreement">By logging in I agree to be searchable via email and instantly connect play and share {0} with my EA friends. These options can be changed in the Profile settings.</item>
-    <item suffix="tnt_shareagreementv2">By logging in I agree to be searchable via email and instantly connect play and share {0} with my EA friends. These options can be changed in Privacy settings at {1}.</item>
+    <item suffix="tnt_shareagreement">By logging in I agree to be searchable via email and instantly connect play and share {0} with my Origin friends. These options can be changed in the Profile settings.</item>
+    <item suffix="tnt_shareagreementv2">By logging in I agree to be searchable via email and instantly connect play and share {0} with my Origin friends. These options can be changed in Privacy settings at {1}.</item>
     <item suffix="tnt_sharegames">games</item>
     <item suffix="tnt_sharegamesdetails">Games shared with your friends include EA games installed and your related achievements, scores and notifications of game progress and events as well as the last date and time you logged into your EA Account on connected platforms. This information can also be used to help encourage your friends to play the same games you have and play! You can opt out of sharing at any time in Profile settings.</item>
     <item suffix="tnt_signuptip">Don't have an account? Click Sign Up to create a new account!</item>

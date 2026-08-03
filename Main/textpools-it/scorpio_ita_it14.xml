@@ -7325,8 +7325,8 @@ Marge strega</item>
     <item suffix="tnt_search">Ricerca</item>
     <item suffix="tnt_searching">Ricerca in corso</item>
     <item suffix="tnt_sendingfriendrequest">Invio richiesta amico</item>
-    <item suffix="tnt_shareagreement">Con l'accesso, acconsento a essere ricercato tramite e-mail e a connettere, giocare e condividere {0} istantaneamente con i miei amici di EA. È possibile cambiare queste opzioni nelle impostazioni del profilo.</item>
-    <item suffix="tnt_shareagreementv2">Con l'accesso, acconsento a essere ricercato tramite e-mail e a connettere, giocare e condividere {0} istantaneamente con i miei amici di EA. È possibile cambiare queste opzioni nelle impostazioni della privacy su {1}.</item>
+    <item suffix="tnt_shareagreement">Con l'accesso, acconsento a essere ricercato tramite e-mail e a connettere, giocare e condividere {0} istantaneamente con i miei amici di Origin. È possibile cambiare queste opzioni nelle impostazioni del profilo.</item>
+    <item suffix="tnt_shareagreementv2">Con l'accesso, acconsento a essere ricercato tramite e-mail e a connettere, giocare e condividere {0} istantaneamente con i miei amici di Origin. È possibile cambiare queste opzioni nelle impostazioni della privacy su {1}.</item>
     <item suffix="tnt_sharegames">giochi</item>
     <item suffix="tnt_sharegamesdetails">I giochi condivisi con i tuoi amici includono giochi EA installati e i relativi obiettivi, punteggi e notifiche dei progressi e degli eventi del gioco, oltre alla data e ora dell'ultimo accesso all'account EA sulle piattaforme connesse. Queste informazioni possono essere usate per incoraggiare i tuoi amici a giocare i tuoi stessi giochi! Puoi interrompere la condivisione in ogni momento, nelle impostazioni del profilo.</item>
     <item suffix="tnt_signuptip">Non hai un account? Clicca Registrati per creare un nuovo account!</item>

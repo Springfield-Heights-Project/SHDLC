@@ -7320,8 +7320,8 @@ Marge de heks</item>
     <item suffix="tnt_search">Zoeken</item>
     <item suffix="tnt_searching">Bezig met zoeken</item>
     <item suffix="tnt_sendingfriendrequest">Versturen vriendenverzoek…</item>
-    <item suffix="tnt_shareagreement">Door me aan te melden ga ik ermee akkoord dat mensen mij kunnen opzoeken via mijn e-mailadres en kan dan direct verbinden, spelen en {0} delen met mijn EA-vrienden. Dit kun je aanpassen in de profielinstellingen.</item>
-    <item suffix="tnt_shareagreementv2">Door me aan te melden ga ik ermee akkoord dat mensen mij kunnen opzoeken via mijn e-mailadres zodat ik kan verbinden, spelen en {0} kan delen met mijn EA-vrienden. Dit kan worden aangepast in de privacy-instellingen bij {1}.</item>
+    <item suffix="tnt_shareagreement">Door me aan te melden ga ik ermee akkoord dat mensen mij kunnen opzoeken via mijn e-mailadres en kan dan direct verbinden, spelen en {0} delen met mijn Origin-vrienden. Dit kun je aanpassen in de profielinstellingen.</item>
+    <item suffix="tnt_shareagreementv2">Door me aan te melden ga ik ermee akkoord dat mensen mij kunnen opzoeken via mijn e-mailadres zodat ik kan verbinden, spelen en {0} kan delen met mijn Origin-vrienden. Dit kan worden aangepast in de privacy-instellingen bij {1}.</item>
     <item suffix="tnt_sharegames">spellen</item>
     <item suffix="tnt_sharegamesdetails">Spellen die met vrienden worden gedeeld zijn spellen van EA die zijn geïnstalleerd en je prestaties, scores, notificaties over de spelvoortgang en evenementen. Ook kun je de laatste keer dat je je bij je EA-account hebt aangemeld op verbonden platforms zien. Deze informatie kan worden gebruikt om je vrienden aan te sporen om jouw spellen te spelen. Je kunt het delen uitschakelen in je profielinstellingen.</item>
     <item suffix="tnt_signuptip">Heb je geen account? Tik op 'aanmelden' om een nieuw account aan te maken.</item>

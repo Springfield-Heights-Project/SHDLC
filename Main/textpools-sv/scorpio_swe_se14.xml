@@ -7364,8 +7364,8 @@ Häxan Marge</item>
     <item suffix="tnt_search">Sök</item>
     <item suffix="tnt_searching">Söker</item>
     <item suffix="tnt_sendingfriendrequest">Skickar vänförfrågan</item>
-    <item suffix="tnt_shareagreement">Genom att logga in godkänner jag att kunna vara sökbar via e-postadress och att direkt ansluta, spela och dela {0} med mina EA-vänner. Dessa inställningar kan ändras under profilinställningarna.</item>
-    <item suffix="tnt_shareagreementv2">Genom att logga in godkänner jag att kunna vara sökbar via e-postadress och att direkt ansluta, spela och dela {0} med mina EA-vänner. Dessa inställningar kan ändras på profilinställningarna under {1}.</item>
+    <item suffix="tnt_shareagreement">Genom att logga in godkänner jag att kunna vara sökbar via e-postadress och att direkt ansluta, spela och dela {0} med mina Origin-vänner. Dessa inställningar kan ändras under profilinställningarna.</item>
+    <item suffix="tnt_shareagreementv2">Genom att logga in godkänner jag att kunna vara sökbar via e-postadress och att direkt ansluta, spela och dela {0} med mina Origin-vänner. Dessa inställningar kan ändras på profilinställningarna under {1}.</item>
     <item suffix="tnt_sharegames">spel</item>
     <item suffix="tnt_sharegamesdetails">Spel som delas med vänner inkluderar installerade EA-spel och prestationer som hör till dessa, poäng och meddelanden om spelframsteg och händelser samt tidpunkt för senaste inloggning till EA-kontot på relevanta plattformar. Denna information kan användas till att uppmuntra dina vänner att spela samma spel som du! Du kan när som helst välja att inte dela denna information på dina profilinställningar.</item>
     <item suffix="tnt_signuptip">Har du inget konto? Klicka på Registrera dig för att skapa ett nytt konto!</item>

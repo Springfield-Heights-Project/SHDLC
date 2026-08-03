@@ -7444,8 +7444,8 @@ Witch Marge</item>
     <item suffix="tnt_search">Søg</item>
     <item suffix="tnt_searching">Søger</item>
     <item suffix="tnt_sendingfriendrequest">Sender venneanmodning</item>
-    <item suffix="tnt_shareagreement">Ved at logge ind accepterer jeg at være søgbar via e-mail og øjeblikkeligt oprette forbindelse til, spille og dele {0} med mine EA-venner. Disse indstillinger kan ændres under profilindstillingerne.</item>
-    <item suffix="tnt_shareagreementv2">Ved at logge ind accepterer jeg at være søgbar via e-mail og at oprette forbindelse til, spille og dele {0} med mine EA-venner. Dette kan ændres under Indstillinger for private oplysninger på {1}.</item>
+    <item suffix="tnt_shareagreement">Ved at logge ind accepterer jeg at være søgbar via e-mail og øjeblikkeligt oprette forbindelse til, spille og dele {0} med mine Origin-venner. Disse indstillinger kan ændres under profilindstillingerne.</item>
+    <item suffix="tnt_shareagreementv2">Ved at logge ind accepterer jeg at være søgbar via e-mail og at oprette forbindelse til, spille og dele {0} med mine Origin-venner. Dette kan ændres under Indstillinger for private oplysninger på {1}.</item>
     <item suffix="tnt_sharegames">spil</item>
     <item suffix="tnt_sharegamesdetails">Spil, som deles med venner, inkluderer installerede EA-spil og dine bedrifter, resultater og underretninger om fremskridt i spillet og begivenheder samt dato og tid for sidste login på din EA-konto på forbundne platforme. Med disse oplysninger kan du opfordre dine venner til at spille de samme spil, som har du har og spiller! Du kan til enhver tid fravælge deling under dine profilindstillinger.</item>
     <item suffix="tnt_signuptip">Har du ikke en konto? Klik på Opret konto for at oprette en ny konto!</item>

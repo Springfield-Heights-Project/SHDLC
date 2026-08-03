@@ -7387,8 +7387,8 @@ Hekse-Marge</item>
     <item suffix="tnt_search">Søk</item>
     <item suffix="tnt_searching">Søker …</item>
     <item suffix="tnt_sendingfriendrequest">Sender venneforespørsel</item>
-    <item suffix="tnt_shareagreement">Ved å logge inn godtar jeg at jeg kan finnes via søk på e-postadressen min og øyeblikkelig kunne tilkobles, spille og dele {0} med mine EA-venner. Disse innstillingene kan endres i profilinnstillingene.</item>
-    <item suffix="tnt_shareagreementv2">Ved å logge inn godtar jeg at jeg kan finnes via søk på e-postadressen min og øyeblikkelig kunne tilkobles, spille og dele {0} med mine EA-venner. Disse innstillingene kan endres i personverninnstillingene på {1}.</item>
+    <item suffix="tnt_shareagreement">Ved å logge inn godtar jeg at jeg kan finnes via søk på e-postadressen min og øyeblikkelig kunne tilkobles, spille og dele {0} med mine Origin-venner. Disse innstillingene kan endres i profilinnstillingene.</item>
+    <item suffix="tnt_shareagreementv2">Ved å logge inn godtar jeg at jeg kan finnes via søk på e-postadressen min og øyeblikkelig kunne tilkobles, spille og dele {0} med mine Origin-venner. Disse innstillingene kan endres i personverninnstillingene på {1}.</item>
     <item suffix="tnt_sharegames">spill</item>
     <item suffix="tnt_sharegamesdetails">Spill som deles med venner inkluderer EA-spill installert og dine relevante prestasjoner, poengsummer og notifikasjoner om spillfremdrift og hendelser samt forrige dato og tid du logget inn med din EA-konto på en tilknyttet plattform. Denne informasjonen kan også brukes til å oppfordre dine venner til å spille de samme spillene du spiller! Du kan skru av delingen av denne informasjonen i profilinnstillingene.</item>
     <item suffix="tnt_signuptip">Har du ikke en konto? Trykk på «Registrer deg» for å opprette en ny konto!</item>

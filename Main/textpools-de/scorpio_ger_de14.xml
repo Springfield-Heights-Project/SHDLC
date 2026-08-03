@@ -7282,8 +7282,8 @@ Hexe Marge</item>
     <item suffix="tnt_search">Suchen</item>
     <item suffix="tnt_searching">Suche …</item>
     <item suffix="tnt_sendingfriendrequest">Freundesanfrage wird gesendet</item>
-    <item suffix="tnt_shareagreement">Durch die Anmeldung genehmige ich, durch meine E-Mail-Adresse gefunden zu werden, mit meinen EA-Freunden zum Spielen verbinden und mit ihnen {0} teilen zu können. Dies kann in den Profileinst. geändert werden.</item>
-    <item suffix="tnt_shareagreementv2">Mit der Anmeldung erkläre ich mich damit einverstanden, dass ich anhand meiner E-Mail-Adresse gefunden werden kann, mich mit meinen EA-Freunden verbinden und mit ihnen {0} teilen kann. Die Option kann in den Datenschutzeinstellungen unter {1} geändert werden.</item>
+    <item suffix="tnt_shareagreement">Durch die Anmeldung genehmige ich, durch meine E-Mail-Adresse gefunden zu werden, mit meinen Origin-Freunden zum Spielen verbinden und mit ihnen {0} teilen zu können. Dies kann in den Profileinst. geändert werden.</item>
+    <item suffix="tnt_shareagreementv2">Mit der Anmeldung erkläre ich mich damit einverstanden, dass ich anhand meiner E-Mail-Adresse gefunden werden kann, mich mit meinen Origin-Freunden verbinden und mit ihnen {0} teilen kann. Die Option kann in den Datenschutzeinstellungen unter {1} geändert werden.</item>
     <item suffix="tnt_sharegames">Spiele</item>
     <item suffix="tnt_sharegamesdetails">Mit Freunden geteilte Spiele umfassen installierte EA-Spiele und Erfolge, Ergebnisse, Spielfortschritt- und Event-Benachrichtigungen sowie Datum und Uhrzeit der letzten Anmeldung bei deinem EA-Konto auf verbundenen Plattformen. Die Infos können genutzt werden, um deine Freunde zu ermuntern, dasselbe Spiel zu spielen, das du spielst! Weitergabe kann jederzeit in den Profileinstellungen abgewählt werden.</item>
     <item suffix="tnt_signuptip">Du hast kein Konto? Klicke auf "Registriere dich", um ein neues Konto zu erstellen!</item>

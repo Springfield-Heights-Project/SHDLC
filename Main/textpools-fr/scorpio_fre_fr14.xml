@@ -7332,8 +7332,8 @@ Marge la Sorcière</item>
     <item suffix="tnt_search">Rechercher</item>
     <item suffix="tnt_searching">Recherche en cours</item>
     <item suffix="tnt_sendingfriendrequest">Envoi de la requête d’ami</item>
-    <item suffix="tnt_shareagreement">En vous connectant, vous acceptez que l'on puisse vous rechercher par e-mail et de jouer et partager vos {0} avec vos amis EA. Vous pouvez changer ces options dans les paramètres Profil.</item>
-    <item suffix="tnt_shareagreementv2">En vous connectant, vous acceptez que l'on puisse vous rechercher par e-mail et de jouer et partager vos {0} avec vos amis EA. Vous pouvez changer ces options dans les paramètres de confidentialité sur {1}.</item>
+    <item suffix="tnt_shareagreement">En vous connectant, vous acceptez que l'on puisse vous rechercher par e-mail et de jouer et partager vos {0} avec vos amis Origin. Vous pouvez changer ces options dans les paramètres Profil.</item>
+    <item suffix="tnt_shareagreementv2">En vous connectant, vous acceptez que l'on puisse vous rechercher par e-mail et de jouer et partager vos {0} avec vos amis Origin. Vous pouvez changer ces options dans les paramètres de confidentialité sur {1}.</item>
     <item suffix="tnt_sharegames">jeux</item>
     <item suffix="tnt_sharegamesdetails">Les jeux partagés avec vos amis incluent vos jeux EA installés ainsi que vos succès, scores, notifications de progression, événements et votre dernière connexion à votre compte EA sur une plateforme. Ces informations peuvent être utilisées pour encourager vos amis à jouer aux mêmes jeux que vous. Vous pouvez désactiver le partage d'utilisation à tout moment dans les paramètres Profil.</item>
     <item suffix="tnt_signuptip">Pas encore de compte ? Tapotez "S'inscrire" pour en créer un.</item>
