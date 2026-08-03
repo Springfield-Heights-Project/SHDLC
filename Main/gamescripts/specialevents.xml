@@ -5645,11 +5645,11 @@
 			</Requirements>
 			<Script package="MoesArk_Scripts" name="KrustylandDestroyedRecovery" />
 		</OnEvent>
-    <LoopScript package="MiscScripts" script="WelcomeMessage" interval="0s" loop="false">
+    <!--LoopScript package="MiscScripts" script="WelcomeMessage" interval="0s" loop="false">
       <Requirements>
         <Requirement type="formula" formula="lessThan(User::getVariable('WelcomeScreenCooldown'), serverTime(0))" />
       </Requirements>
-    </LoopScript>
+    </LoopScript-->
 	</SpecialEvent>
 	<SpecialEvent id="1999" name="GlobalVariables">
 		<OnEvent event="LandVisited" user="local" ignoreTypeCheck="true">
