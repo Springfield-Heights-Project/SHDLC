@@ -7230,7 +7230,7 @@ Witch Marge</item>
     <item suffix="titlescreen_tapcontinue_anonymous_new">Tap to play anonymously</item>
     <item suffix="titlescreen_tapcontinue_new">Welcome, {0}</item>
     <item suffix="titlescreen_tapcontinue_registered">Welcome back, {0}</item>
-    <item suffix="titlescreen_tapcontinue_reminder">If you have a EA Account, don't forget to log in.</item>
+    <item suffix="titlescreen_tapcontinue_reminder">If you have an EA Account, don't forget to log in.</item>
     <item suffix="tmdg_bigclawhiding">Bigclaw has returned to the forest, but he'll be back!</item>
     <item suffix="tmdg_bigclawinstructions">Continue tapping wild animals to draw Bigclaw out of hiding!</item>
     <item suffix="tmdg_bigclawsurfaced">Bigclaw has been drawn out of hiding - tap him three times to earn extra pelts!</item>
@@ -7285,7 +7285,7 @@ Witch Marge</item>
     <item suffix="tnt_confirmpassword">Confirm</item>
     <item suffix="tnt_confirmpassworderror">Passwords do not match</item>
     <item suffix="tnt_connecting">Connecting</item>
-    <item suffix="tnt_createaccounttip">Create a EA Account and get free donuts!</item>
+    <item suffix="tnt_createaccounttip">Create an EA Account and get free donuts!</item>
     <item suffix="tnt_createaccounttitle">Create Account</item>
     <item suffix="tnt_decline">Decline</item>
     <item suffix="tnt_dob">Date of Birth</item>
@@ -7296,10 +7296,10 @@ Witch Marge</item>
     <item suffix="tnt_entercode">Enter Code</item>
     <item suffix="tnt_enteremailbody">Enter your email address to log in or to create an account.</item>
     <item suffix="tnt_enteremailpasstip">Enter your email address to request a one-time-use login code. Code expires after 2 hours.</item>
-    <item suffix="tnt_enteremailtip">Create a EA Account and get free donuts!</item>
+    <item suffix="tnt_enteremailtip">Create an EA Account and get free donuts!</item>
     <item suffix="tnt_enteremailtip_new">Enter your email address to create an account</item>
     <item suffix="tnt_enteremailtitle">Log In To EA</item>
-    <item suffix="tnt_enterpasswordtip">Create a EA Account and get free donuts!</item>
+    <item suffix="tnt_enterpasswordtip">Create an EA Account and get free donuts!</item>
     <item suffix="tnt_enterpasswordtitle">Log In To EA</item>
     <item suffix="tnt_entervalidage">Please Select a Valid Date.</item>
     <item suffix="tnt_eu_acceptance">I accept the {0} and understand {2} applies to my use of EA's services. I consent to any personal data collected through my use of EA's services being transferred to EA in the United States, as further explained in the Privacy and Cookie Policy.</item>
@@ -7350,9 +7350,9 @@ Witch Marge</item>
     <item suffix="tnt_passwordrecoverybody">To reset your password, enter the email address linked to your EA Account.</item>
     <item suffix="tnt_passwordrecoveryemailsent1">An email has been sent to</item>
     <item suffix="tnt_passwordrecoveryemailsent2">with instructions on how to reset your password.</item>
-    <item suffix="tnt_passwordrecoveryemailsenttip">Create a EA Account and get free donuts!</item>
+    <item suffix="tnt_passwordrecoveryemailsenttip">Create an EA Account and get free donuts!</item>
     <item suffix="tnt_passwordrecoveryemailsenttitle">Password Recovery</item>
-    <item suffix="tnt_passwordrecoverytip">Create a EA Account and get free donuts!</item>
+    <item suffix="tnt_passwordrecoverytip">Create an EA Account and get free donuts!</item>
     <item suffix="tnt_passwordrecoverytitle">Password Recovery</item>
     <item suffix="tnt_pastebutton">Paste</item>
     <item suffix="tnt_phonenum">Phone</item>
