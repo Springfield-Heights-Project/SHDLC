@@ -128,4 +128,5 @@
   <ObjectSet name="ShatteredDreamsMysteryBox_Xmas">
     <Object id="992017" name="ShatteredDreamsMysteryBox_Xmas" type="consumable" limitedTime="true" limitedTimeEndDate="XMAS2017_ShatteredDreamsEnd"></Object>
   </ObjectSet-->
+	<ObjectSet name="ShatteredDreamsMysteryBox_Entertainment" />
 </Category>

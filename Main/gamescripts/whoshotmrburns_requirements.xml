@@ -1,1 +1,11 @@
-﻿<Requirements></Requirements>
+﻿<Requirements>
+	<StoreCategory_Unlocked>
+    <Requirement type="quest" quest="MyPad" />
+    <Requirement type="quest" quest="CryptoCrap" />
+		<Requirement type="time" start="WhoShotMrBurns_Start" end="WhoShotMrBurns_End" />
+	</StoreCategory_Unlocked>
+	<ShatteredDonuts_Available>
+		<Requirement type="quest" quest="WhoShotMrBurnsPartThree_6" />
+		<Requirement type="time" end="WhoShotMrBurns_ShatteredEnd" triggerEvent="true" />
+	</ShatteredDonuts_Available>
+</Requirements>

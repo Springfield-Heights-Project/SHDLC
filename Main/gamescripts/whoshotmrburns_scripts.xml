@@ -210,6 +210,11 @@
 	</DisplayExpiry>
 	<MiniEventCompleted>
 		<Action type="setVariable" boolVariable="WhoShotMrBurns_Complete" boolValue="true" />
+		<Action type="notificationLarge" title="CON_ShatteredDreamsMysteryBox_name" button="UI_OK" text="UI_ShatteredDreams_notif" icon="ICO_STOR_Single_ShatteredDreams_MysteryBox" />
+		<Action type="reward" save="true" ShatteredToken="3" />
+    <Action type="recommendation" recType="Promoted" name="ShatteredDreamsMysteryBox_Entertainment" />
+		<Action type="reparseBuildMenu" />
+		<Action type="consumable" consumable="ShatteredDreamsMysteryBox_Entertainment" fromInventory="false" />
 	</MiniEventCompleted>
 	<EnterStoreCategory ignoreHUD="true">
 		<Action type="focusOnMenuItem" menuCategory="WhoShotMrBurns_Category" />

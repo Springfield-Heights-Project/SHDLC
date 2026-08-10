@@ -1,4 +1,5 @@
 ﻿<Dates>
 	<Date name="WhoShotMrBurns_Start" date="__WhoShotMrBurns_GameConfig:Dates:WhoShotMrBurns_Start__" />
 	<Date name="WhoShotMrBurns_End" date="__WhoShotMrBurns_GameConfig:Dates:WhoShotMrBurns_End__" />
+	<Date name="WhoShotMrBurns_ShatteredEnd" date="__WhoShotMrBurns_GameConfig:Dates:WhoShotMrBurns_ShatteredEnd__" />
 </Dates>

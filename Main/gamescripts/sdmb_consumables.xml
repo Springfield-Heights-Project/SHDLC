@@ -157,6 +157,7 @@
 			<Requirement type="conditional" logic="OR">
 				<Requirement type="reqList" location="CharityCase_Requirements:ShatteredDonuts_Available" />
 				<Requirement type="reqList" location="SummerOfOurDiscontent_Requirements:ShatteredDonuts_Available" />
+				<Requirement type="reqList" location="WhoShotMrBurns_Requirements:ShatteredDonuts_Available" />
 			</Requirement>
 		</VisibilityRequirements>
 		<Sell allowed="false" />

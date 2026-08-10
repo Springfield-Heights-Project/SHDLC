@@ -66,13 +66,21 @@
       <Requirement type="reqList" location="StPatricks2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-  <!-- Easter2014
-  <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Categories">
-    <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
-  </Include>
-  <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Objects">
-    <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
-  </Include-->
+    <!-- Easter2014
+    <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Categories">
+      <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Objects">
+      <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
+    </Include-->
+
+    <!-- Who Shot Mr. Burns
+    <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Categories">
+      <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Objects">
+      <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include-->
 
   </TempStores>
 
@@ -129,6 +137,11 @@
     <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Buildings">
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Who Shot Mr. Burns -->
+    <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Buildings">
+      <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include>
  
 	</Buildings>
 
@@ -161,6 +174,11 @@
     <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Businesses">
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Who Shot Mr. Burns -->
+    <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Businesses">
+      <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
 	</Businesses>
 
@@ -213,6 +231,11 @@
     <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Characters">
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Who Shot Mr. Burns -->
+    <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Characters">
+      <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
 	</Characters>
 
@@ -277,6 +300,11 @@
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
+    <!-- Who Shot Mr. Burns -->
+    <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Decorations">
+      <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include>
+
 	</Decorations>
 
 
@@ -292,6 +320,11 @@
     <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Houses">
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Who Shot Mr. Burns -->
+    <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Houses">
+      <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
 	</Houses>
 
@@ -335,6 +368,11 @@
     <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Miscellany">
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Who Shot Mr. Burns -->
+    <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Miscellany">
+      <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
   </Miscellany>
 
@@ -384,6 +422,11 @@
     <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Premium">
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Who Shot Mr. Burns -->
+    <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Premium">
+      <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
 	</Premium>
 
