@@ -5344,10 +5344,10 @@ Questa è una traduzione non ufficiale in italiano della GNU Library General Pub
     <item suffix="springfieldenlightened_outropaneltext_2">Springfield, tuttavia, non è ancora illuminata.</item>
     <item suffix="springfieldenlightened_title">Springfield illuminata</item>
     <item suffix="springfieldgames_24hourwarning_body1">I giochi di Springfield termineranno in meno di ventiquattro ore! Rimboccati le maniche, c'è ancora tempo per celebrare la vittoria!</item>
-    <item suffix="springfieldgames_72hourwarning_body1">I giochi di Springfield terminano il 16 agosto! Procurati tutto il contenuto prima che sia troppo tardi!</item>
+    <item suffix="springfieldgames_72hourwarning_body1">I giochi di Springfield terminano il 31 agosto! Procurati tutto il contenuto prima che sia troppo tardi!</item>
     <item suffix="springfieldgames_bottlecapsplural">Tappi di bottiglia</item>
     <item suffix="springfieldgames_bottlecapssingle">Tappo di bottiglia</item>
-    <item suffix="springfieldgames_eventending">Le missioni sono disponibili fino al 16 agosto</item>
+    <item suffix="springfieldgames_eventending">Le missioni sono disponibili fino al 31 agosto</item>
     <item suffix="springfieldgames_eventexpired_body1">I giochi di Springfield sono terminati! Ma non preoccuparti! Puoi ancora completare la tua missione attuale e ottenere la relativa ricompensa.</item>
     <item suffix="springfieldgames_fatovunlocked_infotext">Hai completato la collezione di spille e sbloccato Fatov!</item>
     <item suffix="springfieldgames_fatovunlocked_title">Personaggio sbloccato</item>
@@ -5356,7 +5356,7 @@ Questa è una traduzione non ufficiale in italiano della GNU Library General Pub
     <item suffix="springfieldgames_intro_body1">Unisciti ai cittadini mentre celebrano i giochi di Springfield!</item>
     <item suffix="springfieldgames_intro_body2">Chi porterà a casa l'oro in questo impegnativo dodecathlon?</item>
     <item suffix="springfieldgames_intro_body3">Colleziona nastri di partecipazione e spille dei giochi di Springfield.</item>
-    <item suffix="springfieldgames_intro_timermessage">Completa tutte le missioni prima del 16 agosto per ottenere contenuto nuovo!</item>
+    <item suffix="springfieldgames_intro_timermessage">Completa tutte le missioni prima del 31 agosto per ottenere contenuto nuovo!</item>
     <item suffix="springfieldgames_missedquest">Torna presto per altre avventure a Springfield!</item>
     <item suffix="springfieldgames_outro_body1">Congratulazioni! Hai completato i giochi di Springfield.</item>
     <item suffix="springfieldgames_outro_body2">Segnalano attività sospette giù alla pista dei go-kart.</item>

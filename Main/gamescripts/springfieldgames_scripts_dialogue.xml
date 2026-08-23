@@ -231,6 +231,11 @@
 			<FormatToken key="TotalRibbons" value="_[SG_TotalRibbons]_" />
 		</Action>
 		<Action type="actionSequence" script="SpringfieldGames_Scripts:ReplaceGoKartsWithBetting" />
+		<Action type="notificationLarge" title="CON_ShatteredDreamsMysteryBox_name" button="UI_OK" text="UI_ShatteredDreams_notif" icon="ICO_STOR_Single_ShatteredDreams_MysteryBox" />
+		<Action type="reward" save="true" ShatteredToken="3" />
+    <Action type="recommendation" recType="Promoted" name="__SpringfieldGames_GameConfig:PostEvent:SDMB__" />
+		<Action type="reparseBuildMenu" />
+		<Action type="consumable" consumable="__SpringfieldGames_GameConfig:PostEvent:SDMB__" fromInventory="false" />
 	</SpringfieldGames_6_End>
 	<GoKartRacing_Start>
 		<Action type="dialogue" character="FatTony" text="QST_GoKartRacing_3_dlg_Start_1_FatTony" revealSpeed="medium" />

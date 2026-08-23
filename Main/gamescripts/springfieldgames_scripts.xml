@@ -73,6 +73,7 @@
 	</ReplaceGoKartsWithBetting>
 	<SpringfieldGames_Recommend ignoreHUD="true">
 		<Action type="recommendation" recType="Event" eventName="UI_SpringfieldGames_title" name="EnterSpringfieldGamesCategory" />
+		<Action type="reparseBuildMenu" />
 	</SpringfieldGames_Recommend>
 	<OpenMasterQuest>
 		<Action type="checkRequirements">

@@ -82,6 +82,15 @@
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
+
+    <!-- Springfield Games -->
+    <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Categories">
+      <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Objects">
+      <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
+    </Include>
+
   </TempStores>
 
 
@@ -138,9 +147,14 @@
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Who Shot Mr. Burns -->
+    <!-- Who Shot Mr. Burns
     <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Buildings">
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include-->
+
+    <!-- Springfield Games -->
+    <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Buildings">
+      <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include>
  
 	</Buildings>
@@ -175,10 +189,10 @@
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Who Shot Mr. Burns -->
+    <!-- Who Shot Mr. Burns
     <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Businesses">
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
-    </Include>
+    </Include-->
 
 	</Businesses>
 
@@ -232,9 +246,14 @@
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Who Shot Mr. Burns -->
+    <!-- Who Shot Mr. Burns
     <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Characters">
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include-->
+
+    <!-- Springfield Games -->
+    <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Characters">
+      <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include>
 
 	</Characters>
@@ -300,9 +319,14 @@
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Who Shot Mr. Burns -->
+    <!-- Who Shot Mr. Burns
     <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Decorations">
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include-->
+
+    <!-- Springfield Games -->
+    <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Decorations">
+      <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include>
 
 	</Decorations>
@@ -321,10 +345,10 @@
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Who Shot Mr. Burns -->
+    <!-- Who Shot Mr. Burns
     <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Houses">
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
-    </Include>
+    </Include-->
 
 	</Houses>
 
@@ -369,10 +393,10 @@
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Who Shot Mr. Burns -->
+    <!-- Who Shot Mr. Burns
     <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Miscellany">
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
-    </Include>
+    </Include-->
 
   </Miscellany>
 
@@ -423,9 +447,15 @@
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Who Shot Mr. Burns -->
+    <!-- Who Shot Mr. Burns
     <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Premium">
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
+    </Include-->
+
+    <!-- Springfield Games -->
+	  <ObjectSet name="__SpringfieldGames_GameConfig:PostEvent:SDMB__" />
+    <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Premium">
+      <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include>
 
 	</Premium>

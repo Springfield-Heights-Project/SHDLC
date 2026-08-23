@@ -5410,10 +5410,10 @@ aktuelle mission og få belønningen.</item>
     <item suffix="springfieldenlightened_outropaneltext_2">Springfield er dog stadig ikke oplyst.</item>
     <item suffix="springfieldenlightened_title">Springfields oplysningstid</item>
     <item suffix="springfieldgames_24hourwarning_body1">Springfield-legene slutter om mindre end 24 timer! Smøg ærmerne op, der er stadig tid til at fejre sejren!</item>
-    <item suffix="springfieldgames_72hourwarning_body1">Springfield-legene slutter den 16. august. Optjen alt indhold, inden det er for sent!</item>
+    <item suffix="springfieldgames_72hourwarning_body1">Springfield-legene slutter den 31. august. Optjen alt indhold, inden det er for sent!</item>
     <item suffix="springfieldgames_bottlecapsplural">Kapsler</item>
     <item suffix="springfieldgames_bottlecapssingle">Kapsel</item>
-    <item suffix="springfieldgames_eventending">Missionerne forsvinder 16. august</item>
+    <item suffix="springfieldgames_eventending">Missionerne forsvinder 31. august</item>
     <item suffix="springfieldgames_eventexpired_body1">Springfield-legene er slut! Men bare rolig! Du kan stadig gennemføre den aktuelle mission og optjene belønningen.</item>
     <item suffix="springfieldgames_fatovunlocked_infotext">Du har fyldt din badgesamling og har låst op for Fatov!</item>
     <item suffix="springfieldgames_fatovunlocked_title">Figuren blev låst op</item>
@@ -5422,7 +5422,7 @@ aktuelle mission og få belønningen.</item>
     <item suffix="springfieldgames_intro_body1">Slut dig til springfielderne, mens de afholder deres egne Springfield-lege!</item>
     <item suffix="springfieldgames_intro_body2">Hvem henter guldet hjem i denne krævende tolvkamp?</item>
     <item suffix="springfieldgames_intro_body3">Saml deltagelsesmedaljer og badges med Springfield-legene.</item>
-    <item suffix="springfieldgames_intro_timermessage">Gennemfør alle missioner inden 16. august for at få helt nyt indhold!</item>
+    <item suffix="springfieldgames_intro_timermessage">Gennemfør alle missioner inden 31. august for at få helt nyt indhold!</item>
     <item suffix="springfieldgames_missedquest">Kom snart tilbage efter flere eventyr i Springfield!</item>
     <item suffix="springfieldgames_outro_body1">Tillykke! Du har gennemført Springfield-legene.</item>
     <item suffix="springfieldgames_outro_body2">Det lader til, at der foregår noget mistænkeligt nede på gokartbanen.</item>

@@ -60,7 +60,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="162002" name="SpringfieldGames_Intro" tags="sidequest">
-		<Requirement type="variable" variable="SpringfieldGames_Part1Done" />
+		<!--Requirement type="variable" variable="SpringfieldGames_Part1Done" /-->
+		<Requirement type="quest" quest="GamesOfTheirOwn_2" />
 		<StartScript package="SpringfieldGames_Scripts" name="ShowMiniEventPanel" />
 		<Objectives>
 			<Objective type="none" suppressCompleteSound="true" />

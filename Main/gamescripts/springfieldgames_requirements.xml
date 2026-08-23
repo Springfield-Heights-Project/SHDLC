@@ -1,0 +1,6 @@
+<Requirements>
+	<StoreCategory_Unlocked>
+    <Requirement type="quest started" quest="SpringfieldGames_1" hideFromInfo="true" />
+    <Requirement type="time" end="SpringfieldGames_End" />
+	</StoreCategory_Unlocked>
+</Requirements>

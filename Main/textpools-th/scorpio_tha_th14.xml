@@ -5303,10 +5303,10 @@
     <item suffix="springfieldenlightened_outropaneltext_2">แต่ว่าสปริงฟีลด์ยังคงไม่รู้แจ้งนะ</item>
     <item suffix="springfieldenlightened_title">สปริงฟีลด์ที่รู้แจ้ง</item>
     <item suffix="springfieldgames_24hourwarning_body1">​สปริงฟีลด์​เกมส์​จะ​สิ้น​สุด​ภาย​ใน​ไม่​ถึง 24 ชั่ว​โมง! รีบ​ลง​มือ​ซะ ยัง​พอ​มี​เวลา​ฉลอง​ชัย​ชนะ​อยู่!​</item>
-    <item suffix="springfieldgames_72hourwarning_body1">​สปริงฟีลด์​เกมส์​จะ​สิ้น​สุด​ใน​วัน​ที่ 16 สิงหาคม! รับ​คอน​เทนต์​ทั้ง​หมด​ก่อน​จะ​สาย​ไป!​</item>
+    <item suffix="springfieldgames_72hourwarning_body1">​สปริงฟีลด์​เกมส์​จะ​สิ้น​สุด​ใน​วัน​ที่ 31 สิงหาคม! รับ​คอน​เทนต์​ทั้ง​หมด​ก่อน​จะ​สาย​ไป!​</item>
     <item suffix="springfieldgames_bottlecapsplural">​ฝา​ขวด​</item>
     <item suffix="springfieldgames_bottlecapssingle">​ฝา​ขวด​</item>
-    <item suffix="springfieldgames_eventending">​ภารกิจจะ​มี​ถึง 16 สิงหาคม​</item>
+    <item suffix="springfieldgames_eventending">​ภารกิจจะ​มี​ถึง 31 สิงหาคม​</item>
     <item suffix="springfieldgames_eventexpired_body1">​สปริงฟีลด์​เกมส์​จบ​แล้ว! แต่​อย่า​กังวล​ไป! คุณ​ยัง​สามารถ​ทำ​ภารกิจ​ปัจจุบัน​ให้​เสร็จ​และ​รับ​รางวัล​ได้​อยู่​</item>
     <item suffix="springfieldgames_fatovunlocked_infotext">​คุณ​ได้​สะสมคอล​เล็ก​ชั่น​เข็ม​กลัด​ครบ​และ​ปลด​ล็อค​ฟา​ตอฟ​แล้ว!​</item>
     <item suffix="springfieldgames_fatovunlocked_title">​ปลด​ล็อค​ตัว​ละคร​แล้ว​</item>
@@ -5315,7 +5315,7 @@
     <item suffix="springfieldgames_intro_body1">​เข้า​ร่วม​กับ​ชาว​เมือง​สปริงฟีลด์​ขณะ​ที่​พวก​เขา​จัด​สปริงฟีลด์​เกมส์​ของ​ตัว​เอง!​</item>
     <item suffix="springfieldgames_intro_body2">​ใคร​จะ​คว้า​เหรียญ​ทอง​กลับ​ไป​จาก​การ​แข่ง​ทวา​ทศ​กรีฑา​อัน​ทรหด​นี้​</item>
     <item suffix="springfieldgames_intro_body3">​สะสม​ริบบิ้น​การ​เข้า​แข่ง​ขัน​และ​เข็ม​กลัด​สปริงฟีลด์​เกมส์​</item>
-    <item suffix="springfieldgames_intro_timermessage">​ทำ​ภารกิจ​ทั้ง​หมด​ให้​เสร็จ​ก่อน​วัน​ที่ 16 สิงหาคม​เพื่อ​รับ​คอน​เทนต์​ใหม่!​</item>
+    <item suffix="springfieldgames_intro_timermessage">​ทำ​ภารกิจ​ทั้ง​หมด​ให้​เสร็จ​ก่อน​วัน​ที่ 131สิงหาคม​เพื่อ​รับ​คอน​เทนต์​ใหม่!​</item>
     <item suffix="springfieldgames_missedquest">​กลับ​มา​ใหม่​เร็วๆ นี้​เพื่อ​พบ​การ​ผจญ​ภัย​อื่นๆ ใน​สปริงฟีลด์​อีก!​</item>
     <item suffix="springfieldgames_outro_body1">​ยิน​ดี​ด้วย! คุณ​เล่น​สปริงฟีลด์​เกมส์​เสร็จ​แล้ว​</item>
     <item suffix="springfieldgames_outro_body2">​ดู​เหมือน​จะ​มี​เรื่อง​น่า​สงสัย​เกิด​ขึ้น​ที่​สนาม​โก​คาร์ท​</item>

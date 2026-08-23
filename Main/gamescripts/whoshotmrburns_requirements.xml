@@ -5,7 +5,10 @@
 		<Requirement type="time" start="WhoShotMrBurns_Start" end="WhoShotMrBurns_End" />
 	</StoreCategory_Unlocked>
 	<ShatteredDonuts_Available>
-		<Requirement type="quest" quest="WhoShotMrBurnsPartThree_6" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="quest" quest="WhoShotMrBurnsPartThree_6" />
+		  <Requirement type="time" start="WhoShotMrBurns_End" end="WhoShotMrBurns_ShatteredEnd" triggerEvent="true" />
+		</Requirement>
 		<Requirement type="time" end="WhoShotMrBurns_ShatteredEnd" triggerEvent="true" />
 	</ShatteredDonuts_Available>
 </Requirements>

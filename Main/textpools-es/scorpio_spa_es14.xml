@@ -5352,10 +5352,10 @@ Esta es una traducción no oficial al español de la Licencia Pública General d
     <item suffix="springfieldenlightened_outropaneltext_2">Sin embargo, Springfield no ha alcanzado la iluminación.</item>
     <item suffix="springfieldenlightened_title">Springfield iluminada</item>
     <item suffix="springfieldgames_24hourwarning_body1">¡Los Juegos de Springfield terminarán en menos de 24 horas! ¡Arremangaos y dadlo todo, todavía hay tiempo para celebrar la victoria!</item>
-    <item suffix="springfieldgames_72hourwarning_body1">¡Los Juegos de Springfield terminan el 16 de agosto! ¡Gana todos los contenidos antes de que sea demasiado tarde!</item>
+    <item suffix="springfieldgames_72hourwarning_body1">¡Los Juegos de Springfield terminan el 31 de agosto! ¡Gana todos los contenidos antes de que sea demasiado tarde!</item>
     <item suffix="springfieldgames_bottlecapsplural">Chapas</item>
     <item suffix="springfieldgames_bottlecapssingle">Chapa</item>
-    <item suffix="springfieldgames_eventending">Las misiones están disponibles hasta el 16 de agosto</item>
+    <item suffix="springfieldgames_eventending">Las misiones están disponibles hasta el 31 de agosto</item>
     <item suffix="springfieldgames_eventexpired_body1">¡Los Juegos de Springfield han terminado! Pero ¡no te preocupes! Aún puedes terminar tu misión actual y ganar su premio.</item>
     <item suffix="springfieldgames_fatovunlocked_infotext">¡Has completado tu colección de pines y has desbloqueado a Fatov!</item>
     <item suffix="springfieldgames_fatovunlocked_title">Personaje desbloqueado</item>
@@ -5364,7 +5364,7 @@ Esta es una traducción no oficial al español de la Licencia Pública General d
     <item suffix="springfieldgames_intro_body1">¡Únete a los ciudadanos de Springfield mientras organizan sus propios Juegos de Springfield!</item>
     <item suffix="springfieldgames_intro_body2">¿Quién se llevará el oro a casa en este extenuante dodecatlón?</item>
     <item suffix="springfieldgames_intro_body3">Recoger lazos de participación y pines de Juegos de Springfield.</item>
-    <item suffix="springfieldgames_intro_timermessage">¡Termina todas las misiones antes del 16 de agosto para ganar contenido nuevo!</item>
+    <item suffix="springfieldgames_intro_timermessage">¡Termina todas las misiones antes del 31 de agosto para ganar contenido nuevo!</item>
     <item suffix="springfieldgames_missedquest">¡Vuelve pronto para conseguir más aventuras en Springfield!</item>
     <item suffix="springfieldgames_outro_body1">¡Felicidades! Has completado los Juegos de Springfield.</item>
     <item suffix="springfieldgames_outro_body2">Está pasando algo sospechoso en el circuito de karts.</item>

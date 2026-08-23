@@ -1,0 +1,119 @@
+<StoreMenuIncludes>
+  <Categories>
+    <Category name="SpringfieldGames" title="UI_SpringfieldGames_Title" icon="ICO_MHUD_SpringfieldGames_Store" emptyText="UI_StoreEmpty" sortList="false">
+      <Requirements>
+        <Requirement type="level" level="20" />
+        <Requirement type="quest started" quest="SpringfieldGames_1" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+      <ObjectSet name="GymLockerMysteryBox" />
+      <ObjectSet name="SpringfieldGames_TrainingBundle" />
+      <ObjectSet name="SpringfieldGames_FlagBundle" />
+      <ObjectSet name="SpringfieldGames_HalfPipe" />
+      <ObjectSet name="SpringfieldGames_CristoSpringfield" />
+      <ObjectSet name="SpringfieldGames_Lugash" />
+      <ObjectSet name="SpringfieldGames_Springy" />
+      <ObjectSet name="SpringfieldGames_TireFire" />
+      <ObjectSet name="SpringfieldGames_Sportacus" />
+      <ObjectSet name="SpringfieldGames_DuffBlimp" />
+    </Category>
+  </Categories>
+  <Objects>
+    <ScriptObject name="EnterSpringfieldGamesCategory" title="UI_SpringfieldGames_Title" icon="ICO_STOR_Single_SpringfieldGames" script="SpringfieldGames_Scripts:EnterSpringfieldGamesCategory" buttonText="UI_Goto" buttonColour="BD2B2BFF" recommendationColours="Category" infoText="UI_SpringfieldGames_Title" limitedTime="true" limitedTimeEndDate="SpringfieldGames_End">
+      <Requirements>
+        <Requirement type="quest started" quest="SpringfieldGames_1" hideFromInfo="true" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ScriptObject>
+    <ObjectSet name="GymLockerMysteryBox">
+      <Object type="consumable" id="162000" name="GymLockerMysteryBox" limitedTime="true" limitedTimeEndDate="SpringfieldGames_End" />
+      <Requirements>
+        <Requirement type="quest started" quest="MysteryLockerPromo" allowDeprecate="true" hideFromInfo="true" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ObjectSet>
+    <ObjectSet name="SpringfieldGames_TrainingBundle">
+      <Object type="consumable" id="162010" name="SpringfieldGamesTrainingBundle" limitedTime="true" limitedTimeEndDate="SpringfieldGames_End" />
+      <Requirements>
+        <Requirement type="quest started" quest="SpringfieldGames_1" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ObjectSet>
+    <ObjectSet name="SpringfieldGames_FlagBundle">
+      <Object type="consumable" id="162011" name="SpringfieldGamesFlagBundle" limitedTime="true" limitedTimeEndDate="SpringfieldGames_End" />
+      <Requirements>
+        <Requirement type="quest started" quest="SpringfieldGames_1" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ObjectSet>
+    <ObjectSet name="SpringfieldGames_HalfPipe">
+      <Object type="building" id="162000" name="HalfPipe" limitedTime="true" limitedTimeEndDate="SpringfieldGames_End" />
+      <Requirements>
+        <Requirement type="quest started" quest="SpringfieldGames_1" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ObjectSet>
+    <ObjectSet name="SpringfieldGames_CristoSpringfield">
+      <Object type="building" id="162503" name="CristoSpringfield" limitedTime="true" limitedTimeEndDate="SpringfieldGames_End" />
+      <Requirements>
+        <Requirement type="quest started" quest="SpringfieldGames_1" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ObjectSet>
+    <ObjectSet name="SpringfieldGames_Lugash">
+      <Object type="consumable" id="162013" name="SpringfieldGames_LugashRebate" limitedTime="true" limitedTimeEndDate="SpringfieldGames_End" />
+      <Requirements>
+        <Requirement type="quest started" quest="SpringfieldGames_1" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ObjectSet>
+    <ObjectSet name="SpringfieldGames_Springy">
+      <Object type="character" id="108002" name="Springy" limitedTime="true" limitedTimeEndDate="SpringfieldGames_End" />
+      <Requirements>
+        <Requirement type="quest started" quest="SpringfieldGames_1" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ObjectSet>
+    <ObjectSet name="SpringfieldGames_TireFire">
+      <Object type="building" id="1024" name="SpringfieldTireyard" />
+      <Requirements>
+        <Requirement type="quest started" quest="SpringfieldGames_1" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ObjectSet>
+    <ObjectSet name="SpringfieldGames_Sportacus">
+      <Object type="building" id="108002" name="Sportacus" limitedTime="true" limitedTimeEndDate="SpringfieldGames_End" />
+      <Requirements>
+        <Requirement type="quest started" quest="SpringfieldGames_1" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ObjectSet>
+    <ObjectSet name="SpringfieldGames_DuffBlimp">
+      <Object type="building" id="12500" name="DuffBlimp" limitedTime="true" limitedTimeEndDate="SpringfieldGames_End" />
+      <Requirements>
+        <Requirement type="quest started" quest="SpringfieldGames_1" />
+        <Requirement type="time" end="SpringfieldGames_End" />
+      </Requirements>
+    </ObjectSet>
+  </Objects>
+  <Buildings>
+    <ObjectSet name="SpringfieldGames_HalfPipe" />
+    <ObjectSet name="SpringfieldGames_Sportacus" />
+  </Buildings>
+  <Decorations>
+    <ObjectSet name="SpringfieldGames_CristoSpringfield" />
+    <ObjectSet name="SpringfieldGames_DuffBlimp" />
+    <ObjectSet name="SpringfieldGames_TireFire" />
+  </Decorations>
+  <Characters>
+    <ObjectSet name="SpringfieldGames_Lugash" />
+    <ObjectSet name="SpringfieldGames_Springy" />
+  </Characters>
+  <Premium>
+    <ObjectSet name="GymLockerMysteryBox" />
+    <ObjectSet name="SpringfieldGames_Lugash" />
+    <ObjectSet name="SpringfieldGames_Springy" />
+    <ObjectSet name="SpringfieldGames_TrainingBundle" />
+    <ObjectSet name="SpringfieldGames_FlagBundle" />
+  </Premium>
+</StoreMenuIncludes>

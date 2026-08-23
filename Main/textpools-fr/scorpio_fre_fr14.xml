@@ -5351,10 +5351,10 @@ Complétez chaque événement pour en révéler une autre !</item>
     <item suffix="springfieldenlightened_outropaneltext_2">Pourtant, il n'y a pas que des lumières à Springfield.</item>
     <item suffix="springfieldenlightened_title">Illumination de Springfield</item>
     <item suffix="springfieldgames_24hourwarning_body1">Les Jeux de Springfield prennent fin dans moins de 24 heures ! Redoublez d'efforts, vous avez encore le temps de gagner !</item>
-    <item suffix="springfieldgames_72hourwarning_body1">Les Jeux de Springfield prennent fin le 16 août ! Dépêchez-vous d'obtenir tout le contenu avant cette date !</item>
+    <item suffix="springfieldgames_72hourwarning_body1">Les Jeux de Springfield prennent fin le 31 août ! Dépêchez-vous d'obtenir tout le contenu avant cette date !</item>
     <item suffix="springfieldgames_bottlecapsplural">Capsules de bouteille</item>
     <item suffix="springfieldgames_bottlecapssingle">Capsule de bouteille</item>
-    <item suffix="springfieldgames_eventending">Les quêtes sont disponibles jusqu'au 16 août !</item>
+    <item suffix="springfieldgames_eventending">Les quêtes sont disponibles jusqu'au 31 août !</item>
     <item suffix="springfieldgames_eventexpired_body1">L'événement Jeux de Springfield est terminé ! Mais ne vous en faites pas : vous pouvez encore terminer votre quête en cours et gagner la récompense associée.</item>
     <item suffix="springfieldgames_fatovunlocked_infotext">Vous avez terminé votre collection de pin's et débloqué Fatov !</item>
     <item suffix="springfieldgames_fatovunlocked_title">Personnage débloqué</item>
@@ -5363,7 +5363,7 @@ Complétez chaque événement pour en révéler une autre !</item>
     <item suffix="springfieldgames_intro_body1">Joignez-vous aux Springfieldiens pour organiser les Jeux de Springfield !</item>
     <item suffix="springfieldgames_intro_body2">Qui remportera l'or au terme de cet infernal dodécathlon ?</item>
     <item suffix="springfieldgames_intro_body3">Collectez des rubans de participation et des pin's des Jeux de Springfield.</item>
-    <item suffix="springfieldgames_intro_timermessage">Finissez les quêtes avant le 16 août pour débloquer du nouveau contenu !</item>
+    <item suffix="springfieldgames_intro_timermessage">Finissez les quêtes avant le 31 août pour débloquer du nouveau contenu !</item>
     <item suffix="springfieldgames_missedquest">Revenez vite pour vivre d'autres aventures délirantes à Springfield !</item>
     <item suffix="springfieldgames_outro_body1">Félicitations ! Vous avez terminé les Jeux de Springfield.</item>
     <item suffix="springfieldgames_outro_body2">Il se passe quelque chose de bizarre à la piste de karting…</item>
