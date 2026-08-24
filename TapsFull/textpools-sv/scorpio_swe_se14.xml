@@ -5346,10 +5346,10 @@ Detta är en inofficiell översättning av GNU-bibliotekets allmänna licens (GN
     <item suffix="springfieldenlightened_outropaneltext_2">Springfield är dock fortfarande inte särskilt upplyst.</item>
     <item suffix="springfieldenlightened_title">Ett upplyst Springfield</item>
     <item suffix="springfieldgames_24hourwarning_body1">Springfieldspelen avslutas om mindre än 24 timmar! Kavla upp ärmarna, än finns det tid att fira segern!</item>
-    <item suffix="springfieldgames_72hourwarning_body1">Springfieldspelen avslutas 16 augusti! Skaffa allt innehåll innan det är för sent!</item>
+    <item suffix="springfieldgames_72hourwarning_body1">Springfieldspelen avslutas 31 augusti! Skaffa allt innehåll innan det är för sent!</item>
     <item suffix="springfieldgames_bottlecapsplural">Kapsyler</item>
     <item suffix="springfieldgames_bottlecapssingle">Kapsyl</item>
-    <item suffix="springfieldgames_eventending">Uppdragen är tillgängliga till 16 augusti</item>
+    <item suffix="springfieldgames_eventending">Uppdragen är tillgängliga till 31 augusti</item>
     <item suffix="springfieldgames_eventexpired_body1">Springfieldspelen är över! Men lugn, bara lugn! Du kan fortfarande göra klart ditt nuvarande uppdrag och få dess belöning.</item>
     <item suffix="springfieldgames_fatovunlocked_infotext">Du har fyllt din pinsamling och låst upp Fatov!</item>
     <item suffix="springfieldgames_fatovunlocked_title">Karaktär upplåst</item>
@@ -5358,7 +5358,7 @@ Detta är en inofficiell översättning av GNU-bibliotekets allmänna licens (GN
     <item suffix="springfieldgames_intro_body1">Häng med Springfieldborna när de anordnar sina egna Springfieldspel!</item>
     <item suffix="springfieldgames_intro_body2">Vem tar hem guldet i den här krävande tolvkampen?</item>
     <item suffix="springfieldgames_intro_body3">Samla deltagarband och pins från Springfieldspelen.</item>
-    <item suffix="springfieldgames_intro_timermessage">Gör klart alla uppdrag innan 16 augusti så får du helt nytt innehåll!</item>
+    <item suffix="springfieldgames_intro_timermessage">Gör klart alla uppdrag innan 31 augusti så får du helt nytt innehåll!</item>
     <item suffix="springfieldgames_missedquest">Titta snart in igen efter fler äventyr i Springfield!</item>
     <item suffix="springfieldgames_outro_body1">Gratulerar! Du har klarat av Springfieldspelen.</item>
     <item suffix="springfieldgames_outro_body2">Det verkar vara något misstänkt på gång nere vid gokartbanan.</item>
