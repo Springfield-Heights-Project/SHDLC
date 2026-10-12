@@ -2,7 +2,7 @@
 	<MasterList>
 		<DataID id="162000" name="GamesOfTheirOwn_1" onDeprecated="delete" endDate="SpringfieldGames_End" />
 		<DataID id="162001" name="GamesOfTheirOwn_2" onDeprecated="delete" endDate="SpringfieldGames_End" />
-		<DataID id="162002" name="SpringfieldGames_Intro" />
+		<DataID id="162002" name="SpringfieldGames_Intro" onDeprecated="delete" endDate="SpringfieldGames_End" />
 		<DataID id="162003" name="SpringfieldGames_Master" />
 		<DataID id="162004" name="SpringfieldGames_1" />
 		<DataID id="162005" name="SpringfieldGames_2" />
@@ -117,6 +117,7 @@
 			<Requirement type="quest" quest="MyPad" />
 			<Requirement type="quest" quest="SpringfieldGames_Intro" />
 			<Requirement type="variable" variable="SpringfieldGames_Expired" not="true" />
+      <Requirement type="time" end="SpringfieldGames_End" />
 		</Requirements>
 		<AntiReqs behaviour="ignore">
 			<AntiReq type="variable" variable="SpringfieldGames_Expired" />

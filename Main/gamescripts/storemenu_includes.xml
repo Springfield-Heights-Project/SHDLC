@@ -83,13 +83,13 @@
     </Include-->
 
 
-    <!-- Springfield Games -->
+    <!-- Springfield Games
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Categories">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include>
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Objects">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
-    </Include>
+    </Include-->
 
   </TempStores>
 
@@ -152,10 +152,10 @@
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Springfield Games -->
+    <!-- Springfield Games
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Buildings">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
-    </Include>
+    </Include-->
  
 	</Buildings>
 
@@ -251,10 +251,10 @@
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Springfield Games -->
+    <!-- Springfield Games
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Characters">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
-    </Include>
+    </Include-->
 
 	</Characters>
 
@@ -324,10 +324,10 @@
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Springfield Games -->
+    <!-- Springfield Games
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Decorations">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
-    </Include>
+    </Include-->
 
 	</Decorations>
 
@@ -452,11 +452,11 @@
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Springfield Games -->
+    <!-- Springfield Games
 	  <ObjectSet name="__SpringfieldGames_GameConfig:PostEvent:SDMB__" />
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Premium">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
-    </Include>
+    </Include-->
 
 	</Premium>
 
