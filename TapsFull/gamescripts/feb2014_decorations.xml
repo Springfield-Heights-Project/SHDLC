@@ -73,6 +73,7 @@
 		</Sublands>
 		<ChainPlacement enabled="true" longerSideFrontFace="true" cameraFollows="true" ignoreFacing="true" />
 		<Cost donuts="2" />
+		<LightSource type="lamp" x="0" y="-192" radius="580" strength="0.95" />
 	</Building>
 	<Building id="16507" name="LovelyFlowerCart" type="AnimatedDecoration" xpValue="0">
 		<Sell allowed="false" storeoverride="true" />

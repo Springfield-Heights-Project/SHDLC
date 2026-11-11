@@ -59,6 +59,8 @@
 		<Group name="SpringfieldHeightsDecorations" />
 		<RatingElem decoration="10" />
 		<Sell allowed="false" storeoverride="true" />
+		<LightSource type="lamp" x="-27" y="-150" radius="460" strength="0.70" headRadius="95" color="#FFB85C" />
+		<LightSource type="lamp" x="27" y="-132" radius="460" strength="0.70" headRadius="95" color="#FFB85C" />
 	</Building>
 	<Building id="105503" name="FancyGate" type="Decoration" renderTag="fence">
 		<Cost Latte="20" />

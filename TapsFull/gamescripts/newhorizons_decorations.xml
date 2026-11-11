@@ -64,5 +64,7 @@
 			<Script name="DecorationTapped_WithActive" package="MiscScripts" />
 		</OnEvent>
 		<NeutralAnimationController name="GenericActiveNeutral_Toggle" />
+		<LightSource type="lamp" x="-78" y="-518" radius="560" strength="0.80" headRadius="130" />
+		<LightSource type="lamp" x="78" y="-440" radius="560" strength="0.80" headRadius="130" />
 	</Building>
 </Buildings>

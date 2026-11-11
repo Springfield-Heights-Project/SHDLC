@@ -45,6 +45,8 @@
 			<Script name="DecorationTapped_WithActiveInOut" package="MiscScripts" />
 		</OnEvent>
 		<NeutralAnimationController name="GenericActiveInOutNeutral_Toggle" />
+		<LightSource type="lamp" x="15" y="-185" groundX="15" groundY="-20" radius="520" strength="0.80" headRadius="130" />
+		<LightSource type="lamp" x="148" y="-250" groundX="148" groundY="-90" radius="520" strength="0.80" headRadius="130" />
 	</Building>
 	<Building id="271502" name="MirroredToiletGator" type="Decoration" xpValue="0">
 		<Unique value="true" />

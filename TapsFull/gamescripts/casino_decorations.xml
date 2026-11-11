@@ -117,6 +117,7 @@
 		<EffectOverlay bsv3="Effect_SpotlightWhiteSW" anim="Neutral" randomStartFrame="false" rooted="true" allowInNormal="true" allowInWrecked="false" formulaRequirement="and(Object::State==1,Object::Flipped::AsInt==1)" />
 		<EffectOverlay bsv3="Effect_SpotlightWhiteNW" anim="Neutral" randomStartFrame="false" rooted="true" allowInNormal="true" allowInWrecked="false" formulaRequirement="and(Object::State==1,Object::Flipped::AsInt==2)" />
 		<EffectOverlay bsv3="Effect_SpotlightWhiteNE" anim="Neutral" randomStartFrame="false" rooted="true" allowInNormal="true" allowInWrecked="false" formulaRequirement="and(Object::State==1,Object::Flipped::AsInt==3)" />
+		<LightSource type="lamp" x="12" y="-45" radius="620" strength="1.0" headRadius="120" color="#FFFFFF" />
 	</Building>
 	<Building id="138507" name="CyclingSpotlight" type="Decoration" xpValue="0">
 		<Unique value="false" />
@@ -136,6 +137,7 @@
 		<EffectOverlay bsv3="Effect_SpotlightCyclingSW" anim="Neutral" randomStartFrame="false" rooted="true" allowInNormal="true" allowInWrecked="false" formulaRequirement="and(Object::State==1,Object::Flipped::AsInt==1)" />
 		<EffectOverlay bsv3="Effect_SpotlightCyclingNW" anim="Neutral" randomStartFrame="false" rooted="true" allowInNormal="true" allowInWrecked="false" formulaRequirement="and(Object::State==1,Object::Flipped::AsInt==2)" />
 		<EffectOverlay bsv3="Effect_SpotlightCyclingNE" anim="Neutral" randomStartFrame="false" rooted="true" allowInNormal="true" allowInWrecked="false" formulaRequirement="and(Object::State==1,Object::Flipped::AsInt==3)" />
+		<LightSource type="lamp" x="12" y="-45" radius="620" strength="1.0" headRadius="120" />
 	</Building>
 	<Building id="138510" name="MultiColoredSpotlight" type="Decoration" xpValue="0">
 		<Unique value="false" />
@@ -179,6 +181,7 @@
 		<EffectOverlay bsv3="Effect_SpotlightMultiColoredSW" anim="ActiveRed" randomStartFrame="false" rooted="true" allowInNormal="true" allowInWrecked="false" formulaRequirement="and(Object::State==7,Object::Flipped::AsInt==1)" />
 		<EffectOverlay bsv3="Effect_SpotlightMultiColoredNW" anim="ActiveRed" randomStartFrame="false" rooted="true" allowInNormal="true" allowInWrecked="false" formulaRequirement="and(Object::State==7,Object::Flipped::AsInt==2)" />
 		<EffectOverlay bsv3="Effect_SpotlightMultiColoredNE" anim="ActiveRed" randomStartFrame="false" rooted="true" allowInNormal="true" allowInWrecked="false" formulaRequirement="and(Object::State==7,Object::Flipped::AsInt==3)" />
+		<LightSource type="lamp" x="12" y="-45" radius="620" strength="1.0" headRadius="120" />
 	</Building>
 	<Building id="138511" name="AnimatedFountain1" type="AnimatedDecoration" xpValue="0" syncronizeAnimations="true">
 		<Unique value="false" />

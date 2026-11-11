@@ -177,5 +177,6 @@
 				<Requirement type="formula" formula="(dateHour(time()) &lt;= 8) || (dateHour(time()) &gt;= 20)" />
 			</NeutralOverride>
 		</BSv2>
+		<LightSource type="lamp" x="24" y="-120" radius="420" strength="0.85" headRadius="110" color="#FF6E3A" />
 	</Building>
 </Buildings>

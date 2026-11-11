@@ -211,6 +211,7 @@
 		<Cost donuts="3" />
 		<SoundKit event="BuildingTouched" name="DonutLightPost_tap" />
 		<Bonus money="0.0005" exp="0.0005" />
+		<LightSource type="lamp" x="0" y="-192" radius="580" strength="0.95" color="#A8ECFF" />
 	</Building>
 	<Building id="274513" name="DonutFence" type="Decoration" xpValue="0">
 		<Unique value="false" />

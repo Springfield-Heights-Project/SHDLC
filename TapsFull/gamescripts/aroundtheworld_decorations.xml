@@ -261,6 +261,7 @@
 		<NeutralAnimationController name="GenericActiveNeutral_Toggle" />
 		<ChainPlacement enabled="true" longerSideFrontFace="true" cameraFollows="true" ignoreFacing="true" />
 		<Cost donuts="10" />
+		<LightSource type="lamp" x="0" y="-56" radius="360" strength="0.85" headRadius="95" />
 	</Building>
 	<Building id="169513" name="JapaneseMapleTree" type="Decoration" xpValue="100" renderTag="greenery">
 		<Requirements>

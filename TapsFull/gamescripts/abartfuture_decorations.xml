@@ -67,6 +67,7 @@
 			<Script name="StreetLight_Tapped" package="ABartFuture_Scripts" />
 		</OnEvent>
 		<NeutralAnimationController name="StreetLightController" />
+		<LightSource type="lamp" x="0" y="-108" radius="400" strength="0.85" headRadius="90" />
 	</Building>
 	<Building id="283503" name="FuturisticSatellite" type="Decoration" xpValue="60">
 		<Unique value="true" />

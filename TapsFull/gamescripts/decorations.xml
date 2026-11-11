@@ -1204,6 +1204,7 @@
 		<RatingElem decoration="90" />
 		<GridType type="grass|pavement|boardwalk|boardwalkedge|pier|pieredge|beach|dirtpavement" />
 		<ChainPlacement enabled="true" longerSideFrontFace="true" cameraFollows="true" ignoreFacing="true" />
+		<LightSource type="fire" x="0" y="-28" radius="240" strength="0.80" headRadius="65" />
 	</Building>
 	<Building id="1173" name="BarbedWireFence" type="Decoration" xpValue="17" renderTag="fence">
 		<VisibilityRequirements>
@@ -1680,6 +1681,7 @@
 		<RatingElem decoration="100" />
 		<GridType type="beach|grass|dirtpavement|pavement|boardwalk|boardwalkedge|pier|pieredge" />
 		<ChainPlacement enabled="true" longerSideFrontFace="true" cameraFollows="true" ignoreFacing="true" />
+		<LightSource type="lamp" x="0" y="-185" radius="580" strength="0.95" />
 	</Building>
 	<Building id="1197" name="Cannon" type="Decoration" xpValue="20">
 		<VisibilityRequirements>
