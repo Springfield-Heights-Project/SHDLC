@@ -431,6 +431,7 @@
 		<RatingElem decoration="100" />
 		<BSv2 name="PirateFirePit" />
 		<AmbientSound soundKit="PirateFirePit" />
+		<LightSource type="fire" x="-25" y="-85" groundX="-25" groundY="-45" radius="480" strength="0.95" headRadius="140" />
 	</Building>
 	<Building id="177535" name="Gallows" type="AnimatedDecoration" xpValue="0">
 		<Cost donuts="60" />

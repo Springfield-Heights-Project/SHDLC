@@ -102,6 +102,7 @@
 			<Script name="DecorationTapped_WithActiveInOut" package="MiscScripts" />
 		</OnEvent>
 		<NeutralAnimationController name="GenericActiveInOutNeutral_Toggle" />
+		<LightSource type="lamp" x="28" y="-235" radius="580" strength="0.95" headRadius="135" />
 	</Building>
 	<Building id="266505" name="MetalBoardwalkRailing" type="Decoration" xpValue="0">
 		<Unique value="false" />

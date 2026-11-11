@@ -232,6 +232,8 @@
 		<RatingElem decoration="5" />
 		<GridType type="grass|pavement|dirtpavement|beach|boardwalk|boardwalkedge|pier|pieredge" />
 		<ChainPlacement enabled="true" longerSideFrontFace="true" cameraFollows="true" ignoreFacing="true" />
+		<LightSource type="lamp" x="-18" y="-98" radius="420" strength="0.70" headRadius="85" />
+		<LightSource type="lamp" x="20" y="-125" radius="420" strength="0.70" headRadius="85" />
 	</Building>
 	<Building id="163515" name="FlyingBats" type="AnimatedDecoration" xpValue="0">
 		<Unique value="false" />

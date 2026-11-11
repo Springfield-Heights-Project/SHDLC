@@ -3,170 +3,170 @@
     <LocalDir name="dlc" />
     <FileSize val="8213" />
     <UncompressedFileSize val="8215" />
-    <IndexFileCRC val="2377080170" />
+    <IndexFileCRC val="3057085334" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-zh-r1791844033.zip" />
+    <FileName val="Main:textpools-zh-r1794429036.zip" />
     <Language val="zh" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="7961" />
     <UncompressedFileSize val="7963" />
-    <IndexFileCRC val="2119779053" />
+    <IndexFileCRC val="1650216190" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-tr-r1791844033.zip" />
+    <FileName val="Main:textpools-tr-r1794429036.zip" />
     <Language val="tr" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="10445" />
     <UncompressedFileSize val="10447" />
-    <IndexFileCRC val="2757820300" />
+    <IndexFileCRC val="158538467" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-th-r1791844033.zip" />
+    <FileName val="Main:textpools-th-r1794429036.zip" />
     <Language val="th" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="8158" />
     <UncompressedFileSize val="8161" />
-    <IndexFileCRC val="2474594857" />
+    <IndexFileCRC val="2390058488" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-tc-r1791844033.zip" />
+    <FileName val="Main:textpools-tc-r1794429036.zip" />
     <Language val="tc" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="7354" />
     <UncompressedFileSize val="7357" />
-    <IndexFileCRC val="2543701617" />
+    <IndexFileCRC val="1792711638" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-sv-r1791844033.zip" />
+    <FileName val="Main:textpools-sv-r1794429036.zip" />
     <Language val="sv" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="9543" />
     <UncompressedFileSize val="9545" />
-    <IndexFileCRC val="446211486" />
+    <IndexFileCRC val="1463847039" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-ru-r1791844033.zip" />
+    <FileName val="Main:textpools-ru-r1794429036.zip" />
     <Language val="ru" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="7958" />
     <UncompressedFileSize val="7960" />
-    <IndexFileCRC val="2970603356" />
+    <IndexFileCRC val="3155419629" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-pt-r1791844033.zip" />
+    <FileName val="Main:textpools-pt-r1794429036.zip" />
     <Language val="pt" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="7488" />
     <UncompressedFileSize val="7490" />
-    <IndexFileCRC val="304412313" />
+    <IndexFileCRC val="327203925" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-no-r1791844033.zip" />
+    <FileName val="Main:textpools-no-r1794429036.zip" />
     <Language val="no" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="7695" />
     <UncompressedFileSize val="7697" />
-    <IndexFileCRC val="1813613358" />
+    <IndexFileCRC val="4243757312" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-nl-r1791844033.zip" />
+    <FileName val="Main:textpools-nl-r1794429036.zip" />
     <Language val="nl" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="8563" />
     <UncompressedFileSize val="8565" />
-    <IndexFileCRC val="1068660937" />
+    <IndexFileCRC val="2451798604" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-ko-r1791844033.zip" />
+    <FileName val="Main:textpools-ko-r1794429036.zip" />
     <Language val="ko" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="7884" />
     <UncompressedFileSize val="7886" />
-    <IndexFileCRC val="845794293" />
+    <IndexFileCRC val="2493681386" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-it-r1791844033.zip" />
+    <FileName val="Main:textpools-it-r1794429036.zip" />
     <Language val="it" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="8237" />
     <UncompressedFileSize val="8239" />
-    <IndexFileCRC val="1142304716" />
+    <IndexFileCRC val="2707580262" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-fr-r1791844033.zip" />
+    <FileName val="Main:textpools-fr-r1794429036.zip" />
     <Language val="fr" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="7835" />
     <UncompressedFileSize val="7837" />
-    <IndexFileCRC val="2490974174" />
+    <IndexFileCRC val="1666963319" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-es-r1791844033.zip" />
+    <FileName val="Main:textpools-es-r1794429036.zip" />
     <Language val="es" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="8206" />
     <UncompressedFileSize val="8208" />
-    <IndexFileCRC val="1025566412" />
+    <IndexFileCRC val="623975493" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-de-r1791844033.zip" />
+    <FileName val="Main:textpools-de-r1794429036.zip" />
     <Language val="de" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="7742" />
     <UncompressedFileSize val="7745" />
-    <IndexFileCRC val="449761074" />
+    <IndexFileCRC val="418606891" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-da-r1791844033.zip" />
+    <FileName val="Main:textpools-da-r1794429036.zip" />
     <Language val="da" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
-    <FileSize val="8603" />
-    <UncompressedFileSize val="9023" />
-    <IndexFileCRC val="1132853256" />
+    <FileSize val="8593" />
+    <UncompressedFileSize val="9008" />
+    <IndexFileCRC val="1511096034" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:gamescripts-r1791845555.zip" />
+    <FileName val="Main:gamescripts-r1794429364.zip" />
     <Language val="all" />
   </Package>
   <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
     <LocalDir name="dlc" />
     <FileSize val="7415" />
     <UncompressedFileSize val="7418" />
-    <IndexFileCRC val="799942352" />
+    <IndexFileCRC val="1388430182" />
     <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
     <Version val="1" />
-    <FileName val="Main:textpools-en-r1791844033.zip" />
+    <FileName val="Main:textpools-en-r1794429036.zip" />
     <Language val="en" />
   </Package>
   <InitialPackages>
@@ -174,170 +174,170 @@
       <LocalDir name="dlc" />
       <FileSize val="8213" />
       <UncompressedFileSize val="8215" />
-      <IndexFileCRC val="2377080170" />
+      <IndexFileCRC val="3057085334" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-zh-r1791844033.zip" />
+      <FileName val="Main:textpools-zh-r1794429036.zip" />
       <Language val="zh" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="7961" />
       <UncompressedFileSize val="7963" />
-      <IndexFileCRC val="2119779053" />
+      <IndexFileCRC val="1650216190" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-tr-r1791844033.zip" />
+      <FileName val="Main:textpools-tr-r1794429036.zip" />
       <Language val="tr" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="10445" />
       <UncompressedFileSize val="10447" />
-      <IndexFileCRC val="2757820300" />
+      <IndexFileCRC val="158538467" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-th-r1791844033.zip" />
+      <FileName val="Main:textpools-th-r1794429036.zip" />
       <Language val="th" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="8158" />
       <UncompressedFileSize val="8161" />
-      <IndexFileCRC val="2474594857" />
+      <IndexFileCRC val="2390058488" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-tc-r1791844033.zip" />
+      <FileName val="Main:textpools-tc-r1794429036.zip" />
       <Language val="tc" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="7354" />
       <UncompressedFileSize val="7357" />
-      <IndexFileCRC val="2543701617" />
+      <IndexFileCRC val="1792711638" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-sv-r1791844033.zip" />
+      <FileName val="Main:textpools-sv-r1794429036.zip" />
       <Language val="sv" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="9543" />
       <UncompressedFileSize val="9545" />
-      <IndexFileCRC val="446211486" />
+      <IndexFileCRC val="1463847039" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-ru-r1791844033.zip" />
+      <FileName val="Main:textpools-ru-r1794429036.zip" />
       <Language val="ru" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="7958" />
       <UncompressedFileSize val="7960" />
-      <IndexFileCRC val="2970603356" />
+      <IndexFileCRC val="3155419629" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-pt-r1791844033.zip" />
+      <FileName val="Main:textpools-pt-r1794429036.zip" />
       <Language val="pt" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="7488" />
       <UncompressedFileSize val="7490" />
-      <IndexFileCRC val="304412313" />
+      <IndexFileCRC val="327203925" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-no-r1791844033.zip" />
+      <FileName val="Main:textpools-no-r1794429036.zip" />
       <Language val="no" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="7695" />
       <UncompressedFileSize val="7697" />
-      <IndexFileCRC val="1813613358" />
+      <IndexFileCRC val="4243757312" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-nl-r1791844033.zip" />
+      <FileName val="Main:textpools-nl-r1794429036.zip" />
       <Language val="nl" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="8563" />
       <UncompressedFileSize val="8565" />
-      <IndexFileCRC val="1068660937" />
+      <IndexFileCRC val="2451798604" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-ko-r1791844033.zip" />
+      <FileName val="Main:textpools-ko-r1794429036.zip" />
       <Language val="ko" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="7884" />
       <UncompressedFileSize val="7886" />
-      <IndexFileCRC val="845794293" />
+      <IndexFileCRC val="2493681386" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-it-r1791844033.zip" />
+      <FileName val="Main:textpools-it-r1794429036.zip" />
       <Language val="it" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="8237" />
       <UncompressedFileSize val="8239" />
-      <IndexFileCRC val="1142304716" />
+      <IndexFileCRC val="2707580262" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-fr-r1791844033.zip" />
+      <FileName val="Main:textpools-fr-r1794429036.zip" />
       <Language val="fr" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="7835" />
       <UncompressedFileSize val="7837" />
-      <IndexFileCRC val="2490974174" />
+      <IndexFileCRC val="1666963319" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-es-r1791844033.zip" />
+      <FileName val="Main:textpools-es-r1794429036.zip" />
       <Language val="es" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="8206" />
       <UncompressedFileSize val="8208" />
-      <IndexFileCRC val="1025566412" />
+      <IndexFileCRC val="623975493" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-de-r1791844033.zip" />
+      <FileName val="Main:textpools-de-r1794429036.zip" />
       <Language val="de" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="7742" />
       <UncompressedFileSize val="7745" />
-      <IndexFileCRC val="449761074" />
+      <IndexFileCRC val="418606891" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-da-r1791844033.zip" />
+      <FileName val="Main:textpools-da-r1794429036.zip" />
       <Language val="da" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
-      <FileSize val="8603" />
-      <UncompressedFileSize val="9023" />
-      <IndexFileCRC val="1132853256" />
+      <FileSize val="8593" />
+      <UncompressedFileSize val="9008" />
+      <IndexFileCRC val="1511096034" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:gamescripts-r1791845555.zip" />
+      <FileName val="Main:gamescripts-r1794429364.zip" />
       <Language val="all" />
     </Package>
     <Package platform="all" unzip="false" minVersion="4.69.0" tier="all" xml="" type="" ignore="false">
       <LocalDir name="dlc" />
       <FileSize val="7415" />
       <UncompressedFileSize val="7418" />
-      <IndexFileCRC val="799942352" />
+      <IndexFileCRC val="1388430182" />
       <IndexFileSig val="You should patch the APK/IPA to bypass this!" />
       <Version val="1" />
-      <FileName val="Main:textpools-en-r1791844033.zip" />
+      <FileName val="Main:textpools-en-r1794429036.zip" />
       <Language val="en" />
     </Package>
   </InitialPackages>

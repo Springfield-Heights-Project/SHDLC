@@ -276,6 +276,7 @@
 		<BSv2 name="Brazier" />
 		<AmbientSound soundKit="Brazier" />
 		<Cost donuts="3" />
+		<LightSource type="fire" x="0" y="-185" radius="460" strength="0.95" headRadius="150" />
 	</Building>
 	<Building id="167520" name="GiantMushrooms" type="Decoration" xpValue="0">
 		<Unique value="false" />
@@ -528,6 +529,7 @@
 		<RatingElem service="10" />
 		<BSv2 name="PaganBonfire" />
 		<AmbientSound soundKit="campfire_med" />
+		<LightSource type="fire" x="20" y="-160" groundX="20" groundY="-90" radius="680" strength="1.0" headRadius="240" />
 	</Building>
 	<Building id="167538" name="PaganHut" type="Decoration" xpValue="20">
 		<Cost donuts="20" />

@@ -106,6 +106,7 @@
 		<RatingElem decoration="100" />
 		<Cost donuts="2" />
 		<BSv2 name="FutureStreetLamp" />
+		<LightSource type="lamp" x="0" y="-155" radius="580" strength="0.95" headRadius="150" color="#FFF6B8" />
 	</Building>
 	<Building id="159503" name="VacationToVenusSign" type="AnimatedDecoration" xpValue="100">
 		<Requirements>
@@ -596,6 +597,7 @@
 		<NeutralAnimationController name="HoloNeutral" />
 		<BSv2 name="LampPost_Holo" />
 		<Cost donuts="2" />
+		<LightSource type="lamp" x="0" y="-192" radius="560" strength="0.95" color="#FFE080" />
 	</Building>
 	<Building id="159530" name="HoloRoseBush" type="AnimatedDecoration" xpValue="2" renderTag="greenery">
 		<Requirements>

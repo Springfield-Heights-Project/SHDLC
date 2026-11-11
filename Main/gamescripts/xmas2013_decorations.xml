@@ -274,6 +274,7 @@
 		<Group name="Festive" />
 		<GridType type="beach|grass|dirtpavement|pavement|boardwalk|boardwalkedge|pier|pieredge|iceriver" />
 		<ChainPlacement enabled="true" longerSideFrontFace="true" cameraFollows="true" ignoreFacing="true" />
+		<LightSource type="lamp" x="0" y="-185" radius="580" strength="0.95" />
 	</Building>
 	<Building id="9517" name="LampPostFestiveBell" type="Decoration" xpValue="40">
 		<Sell allowed="false" storeoverride="true" />
@@ -283,6 +284,7 @@
 		<Group name="Festive" />
 		<GridType type="beach|grass|dirtpavement|pavement|boardwalk|boardwalkedge|pier|pieredge|iceriver" />
 		<ChainPlacement enabled="true" longerSideFrontFace="true" cameraFollows="true" ignoreFacing="true" />
+		<LightSource type="lamp" x="0" y="-185" radius="580" strength="0.95" />
 	</Building>
 	<Building id="9518" name="LampPostFestiveWreath" type="Decoration" xpValue="0">
 		<Sell allowed="false" storeoverride="true" />
@@ -292,6 +294,7 @@
 		<Group name="Festive" />
 		<GridType type="beach|grass|dirtpavement|pavement|boardwalk|boardwalkedge|pier|pieredge|iceriver" />
 		<ChainPlacement enabled="true" longerSideFrontFace="true" cameraFollows="true" ignoreFacing="true" />
+		<LightSource type="lamp" x="0" y="-185" radius="580" strength="0.95" />
 	</Building>
 	<Building id="9519" name="FestiveCandycane" type="Decoration" xpValue="125">
 		<Sell allowed="false" storeoverride="true" />

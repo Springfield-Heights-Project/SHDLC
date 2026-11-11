@@ -104,5 +104,6 @@
 		<BSv2 name="MoneyToBurnFirepit" flippedname="MoneyToBurnFirepitFlipped" overrideFootprintFile="bwbuildstates" overrideFootprintTiles="boardwalk|boardwalkedge|pier|pieredge|pavement|dirtpavement" overrideFlatFootprint="false" />
 		<Cost donuts="20" />
 		<SoundKit event="BuildingTouched" name="bld_MountainLodge_tap" />
+		<LightSource type="fire" x="0" y="-155" groundY="-60" radius="520" strength="0.95" headRadius="170" />
 	</Building>
 </Buildings>

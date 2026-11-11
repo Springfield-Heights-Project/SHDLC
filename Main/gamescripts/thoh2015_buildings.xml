@@ -45,6 +45,7 @@
 			</Requirements>
 			<Script onButtonPressed="THOH2015_Scripts:GoToBossFightJobList" />
 		</ScriptTrigger>
+		<LightSource type="fire" x="-5" y="-270" groundX="-5" groundY="-180" radius="560" strength="1.0" headRadius="180" />
 	</Building>
 	<Building id="122001" name="SpookyCabin" type="Building" xpValue="200">
 		<Requirements>

@@ -191,6 +191,7 @@
 		<ChainPlacement enabled="true" cameraFollows="true" ignoreFacing="true" />
 		<BSv2 name="BentOverLamppost" />
 		<Cost money="2500" />
+		<LightSource type="lamp" x="45" y="-68" radius="520" strength="0.90" headRadius="115" />
 	</Building>
 	<Building id="153511" name="TheCollectorLuciteStatue" type="Decoration" xpValue="0">
 		<Requirements>

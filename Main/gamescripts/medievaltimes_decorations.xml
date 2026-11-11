@@ -340,6 +340,7 @@
 			<Subland value="Krustyland" />
 		</Sublands>
 		<AmbientSound soundKit="dec_Flaming_Torch" />
+		<LightSource type="fire" x="0" y="-210" radius="430" strength="0.95" headRadius="110" />
 	</Building>
 	<Building id="32519" name="ChickenCoop" type="AnimatedDecoration" xpValue="15">
 		<Unique value="false" />

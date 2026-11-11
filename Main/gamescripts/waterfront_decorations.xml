@@ -129,6 +129,7 @@
 		<GridType type="boardwalk|boardwalkedge|pier|pieredge|grass|dirtpavement|pavement" />
 		<RatingElem decoration="110" />
 		<ChainPlacement enabled="true" longerSideFrontFace="true" cameraFollows="true" ignoreFacing="true" />
+		<LightSource type="lamp" x="0" y="-275" radius="600" strength="0.95" color="#C8FFEB" />
 	</Building>
 	<Building id="2256" name="BoardwalkFence" type="Decoration" xpValue="27" renderTag="fence">
 		<VisibilityRequirements>

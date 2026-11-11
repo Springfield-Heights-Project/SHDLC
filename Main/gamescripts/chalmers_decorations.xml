@@ -62,6 +62,7 @@
 		<GridType type="beach|grass|pavement|dirtpavement" />
 		<ChainPlacement enabled="true" longerSideFrontFace="true" cameraFollows="true" ignoreFacing="true" />
 		<AmbientSound soundKit="campfire_med" />
+		<LightSource type="fire" x="0" y="-60" radius="480" strength="0.95" headRadius="140" />
 	</Building>
 	<Building id="3703" name="RobbyTheAutomaton" type="AnimatedDecoration" xpValue="40">
 		<VisibilityRequirements>
