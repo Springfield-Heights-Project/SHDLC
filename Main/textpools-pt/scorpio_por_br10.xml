@@ -39994,14 +39994,14 @@ Clausco: o pessoal “Por Que Será que Estão Fazendo Isto”.</item>
     <item suffix="3_dlg_start_4_lisa">Muito melhor. Feliz Dia de Ação de Graças!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">Feliz Dia de Ação de Graças 2015</item>
-    <item suffix="2_1_name">Feliz… Dia de Ação de Graças 2015</item>
+    <item suffix="1_name">Feliz Dia de Ação de Graças</item>
+    <item suffix="2_1_name">Feliz… Dia de Ação de Graças</item>
     <item suffix="3_dlg_start_1_systemmessage">No espírito da ação de graças, receba 7 rosquinhas por conta da casa!</item>
     <item suffix="3_dlg_start_2_homer">Só 7 rosquinhas?! Isso é nada, comparado com os presentes das festas do ano passado.</item>
     <item suffix="3_dlg_start_3_systemmessage">Tem razão. Sempre estamos ouvindo, então receba mais 5 rosquinhas!</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">Feliz Dia de Ação de Graças 2015, Idiota</item>
+    <item suffix="1_name">Feliz Dia de Ação de Graças, Idiota</item>
     <item suffix="3_dlg_start_1_homer">Eles vão aumentar o salário mínimo na usina. O que significa que suas 12 rosquinhas não valem mais tanto para mim.</item>
     <item suffix="3_dlg_start_2_homer">E essa mudança climática? Nós precisamos de um estoque de rosquinhas para nos aquecer!</item>
     <item suffix="3_dlg_start_3_systemmessage">Certo, está bem. Receba mais algumas. Mas não arrisque a sua sorte, Idiota de Ação de Graças.</item>
@@ -111113,7 +111113,7 @@ Ele não estava morto ou coisa parecida?</item>
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Termine Glu, Glu, Trabalho e Rebu até 30 de novembro para desbloquear um trabalho animado especial do Homer Tamanho Família!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Termine Glu, Glu, Trabalho e Rebu até 1º de dezembro para desbloquear um trabalho animado especial do Homer Tamanho Família!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Termine Glu, Glu, Trabalho e Rebu até 5 de dezembro para desbloquear um trabalho animado especial do Homer Tamanho Família!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Trabalhando Duro</item>

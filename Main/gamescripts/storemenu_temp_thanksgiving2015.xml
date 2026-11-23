@@ -1,0 +1,259 @@
+<StoreMenuIncludes>
+  <Categories>
+    <Category name="Thanksgiving2015" title="UI_TG2015_EventTitle" icon="ICO_MHUD_Thanksgiving2015_Store" emptyText="UI_StoreEmpty" sortList="false" newestFirst="false" eventCategory="true">
+      <Requirements>
+        <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <ObjectSet name="ThanksGiving2015_PigglysSuperSmorg" />
+      <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasino" />
+      <ObjectSet name="ThanksGiving2015_WorkFromHomeStation" />
+      <ObjectSet name="ThanksGiving2015_HeimlichMachine" />
+      <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasinoSign" />
+      <ObjectSet name="ThanksGiving2015_CagedTomTurkey" />
+      <ObjectSet name="ThanksGiving2015_SacaPuritanCombo" />
+      <ObjectSet name="ThanksGiving2015_PuritanFlanders" />
+      <ObjectSet name="ThanksGiving2015_Sacagawea" />
+      <ObjectSet name="ThanksGiving2015_BartBalloon" />
+      <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSnowball2" />
+      <ObjectSet name="ThanksGiving2015_TheGrumpleParadeBalloon" />
+      <ObjectSet name="ThanksGiving2015_StampyParadeBalloon" />
+      <ObjectSet name="ThanksGiving2015_RustyTheClownParadeBalloon" />
+      <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonBlinky" />
+      <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSantasLittle" />
+      <ObjectSet name="ThanksGiving2015_FeverCabin" />
+      <ObjectSet name="ThanksGiving2015_MapleTree" />
+      <ObjectSet name="ThanksGiving2015_WillowTree" />
+      <ObjectSet name="ThanksGiving2015_WildlifeSanctuary" />
+      <ObjectSet name="ThanksGiving2015_SpringfieldFalls" />
+      <ObjectSet name="ThanksGiving2015_AncientOrnamentalPond" />
+      <ObjectSet name="ThanksGiving2015_HotSprings" />
+      <ObjectSet name="ThanksGiving2015_BearCave" />
+    </Category>
+  </Categories>
+  <Objects>
+    <ScriptObject name="EnterThanksgiving2015Category" title="UI_TG2015_EventTitle" icon="ICO_STOR_Single_Thanksgiving2015" buttonText="UI_GoTo" buttonColour="BD2B2BFF" script="Thanksgiving2015_Scripts:EnterThanksgivingCategory" recommendationColours="EventCategory" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End">
+      <Requirements>
+        <Requirement type="variable" variable="Thanksgiving2015_StoreAvailable" />
+      </Requirements>
+    </ScriptObject>
+    <ObjectSet name="ThanksGiving2015_BartBalloon">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="134502" type="building" name="BartBalloon" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_WorkFromHomeStation">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="134503" type="building" name="WorkFromHomeStation" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_SacaPuritanCombo">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+        <Requirement type="character" name="Lisa" unlockedskin="Sacagawea" not="true" />
+        <Requirement type="character" name="Ned" unlockedskin="PuritanFlanders" not="true" />
+      </Requirements>
+      <Object id="134005" type="consumable" name="SacaPuritanCombo" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_PuritanFlanders">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+        <Requirement type="character" name="Lisa" unlockedskin="Sacagawea" />
+        <Requirement type="character" name="Ned" unlockedskin="PuritanFlanders" not="true" />
+      </Requirements>
+      <Object id="43000" type="consumable" name="PuritanFlanders" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_Sacagawea">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+        <Requirement type="character" name="Lisa" unlockedskin="Sacagawea" not="true" />
+        <Requirement type="character" name="Ned" unlockedskin="PuritanFlanders" />
+      </Requirements>
+      <Object id="7000" type="consumable" name="Sacagawea" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_Turkey">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+        <Requirement type="character" name="Lisa" unlockedskin="Sacagawea" not="true" />
+        <Requirement type="character" name="Ned" unlockedskin="PuritanFlanders" />
+      </Requirements>
+      <Object id="5001" type="character" name="Turkey" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSnowball2">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="1094" type="building" name="ThanksGivingBalloonSnowball2" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_TheGrumpleParadeBalloon">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="7503" type="building" name="TheGrumpleParadeBalloon" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_StampyParadeBalloon">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="7502" type="building" name="StampyParadeBalloon" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_HeimlichMachine">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="41001" type="building" name="HeimlichMachine" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_CagedTomTurkey">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="41002" type="building" name="CagedTomTurkey" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_RustyTheClownParadeBalloon">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="7500" type="building" name="RustyTheClownParadeBalloon" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonBlinky">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="1093" type="building" name="ThanksGivingBalloonBlinky" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSantasLittle">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="1096" type="building" name="ThanksGivingBalloonSantasLittle" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasino">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="7000" type="building" name="CaesarsPowWowCasino" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasinoSign">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="7504" type="building" name="CaesarsPowWowCasinoSign" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_PigglysSuperSmorg">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="40750" type="building" name="PigglysSuperSmorg" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_WildlifeSanctuary">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="166502" type="building" name="WildlifeSanctuary" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_AncientOrnamentalPond">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="128500" type="building" name="AncientOrnamentalPond" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_HotSprings">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="145523" type="building" name="HotSprings" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_SpringfieldFalls">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="1241" type="building" name="SpringfieldFalls" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_BearCave">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="135500" type="building" name="BearCave" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_MapleTree">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="166504" type="building" name="MapleTree" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_WillowTree">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="166503" type="building" name="WillowTree" />
+    </ObjectSet>
+    <ObjectSet name="ThanksGiving2015_FeverCabin">
+      <Requirements>
+        <Requirement type="reqList" location="ThanksGiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="42509" type="building" name="FeverCabin" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_End" />
+    </ObjectSet>
+  </Objects>
+  <Buildings>
+    <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasino" />
+    <ObjectSet name="ThanksGiving2015_PigglysSuperSmorg" />
+  </Buildings>
+  <Characters>
+    <ObjectSet name="ThanksGiving2015_SacaPuritanCombo" />
+    <ObjectSet name="ThanksGiving2015_PuritanFlanders" />
+    <ObjectSet name="ThanksGiving2015_Sacagawea" />
+    <ObjectSet name="ThanksGiving2015_Turkey" />
+  </Characters>
+  <Decorations>
+    <ObjectSet name="ThanksGiving2015_BartBalloon" />
+    <ObjectSet name="ThanksGiving2015_WorkFromHomeStation" />
+    <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSnowball2" />
+    <ObjectSet name="ThanksGiving2015_TheGrumpleParadeBalloon" />
+    <ObjectSet name="ThanksGiving2015_StampyParadeBalloon" />
+    <ObjectSet name="ThanksGiving2015_HeimlichMachine" />
+    <ObjectSet name="ThanksGiving2015_CagedTomTurkey" />
+    <ObjectSet name="ThanksGiving2015_RustyTheClownParadeBalloon" />
+    <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonBlinky" />
+    <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSantasLittle" />
+    <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasinoSign" />
+    <ObjectSet name="ThanksGiving2015_WildlifeSanctuary" />
+    <ObjectSet name="ThanksGiving2015_AncientOrnamentalPond" />
+    <ObjectSet name="ThanksGiving2015_HotSprings" />
+    <ObjectSet name="ThanksGiving2015_SpringfieldFalls" />
+    <ObjectSet name="ThanksGiving2015_BearCave" />
+    <ObjectSet name="ThanksGiving2015_MapleTree" />
+    <ObjectSet name="ThanksGiving2015_WillowTree" />
+    <ObjectSet name="ThanksGiving2015_FeverCabin" />
+  </Decorations>
+  <Premium>
+    <ObjectSet name="ThanksGiving2015_SacaPuritanCombo" />
+    <ObjectSet name="ThanksGiving2015_PuritanFlanders" />
+    <ObjectSet name="ThanksGiving2015_Sacagawea" />
+    <ObjectSet name="ThanksGiving2015_TheGrumpleParadeBalloon" />
+    <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSnowball2" />
+    <ObjectSet name="ThanksGiving2015_WorkFromHomeStation" />
+    <ObjectSet name="ThanksGiving2015_BartBalloon" />
+    <ObjectSet name="ThanksGiving2015_StampyParadeBalloon" />
+    <ObjectSet name="ThanksGiving2015_HeimlichMachine" />
+    <ObjectSet name="ThanksGiving2015_CagedTomTurkey" />
+    <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasino" />
+    <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasinoSign" />
+    <ObjectSet name="ThanksGiving2015_PigglysSuperSmorg" />
+    <ObjectSet name="ThanksGiving2015_Turkey" />
+    <ObjectSet name="ThanksGiving2015_WildlifeSanctuary" />
+    <ObjectSet name="ThanksGiving2015_HotSprings" />
+    <ObjectSet name="ThanksGiving2015_SpringfieldFalls" />
+    <ObjectSet name="ThanksGiving2015_BearCave" />
+    <ObjectSet name="ThanksGiving2015_FeverCabin" />
+  </Premium>
+  <Nature>
+    <ObjectSet name="ThanksGiving2015_WildlifeSanctuary" />
+    <ObjectSet name="ThanksGiving2015_AncientOrnamentalPond" />
+    <ObjectSet name="ThanksGiving2015_HotSprings" />
+    <ObjectSet name="ThanksGiving2015_SpringfieldFalls" />
+    <ObjectSet name="ThanksGiving2015_BearCave" />
+    <ObjectSet name="ThanksGiving2015_MapleTree" />
+    <ObjectSet name="ThanksGiving2015_WillowTree" />
+  </Nature>
+</StoreMenuIncludes>

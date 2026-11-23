@@ -39991,14 +39991,14 @@ Claus Co.: the “I Wonder Why They’re Doing This” people.</item>
     <item suffix="3_dlg_start_4_lisa">Much better. Happy Thanksgiving!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">Happy Thanksgiving 2015</item>
-    <item suffix="2_1_name">Happy… Thanksgiving 2015</item>
+    <item suffix="1_name">Happy Thanksgiving</item>
+    <item suffix="2_1_name">Happy… Thanksgiving</item>
     <item suffix="3_dlg_start_1_systemmessage">In the spirit of giving thanks, have 7 donuts on the house!</item>
     <item suffix="3_dlg_start_2_homer">Seven lousy donuts?! That's chump change compared to the last few holiday giveaways.</item>
     <item suffix="3_dlg_start_3_systemmessage">You're right. We're always listening, so have 5 more donuts!</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">Happy Thanksgiving 2015, Jerk</item>
+    <item suffix="1_name">Happy Thanksgiving, Jerk</item>
     <item suffix="3_dlg_start_1_homer">They're going to raise the minimum wage at the plant. Which means your 12 donuts aren't worth as much to me anymore.</item>
     <item suffix="3_dlg_start_2_homer">How about that climate change? We need to have a stockpile of donuts to keep us warm!</item>
     <item suffix="3_dlg_start_3_systemmessage">Okay, fine. Have a few more. But don't push your luck, you Thanksgiving jerk.</item>
@@ -111132,7 +111132,7 @@ Mr. Dripley Pt. 5</item>
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Finish Gobble, Gobble, Toil and Trouble by November 30th to unlock a special King-Size Homer animated job!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Finish Gobble, Gobble, Toil and Trouble by December 1st to unlock a special King-Size Homer animated job!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Finish Gobble, Gobble, Toil and Trouble by December 5th to unlock a special King-Size Homer animated job!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Working Hard</item>

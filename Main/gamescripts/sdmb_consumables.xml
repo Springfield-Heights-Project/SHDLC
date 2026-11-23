@@ -180,7 +180,10 @@
 	</Consumable>
 	<Consumable id="992013" name="ShatteredDreamsMysteryBox_StrangeCity" textpoolName="CON_ShatteredDreamsMysteryBox_name" textpoolDesc="CON_SDMB_StrangeCity_desc" preview="true" type="PrizeBox" icon="ICO_STOR_Single_ShatteredDreams_MysteryBox" attributes="SDMB_GameConfig:SDMB_StrangeCity_MysteryBoxGeneralConfig">
 		<VisibilityRequirements>
-			<Requirement type="reqList" location="THOHXXXIV_Requirements:ShatteredDonuts_Available" />
+			<Requirement type="conditional" logic="OR">
+				<Requirement type="reqList" location="THOHXXXIV_Requirements:ShatteredDonuts_Available" />
+				<Requirement type="reqList" location="Thanksgiving2015_Requirements:ShatteredDonuts_Available" />
+			</Requirement>
 		</VisibilityRequirements>
 		<Sell allowed="false" />
 		<Cost ShatteredToken="1" />

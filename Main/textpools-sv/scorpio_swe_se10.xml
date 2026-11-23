@@ -40002,14 +40002,14 @@ Tom Tenn AB: "Undrar varför de gör så här"-folket.</item>
     <item suffix="3_dlg_start_4_lisa">Mycket bättre, trevlig thanksgiving!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">Trevlig thanksgiving 2015</item>
-    <item suffix="2_1_name">Trevlig … thanksgiving 2015</item>
+    <item suffix="1_name">Trevlig thanksgiving</item>
+    <item suffix="2_1_name">Trevlig … thanksgiving</item>
     <item suffix="3_dlg_start_1_systemmessage">Som tack får du 7 munkar alldeles gratis!</item>
     <item suffix="3_dlg_start_2_homer">7 ynka munkar? Löjligt i jämförelse med de senaste högtidspresenterna.</item>
     <item suffix="3_dlg_start_3_systemmessage">Absolut, du har rätt. Ta 5 munkar till då.</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">Trevlig thanksgiving 2015, taskmört</item>
+    <item suffix="1_name">Trevlig thanksgiving, taskmört</item>
     <item suffix="3_dlg_start_1_homer">De ska höja minimumlönen på kraftverket. Så de där 12 munkarna är inte lika mycket värda för mig längre.</item>
     <item suffix="3_dlg_start_2_homer">Klimatet då? Vi behöver en hel hög munkar om vi ska kunna hålla oss varma!</item>
     <item suffix="3_dlg_start_3_systemmessage">Okej då. Här får du några till, men nu får det vara nog din otacksamma thanksgiving-skurk.</item>
@@ -111173,7 +111173,7 @@ När djurplågeri är inom lagen!</item>
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Gör klart Kalkoner och kakafoni och lås upp ett animerat jobb åt kungligt stora Homer!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Gör klart Kalkoner och kakafoni innan den 1 december och lås upp ett animerat jobb åt kungligt stora Homer!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Gör klart Kalkoner och kakafoni innan den 5 december och lås upp ett animerat jobb åt kungligt stora Homer!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Jobbar hårt</item>

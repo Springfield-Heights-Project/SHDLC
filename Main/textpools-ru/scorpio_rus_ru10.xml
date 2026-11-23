@@ -40008,14 +40008,14 @@
     <item suffix="3_dlg_start_4_lisa">Так-то лучше. Счастливого Дня благодарения!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">С Днем благодарения 2015</item>
-    <item suffix="2_1_name">С Днем… благодарения 2015</item>
+    <item suffix="1_name">С Днем благодарения</item>
+    <item suffix="2_1_name">С Днем… благодарения</item>
     <item suffix="3_dlg_start_1_systemmessage">В знак духа благодарения получи 7 пончиков бесплатно!</item>
     <item suffix="3_dlg_start_2_homer">Какие-то жалкие 7 пончиков?! Да это копейки по сравнением с тем, что давали за прошлые праздники.</item>
     <item suffix="3_dlg_start_3_systemmessage">Правильно. Мы же всегда слушаем, поэтому держи ещё 5 пончиков!</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">С Днем благодарения 2015, придурок</item>
+    <item suffix="1_name">С Днем благодарения, придурок</item>
     <item suffix="3_dlg_start_1_homer">На станции минимальную зарплату собираются поднять. А это значит, что эти 12 пончиков теперь - не так уж и много.</item>
     <item suffix="3_dlg_start_2_homer">А как насчёт смены климата? Нам понадобится целая куча пончиков для обогрева!</item>
     <item suffix="3_dlg_start_3_systemmessage">Ну ладно. Вот, ещё держи. Но не испытывай больше судьбу. С Днём благодарения, придурок.</item>
@@ -111180,7 +111180,7 @@
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Заверши цепочку "Кулдык, кулдык, заботы и труды" до 30-го ноября и открой анимированное задание для гигантского Гомера!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Заверши цепочку "Кулдык, кулдык, заботы и труды" до 1-го декабря и открой анимированное задание для гигантского Гомера!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Заверши цепочку "Кулдык, кулдык, заботы и труды" до 5-го декабря и открой анимированное задание для гигантского Гомера!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Усердный труд</item>

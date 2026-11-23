@@ -40002,14 +40002,14 @@ Clausco : "Mais pourquoi sont-ils aussi gentils ?", comme le dit leur fameux s
     <item suffix="3_dlg_start_4_lisa">C'est nettement mieux ! Joyeux Thanksgiving !</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">Joyeux Thanksgiving 2015</item>
-    <item suffix="2_1_name">Joyeux… Thanksgiving 2015</item>
+    <item suffix="1_name">Joyeux Thanksgiving</item>
+    <item suffix="2_1_name">Joyeux… Thanksgiving</item>
     <item suffix="3_dlg_start_1_systemmessage">Pour Thanksgiving, nous vous offrons gracieusement 7 donuts !</item>
     <item suffix="3_dlg_start_2_homer">Quoi, sept pauvres donuts ?! Tu parles d'une offre généreuse…</item>
     <item suffix="3_dlg_start_3_systemmessage">Ce n'est pas faux. Allez, pour la peine, voici 5 donuts supplémentaires !</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">Joyeux Thanksgiving 2015 ! Et de rien !</item>
+    <item suffix="1_name">Joyeux Thanksgiving ! Et de rien !</item>
     <item suffix="3_dlg_start_1_homer">Ils vont augmenter le salaire minimum, à la centrale. Alors vos 12 donuts vont perdre de leur valeur.</item>
     <item suffix="3_dlg_start_2_homer">Sans parler que l'hiver approche ! On va avoir besoin de tout plein de donuts pour se tenir chaud !</item>
     <item suffix="3_dlg_start_3_systemmessage">C'est bon, en voilà encore quelques-uns. Mais on va s'arrêter là, hein ! Thanksgiving ou non, ça suffit comme ça.</item>
@@ -111143,7 +111143,7 @@ Puisse Dieu exaucer ma prière !</item>
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Terminez la quête "L'appétit vient en mangeant" avant le 30 novembre afin de débloquer une mission animée pour Super Big Homer !</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Terminez la quête "L'appétit vient en mangeant" avant le 1er décembre afin de débloquer une mission animée pour Super Big Homer !</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Terminez la quête "L'appétit vient en mangeant" avant le 5 décembre afin de débloquer une mission animée pour Super Big Homer !</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Dur labeur</item>

@@ -1,0 +1,15 @@
+<Requirements>
+	<StoreCategory_Unlocked>
+    <Requirement type="quest" quest="MyPad" />
+		<Requirement type="variable" variable="Thanksgiving2015_StoreAvailable" />
+    <Requirement type="time" start="Thanksgiving2015_Day" end="Thanksgiving2015_End" />
+	</StoreCategory_Unlocked>
+	<ShatteredDonuts_Available>
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="quest" quest="KingSizeThanksgiving_5" />
+			<Requirement type="time" start="Thanksgiving2015_End" end="Thanksgiving2015_ShatteredDreamsEnd" triggerEvent="true" />
+		</Requirement>
+		<Requirement type="time" end="Thanksgiving2015_ShatteredDreamsEnd" triggerEvent="true" />
+	</ShatteredDonuts_Available>
+</Requirements>
+

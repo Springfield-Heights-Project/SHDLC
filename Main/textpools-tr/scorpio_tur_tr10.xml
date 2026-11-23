@@ -40001,14 +40001,14 @@ Claus Co: "Bu İnsanların Ne Yaptığını Merak Ediyorum" insanları.</item>
     <item suffix="3_dlg_start_4_lisa">Daha iyi. Şükran Gününüz kutlu olsun!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">2015 Şükran Gününüz Kutlu Olsun</item>
-    <item suffix="2_1_name">2015 Şükran Gününüz Kutlu Olsun</item>
+    <item suffix="1_name">Şükran Gününüz Kutlu Olsun</item>
+    <item suffix="2_1_name">Şükran Gününüz Kutlu Olsun</item>
     <item suffix="3_dlg_start_1_systemmessage">Şükran günü münasebetiyle, 7 donut bizden!</item>
     <item suffix="3_dlg_start_2_homer">7 dandik donut mu?! Önceki tatillerdeki hediyelere nispeten bu çer çöp be.</item>
     <item suffix="3_dlg_start_3_systemmessage">Haklısın. Sizleri daima dinleriz, bu yüzden 5 donut daha alın!</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">2015 Şükran Günün Kutlu Olsun, Serseri</item>
+    <item suffix="1_name">Şükran Günün Kutlu Olsun, Serseri</item>
     <item suffix="3_dlg_start_1_homer">Tesisteki asgari ücrete zam yapacaklar. Yani 12 donutunuz benim için artık o kadar da değerli değil.</item>
     <item suffix="3_dlg_start_2_homer">Hem iklim değişikliği ne olacak? Bizi sıcak tutması için yığınla donuta ihtiyacımız var!</item>
     <item suffix="3_dlg_start_3_systemmessage">Tamam, peki. Birkaç tane daha al. Ama şansını daha fazla zorlama seni Şükran Günü yüzsüzü.</item>
@@ -111113,7 +111113,7 @@ onun beynini duvara yapıştıran Maggie oldu</item>
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Özel bir Battal Boy Homer animasyonlu işi açmak için 30 Kasım'a kadar Gulu Gulu, Zahmetli ve Zorlu görevlerini bitir!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Özel bir Battal Boy Homer animasyonlu işi açmak için 1 Aralık’a kadar Gulu Gulu, Zahmetli ve Zorlu görevlerini bitir!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Özel bir Battal Boy Homer animasyonlu işi açmak için 5 Aralık’a kadar Gulu Gulu, Zahmetli ve Zorlu görevlerini bitir!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Sıkı Çalışma</item>

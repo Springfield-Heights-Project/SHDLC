@@ -5144,7 +5144,7 @@ aktuelle mission og få belønningen.</item>
     <item suffix="shattereddreams_mysteryboxtoken_15">15 knuste poletter!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Knuste poletter</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Knust polet</item>
-    <item suffix="shattereddreams_notif">Du har gennemført denne begivenhed, så Knuste drømme-mysteriekassen er tilgængelig indtil en uge efter begivenheden slutter. Og så får du tre knuste poletter!</item>
+    <item suffix="shattereddreams_notif">Du har gennemført denne begivenhed, så Knuste drømme-mysteriekassen er tilgængelig indtil en uge efter begivenheden slutter. Og så får du seks knuste poletter!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Vind præmierne fra dine knuste drømme!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Opdateret med kun ikke-unikke genstande!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Hver Knuste drømme-kasse indeholder nye tematiske genstande og fås frem til næste begivenhed.</item>
@@ -6139,7 +6139,7 @@ Bekæmp kriminelle!</item>
     <item suffix="tg2015_drumsticksplural">Kalkunlår</item>
     <item suffix="tg2015_drumstickssingle">Kalkunlår</item>
     <item suffix="tg2015_eventend">30. november</item>
-    <item suffix="tg2015_eventend_dec">1. december</item>
+    <item suffix="tg2015_eventend_dec">5. december</item>
     <item suffix="tg2015_eventtitle">Pludr, pludr, slid og sludder</item>
     <item suffix="tg2015_expired_1">Tiden er udløbet! Gennemfør den aktuelle mission for at optjene belønningen.</item>
     <item suffix="tg2015_expires24_1">{0} ender om {1}:{2}! Spild ikke endnu en Thanksgiving med venner og familie i stedet for at spille dette spil!</item>
@@ -6149,7 +6149,7 @@ Bekæmp kriminelle!</item>
     <item suffix="tg2015_hubtext_expired">Kom snart tilbage efter flere eventyr i Springfield!</item>
     <item suffix="tg2015_hubtext_locked">Fortsæt historien for at nå frem til denne mission!</item>
     <item suffix="tg2015_intropanel_bottomtext">Gennemfør alle missioner inden 30. november for at få helt nyt indhold!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Gennemfør alle missioner inden 1. december for at få helt nyt indhold!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Gennemfør alle missioner inden 5. december for at få helt nyt indhold!</item>
     <item suffix="tg2015_intropanel_textcolumn1">Det er Thanksgiving; alle skændes om den bedste måde at tilberede en kalkun!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer er dommer for Springfields Kalkunkonfrontation. Hvis middag vinder?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Kan Homer spise det hele og leve videre?</item>

@@ -40008,14 +40008,14 @@ Kerstman Co.: de 'geen idee waarom ze dit doen'-mensen.</item>
     <item suffix="3_dlg_start_4_lisa">Dat klinkt al beter. Gelukkige Thanksgiving!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">Gelukkige Thanksgiving 2015</item>
-    <item suffix="2_1_name">Gelukkige… Thanksgiving 2015</item>
+    <item suffix="1_name">Gelukkige Thanksgiving</item>
+    <item suffix="2_1_name">Gelukkige… Thanksgiving</item>
     <item suffix="3_dlg_start_1_systemmessage">In de sfeer van dankgeven, geven wij je 7 donuts voor niks!</item>
     <item suffix="3_dlg_start_2_homer">7 miezerige donuts?! Dat is niks vergeleken met de cadeaus van de afgelopen feestdagen.</item>
     <item suffix="3_dlg_start_3_systemmessage">Je hebt gelijk. We luisteren altijd, dus hier heb je nog 5 donuts!</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">Gelukkige Thanksgiving 2015, eikel</item>
+    <item suffix="1_name">Gelukkige Thanksgiving, eikel</item>
     <item suffix="3_dlg_start_1_homer">Ze gaan het minimumloon verhogen bij de centrale. Dat betekent dat 12 donuts niet meer zoveel waard zijn.</item>
     <item suffix="3_dlg_start_2_homer">Door al die klimaatveranderingen hebben we een flinke voorraad donuts nodig om ons warm te houden!</item>
     <item suffix="3_dlg_start_3_systemmessage">Oké, vooruit. Hier heb je er nog een paar, maar meer krijg je niet, Thanksgiving-eikel.</item>
@@ -111216,7 +111216,7 @@ druiper, deel 5</item>
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Voltooi 'Groot formaat, grote moeite' voor 30 november en ontgrendel een speciale geanimeerde klus voor Grote Homer!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Voltooi 'Groot formaat, grote moeite' voor 1 december en ontgrendel een speciale geanimeerde klus voor Grote Homer!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Voltooi 'Groot formaat, grote moeite' voor 5 december en ontgrendel een speciale geanimeerde klus voor Grote Homer!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Hard werken</item>

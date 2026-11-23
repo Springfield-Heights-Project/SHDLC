@@ -40004,14 +40004,14 @@ Babbo Co: la gente di "Mi chiedo perché facciano queste cose".</item>
     <item suffix="3_dlg_start_4_lisa">Molto meglio. Buon Ringraziamento!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">Buon Ringraziamento 2015</item>
-    <item suffix="2_1_name">Buon… Ringraziamento 2015</item>
+    <item suffix="1_name">Buon Ringraziamento</item>
+    <item suffix="2_1_name">Buon… Ringraziamento</item>
     <item suffix="3_dlg_start_1_systemmessage">Nello spirito del ringraziamento, ecco 7 ciambelle gratis!</item>
     <item suffix="3_dlg_start_2_homer">7 misere ciambelle?! Sono briciole in confronto ai regali delle ultime festività.</item>
     <item suffix="3_dlg_start_3_systemmessage">Hai ragione. Noi ascoltiamo sempre, quindi ecco altre 5 ciambelle!</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">Buon Ringraziamento 2015, imbecille</item>
+    <item suffix="1_name">Buon Ringraziamento, imbecille</item>
     <item suffix="3_dlg_start_1_homer">Alla centrale intendono alzare il salario minimo. E questo significa che per me le vostre 12 ciambelle non valgono granché.</item>
     <item suffix="3_dlg_start_2_homer">Che dite poi del cambiamento climatico? Ci vogliono montagne di ciambelle per stare al calduccio!</item>
     <item suffix="3_dlg_start_3_systemmessage">OK, d'accordo. Eccone altre. Ma fossi in te non insisterei, imbecille del Ringraziamento.</item>
@@ -111139,7 +111139,7 @@ Mr. Blobby P. 5</item>
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Finisci Abracadagluglu prima del 30 novembre per sbloccare uno speciale lavoro animato Homer extra large!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Finisci Abracadagluglu prima dell'1 dicembre per sbloccare uno speciale lavoro animato Homer extra large!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Finisci Abracadagluglu prima del 5 dicembre per sbloccare uno speciale lavoro animato Homer extra large!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Lavoro duro</item>

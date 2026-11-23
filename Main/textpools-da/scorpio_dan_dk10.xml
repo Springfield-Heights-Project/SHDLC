@@ -40001,14 +40001,14 @@ Claus Co.: "Gad vide, hvorfor de gør det"-folkene.</item>
     <item suffix="3_dlg_start_4_lisa">Meget bedre. Glædelig Thanksgiving!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">Glædelig Thanksgiving 2015</item>
-    <item suffix="2_1_name">Glædelig … Thanksgiving 2015</item>
+    <item suffix="1_name">Glædelig Thanksgiving</item>
+    <item suffix="2_1_name">Glædelig … Thanksgiving</item>
     <item suffix="3_dlg_start_1_systemmessage">I taksigelsens ånd får du her 7 donuts på husets regning!</item>
     <item suffix="3_dlg_start_2_homer">7 elendige donuts?! Det er jo småtterier i forhold til de sidste par helligdage.</item>
     <item suffix="3_dlg_start_3_systemmessage">Du har ret. Vi lytter altid, så her får du 5 donuts til!</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">Glædelig Thanksgiving 2015, din nar</item>
+    <item suffix="1_name">Glædelig Thanksgiving, din nar</item>
     <item suffix="3_dlg_start_1_homer">De hæver minimumslønnen på kraftværket. Så dine 12 donuts betyder ikke så meget for mig mere.</item>
     <item suffix="3_dlg_start_2_homer">Hvad med klimaforandringerne? Vi bliver nødt til at have et kæmpe lager af donuts til at holde os varme!</item>
     <item suffix="3_dlg_start_3_systemmessage">Okay, fint. Her er nogle flere. Men nu synes jeg, du strammer den, din Thanksgiving-nar.</item>
@@ -111175,7 +111175,7 @@ Jeg er muligvis ansvarlig for den “fordrukne” del. Vi må hellere få den in
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Gennemfør Pludr, pludr, slid og sludder inden 30. november for at låse op for et særligt animeret job for Kingsize-Homer!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Gennemfør Pludr, pludr, slid og sludder inden 1. december for at låse op for et særligt animeret job for Kingsize-Homer!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Gennemfør Pludr, pludr, slid og sludder inden 5. december for at låse op for et særligt animeret job for Kingsize-Homer!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Hårdt arbejde</item>

@@ -1,6 +1,6 @@
 ﻿<QuestPackage>
 	<MasterList>
-		<DataID id="134000" name="TurkeyTalk" onDeprecated="delete" endDate="Thanksgiving2015_End" />
+		<DataID id="134000" name="TurkeyTalk" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="Thanksgiving2015_End" />
 		<DataID id="134001" name="KingSizeThanksgiving_Master" />
 		<DataID id="134002" name="KingSizeThanksgiving_1" />
 		<DataID id="134003" name="KingSizeThanksgiving_2" />
@@ -12,20 +12,21 @@
 		<DataID id="134009" name="TheFatAndTheFutilest_3" />
 		<DataID id="134010" name="TheFatAndTheFutilest_4" />
 		<DataID id="134011" name="TheFatAndTheFutilest_5" />
-		<DataID id="134012" name="HappyThanksgiving2015" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="_[System::evaluate('Date::Thanksgiving2015_Day')+fromHours(24)]_" />
-		<DataID id="134015" name="ThanksgivingEE" onDeprecated="delete" endDate="Thanksgiving2015_End" />
+		<DataID id="134012" name="HappyThanksgiving2015" status="deprecated" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="_[System::evaluate('Date::Thanksgiving2015_Day')+fromHours(24)]_" />
+		<DataID id="134015" name="ThanksgivingEE" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="Thanksgiving2015_End" />
 		<DataID id="134016" name="WorkFromHomeStation" />
 		<DataID id="134017" name="BartBalloon" />
-		<DataID id="134019" name="TurkeyTalkToo" onDeprecated="delete" endDate="Thanksgiving2015_End" />
-		<DataID id="134020" name="KingSizeDebate" onDeprecated="delete" endDate="Thanksgiving2015_End" />
-		<DataID id="134021" name="KingSizedJudgement" onDeprecated="delete" endDate="Thanksgiving2015_End" />
+		<DataID id="134019" name="TurkeyTalkToo" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="Thanksgiving2015_End" />
+		<DataID id="134020" name="KingSizeDebate" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="Thanksgiving2015_End" />
+		<DataID id="134021" name="KingSizedJudgement" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="Thanksgiving2015_End" />
 		<DataID id="134022" name="JacquelineBouvierRecommendation" />
-		<DataID id="134024" name="Thanksgiving2015_Store" onDeprecated="delete" endDate="Thanksgiving2015_End" />
-		<DataID id="134025" name="WorkFromHomeStation_Message" onDeprecated="delete" endDate="Thanksgiving2015_End" />
+		<DataID id="134024" name="Thanksgiving2015_Store" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="Thanksgiving2015_End" />
+		<DataID id="134025" name="WorkFromHomeStation_Message" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="Thanksgiving2015_End" />
 		<DataID id="134026" name="LeftoversRedux" />
 	</MasterList>
 	<Quest id="134000" name="TurkeyTalk" tags="sidequest" icon="Turkey">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="Thanksgiving2015_StartQuests" />
 			<Requirement type="quest" quest="MyPad" />
@@ -40,7 +41,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="134019" name="TurkeyTalkToo" tags="sidequest" icon="Turkey">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="Thanksgiving2015_StartQuests" />
 			<Requirement type="quest" quest="TurkeyTalk" />
@@ -63,7 +65,8 @@
 		</Objectives>
 	</Quest>
 	<Quest id="134020" name="KingSizeDebate" tags="sidequest" icon="Turkey">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="Thanksgiving2015_StartQuests" />
 			<Requirement type="quest" quest="Thanksgiving2015_Store" />
@@ -76,7 +79,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="134021" name="KingSizedJudgement" tags="sidequest" icon="Turkey">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="Thanksgiving2015_StartQuests" />
 			<Requirement type="quest" quest="KingSizeDebate" />
@@ -89,6 +93,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="134001" name="KingSizeThanksgiving_Master" tags="sidequest" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_1_QuestConfig" suspendOnReqFailed="true" repeatable="true" icon="Turkey">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="Thanksgiving2015_Expired" not="true" />
 			<Requirement type="variable" variable="Thanksgiving2015_Complete" not="true" />
@@ -124,7 +130,9 @@
 			<QuestProgressDelegate delegate="KingSizeThanksgiving_5"></QuestProgressDelegate>
 		</QuestProgressDelegates>
 	</Quest>
-	<Quest id="134002" name="KingSizeThanksgiving_1" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_1_QuestConfig" forceObjectiveHighlight="true" showRewards="true" icon="Turkey" suspendOnReqFailed="true">
+	<Quest id="134002" name="KingSizeThanksgiving_1" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_1_QuestConfig" forceObjectiveHighlight="true" showRewards="true" suspendOnReqFailed="true">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="Thanksgiving2015_Expired" not="true" />
 			<Requirement type="variable" variable="KingSizedJudgement_Complete" />
@@ -149,7 +157,9 @@
 		<EndScript package="Thanksgiving2015_DialogueScripts" name="KingSizeThanksgiving_1_End" />
 		<Reward money="100" xp="10" />
 	</Quest>
-	<Quest id="134003" name="KingSizeThanksgiving_2" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_2_QuestConfig" forceObjectiveHighlight="true" showRewards="true" icon="Turkey" suspendOnReqFailed="true">
+	<Quest id="134003" name="KingSizeThanksgiving_2" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_2_QuestConfig" forceObjectiveHighlight="true" showRewards="true" suspendOnReqFailed="true">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="Thanksgiving2015_Expired" not="true" />
 			<Requirement type="quest" quest="KingSizeThanksgiving_1" />
@@ -174,7 +184,9 @@
 		<EndScript package="Thanksgiving2015_DialogueScripts" name="KingSizeThanksgiving_2_End" />
 		<Reward money="100" xp="10" />
 	</Quest>
-	<Quest id="134004" name="KingSizeThanksgiving_3" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_3_QuestConfig" forceObjectiveHighlight="true" showRewards="true" icon="Turkey" suspendOnReqFailed="true">
+	<Quest id="134004" name="KingSizeThanksgiving_3" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_3_QuestConfig" forceObjectiveHighlight="true" showRewards="true" suspendOnReqFailed="true">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="Thanksgiving2015_Expired" not="true" />
 			<Requirement type="quest" quest="KingSizeThanksgiving_2" />
@@ -199,7 +211,9 @@
 		<EndScript package="Thanksgiving2015_DialogueScripts" name="KingSizeThanksgiving_3_End" />
 		<Reward money="100" xp="10" />
 	</Quest>
-	<Quest id="134005" name="KingSizeThanksgiving_4" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_4_QuestConfig" forceObjectiveHighlight="true" showRewards="true" icon="Turkey" suspendOnReqFailed="true">
+	<Quest id="134005" name="KingSizeThanksgiving_4" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_4_QuestConfig" forceObjectiveHighlight="true" showRewards="true" suspendOnReqFailed="true">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="Thanksgiving2015_Expired" not="true" />
 			<Requirement type="quest" quest="KingSizeThanksgiving_3" />
@@ -224,7 +238,9 @@
 		<EndScript package="Thanksgiving2015_DialogueScripts" name="KingSizeThanksgiving_4_End" />
 		<Reward money="100" xp="10" />
 	</Quest>
-	<Quest id="134006" name="KingSizeThanksgiving_5" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_5_QuestConfig" forceObjectiveHighlight="true" showRewards="true" icon="Turkey" suspendOnReqFailed="true">
+	<Quest id="134006" name="KingSizeThanksgiving_5" questMenuConfigPath="Thanksgiving2015_QuestConfigs:KingSizeThanksgiving_5_QuestConfig" forceObjectiveHighlight="true" showRewards="true" suspendOnReqFailed="true">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="Thanksgiving2015_Expired" not="true" />
 			<Requirement type="quest" quest="KingSizeThanksgiving_4" />
@@ -239,6 +255,7 @@
 		</DeleteObjectivesRequirements>
 		<EndScript package="Thanksgiving2015_DialogueScripts" name="KingSizeThanksgiving_5_End" />
 		<Reward money="100" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="134007" name="TheFatAndTheFutilest_1" tags="sidequest" icon="Homer_KingSize">
 		<Requirements>
@@ -310,6 +327,8 @@
 		</Objectives>
 	</Quest>
 	<Quest id="134015" name="ThanksgivingEE" tags="sidequest">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest started" quest="KingSizeThanksgiving_1" />
 		</Requirements>

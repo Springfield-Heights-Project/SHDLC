@@ -5037,7 +5037,7 @@
     <item suffix="shattereddreams_mysteryboxtoken_15">โทเค็นพัง 15 อัน!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">โทเค็นพัง</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">โทเค็นพัง</item>
-    <item suffix="shattereddreams_notif">คุณเล่นอีเวนต์นี้เสร็จแล้ว กล่องปริศนาฝันสลายจะมีให้เปิดใช้งานต่อไปเป็นเวลา 1 สัปดาห์หลังอีเวนต์สิ้นสุดลง และคุณยังได้รับโทเค็นพัง 3 อัน!</item>
+    <item suffix="shattereddreams_notif">คุณเล่นอีเวนต์นี้เสร็จแล้ว กล่องปริศนาฝันสลายจะมีให้เปิดใช้งานต่อไปเป็นเวลา 1 สัปดาห์หลังอีเวนต์สิ้นสุดลง และคุณยังได้รับโทเค็นพัง 6 อัน!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">รับรางวัลจากฝันสลายของคุณ!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">อัปเดตแล้วพร้อมไอเท็มที่ไม่ได้มีแค่ชิ้นเดียว!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">กล่องฝันสลายแต่ละกล่องมีไอเท็มตามธีมใหม่ๆ ให้คุณรับได้จนกว่าจะเริ่มอีเวนต์ถัดไป</item>
@@ -6032,7 +6032,7 @@
     <item suffix="tg2015_drumsticksplural">​น่อง​ไก่งวง​</item>
     <item suffix="tg2015_drumstickssingle">​น่อง​ไก่งวง​</item>
     <item suffix="tg2015_eventend">​วัน​ที่ 30 พฤศจิกายน​</item>
-    <item suffix="tg2015_eventend_dec">​1 ธันวาคม​</item>
+    <item suffix="tg2015_eventend_dec">​5 ธันวาคม​</item>
     <item suffix="tg2015_eventtitle">​กลืน กลืน​ไก่​งวง​จน​ทรมาน​</item>
     <item suffix="tg2015_expired_1">​หมด​เวลา! ทำ​ภารกิจ​ปัจจุบัน​ให้​เสร็จ​เพื่อ​รับ​รางวัล​</item>
     <item suffix="tg2015_expires24_1">​{0} จะ​สิ้น​สุด​ใน {1}:​{2}! อย่า​เสีย​เวลา​วัน​ขอบคุณ​พระ​เจ้า​ไป​อยู่​กับ​เพื่อน​และ​ครอบครัว​แทน​ที่​จะ​เล่น​เกม​นี้!​</item>
@@ -6042,7 +6042,7 @@
     <item suffix="tg2015_hubtext_expired">​กลับ​มา​ใหม่​เร็วๆ นี้​เพื่อ​พบ​การ​ผจญ​ภัย​ใน​สปริงฟีลด์​อื่นๆ อีก!​</item>
     <item suffix="tg2015_hubtext_locked">​ดำเนิน​ส่วน​เนื้อ​เรื่อง​ต่อ​ไป​เพื่อ​มา​ถึง​ภารกิจ​นี้!​</item>
     <item suffix="tg2015_intropanel_bottomtext">​ทำ​ภารกิจ​ทั้ง​หมด​ให้​เสร็จ​ก่อน 30 พฤศจิกายน​เพื่อ​รับ​คอน​เทนต์​ใหม่!​</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">​ทำ​ภารกิจ​ทั้ง​หมด​ให้​เสร็จ​ก่อน 1 ธันวาคม​เพื่อ​รับ​คอน​เทนต์​ใหม่!​</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">​ทำ​ภารกิจ​ทั้ง​หมด​ให้​เสร็จ​ก่อน 5 ธันวาคม​เพื่อ​รับ​คอน​เทนต์​ใหม่!​</item>
     <item suffix="tg2015_intropanel_textcolumn1">​ถึง​วัน​ขอบคุณ​พระ​เจ้า​แล้ว​และ​ทุก​คน​กำลัง​ถก​เถียง​กัน​เรื่อง​วิธี​ปรุง​ไก่งวง​ที่​ดี​ที่​สุด!​</item>
     <item suffix="tg2015_intropanel_textcolumn2">​โฮเมอร์​ได้​รับ​เชิญ​ให้​เป็น​กรรมการ​ใน​การ​แข่ง​ประชัน​ไก่​งวง​แห่ง​สปริงฟีลด์ มื้อ​ค่ำ​ของ​ใคร​จะ​ชนะ​กัน​นะ?​</item>
     <item suffix="tg2015_intropanel_textcolumn3">​โฮเมอร์​จะ​กิน​อาหาร​ทั้ง​หมด​และ​มี​ชีวิต​ต่อ​ไป​ได้​หรือ​ไม่?​</item>

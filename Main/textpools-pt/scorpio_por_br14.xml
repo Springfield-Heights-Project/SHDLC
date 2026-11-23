@@ -5098,7 +5098,7 @@ para desbloquear prêmios!</item>
     <item suffix="shattereddreams_mysteryboxtoken_15">15 Tokens Despedaçados!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Tokens Despedaçados</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Token Despedaçado</item>
-    <item suffix="shattereddreams_notif">Você concluiu este evento, então a Caixa de Mistérios Sonhos Despedaçados ficará disponível até uma semana após o término do evento. E você ainda ganha três Tokens Despedaçados!</item>
+    <item suffix="shattereddreams_notif">Você concluiu este evento, então a Caixa de Mistérios Sonhos Despedaçados ficará disponível até uma semana após o término do evento. E você ainda ganha seis Tokens Despedaçados!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Ganhe os prêmios dos seus sonhos despedaçados!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Atualizado somente com itens não únicos!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Cada caixa de Sonhos Despedaçados contém uma lista de itens temáticos, disponíveis até o próximo evento.</item>
@@ -6056,7 +6056,7 @@ Derrote Bandidos!</item>
     <item suffix="tg2015_drumsticksplural">Coxas</item>
     <item suffix="tg2015_drumstickssingle">Coxa</item>
     <item suffix="tg2015_eventend">30 de novembro</item>
-    <item suffix="tg2015_eventend_dec">1º de dezembro</item>
+    <item suffix="tg2015_eventend_dec">5 de dezembro</item>
     <item suffix="tg2015_eventtitle">Glu, Glu, Trabalho e Rebu</item>
     <item suffix="tg2015_expired_1">Acabou o tempo! Termine sua exploração atual para ganhar sua recompensa.</item>
     <item suffix="tg2015_expires24_1">{0} termina em {1}:{2}! Não desperdice mais um Dia de Ação de Graças com amigos e familiares em vez de passar seu tempo com este jogo!</item>
@@ -6066,7 +6066,7 @@ Derrote Bandidos!</item>
     <item suffix="tg2015_hubtext_expired">Volte em breve para mais aventuras em Springfield!</item>
     <item suffix="tg2015_hubtext_locked">Continue a história para alcançar esta exploração!</item>
     <item suffix="tg2015_intropanel_bottomtext">Acabe as explorações antes de 30 de novembro e receba novos conteúdos!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Acabe todas as explorações antes de 1º de dezembro para receber novo conteúdo!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Acabe todas as explorações antes de 5 de dezembro para receber novo conteúdo!</item>
     <item suffix="tg2015_intropanel_textcolumn1">É Ação de Graças e todos estão discutindo como assar um peru!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer é juiz do Concurso de Aves de Springfield. Qual jantar vai ganhar?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Come tudo Homer!</item>

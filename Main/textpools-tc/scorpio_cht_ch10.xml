@@ -40045,14 +40045,14 @@
     <item suffix="3_dlg_start_4_lisa">好多了，感恩節快樂！</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">2015 年感恩節快樂</item>
-    <item suffix="2_1_name">2015 年感恩節…快樂</item>
+    <item suffix="1_name">感恩節快樂</item>
+    <item suffix="2_1_name">感恩節…快樂</item>
     <item suffix="3_dlg_start_1_systemmessage">秉持感恩的精神，享用 7 個老闆招待的甜甜圈！</item>
     <item suffix="3_dlg_start_2_homer">7 個噁爛的甜甜圈？！和最後幾份假日贈品比起來未免差太多了吧。</item>
     <item suffix="3_dlg_start_3_systemmessage">你說的對。我們一向樂於傾聽，那就再多吃 5 個甜甜圈吧！</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">2015 年感恩節快樂，王八蛋</item>
+    <item suffix="1_name">感恩節快樂，王八蛋</item>
     <item suffix="3_dlg_start_1_homer">他們打算提高工廠的最低工資，也就是說，我覺得 12 個甜甜圈再也沒有什麼好稀罕的了。</item>
     <item suffix="3_dlg_start_2_homer">那氣候變遷怎麼辦？我們需要一堆甜甜圈才能保暖啊！</item>
     <item suffix="3_dlg_start_3_systemmessage">好啦，算了。再多吃幾個吧。但是別得寸進尺，你這個感恩節王八蛋。</item>
@@ -111322,7 +111322,7 @@
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">在 11 月 30 日前完成《咕咕咕，不憚辛勞不憚煩》可解鎖一項特殊的特大號荷馬動畫任務！</item>
-    <item suffix="3_dlg_start_1b_systemmessage">在 12 月 1 日前完成《咕咕咕，不憚辛勞不憚煩》可解鎖一項特殊的特大號荷馬動畫任務！</item>
+    <item suffix="3_dlg_start_1b_systemmessage">在 12 月 5 日前完成《咕咕咕，不憚辛勞不憚煩》可解鎖一項特殊的特大號荷馬動畫任務！</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">《認真工作》</item>

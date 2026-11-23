@@ -40004,14 +40004,14 @@ Clausco, die "Ich frage mich, warum die das machen"-Leute.</item>
     <item suffix="3_dlg_start_4_lisa">Schon besser. Fröhliches Thanksgiving!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">Fröhliches Thanksgiving 2015</item>
-    <item suffix="2_1_name">Fröhliches … Thanksgiving 2015</item>
+    <item suffix="1_name">Fröhliches Thanksgiving</item>
+    <item suffix="2_1_name">Fröhliches … Thanksgiving</item>
     <item suffix="3_dlg_start_1_systemmessage">Im Geiste der Danksagung spendieren wir 7 Donuts!</item>
     <item suffix="3_dlg_start_2_homer">7 lausige Donuts?! Das ist ja gar nichts, verglichen mit den letzten Feiertagsgeschenken.</item>
     <item suffix="3_dlg_start_3_systemmessage">Du hast recht. Wir hören ja immer zu, und deshalb gibt es noch 5 Donuts!</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">Fröhliches Thanksgiving 2015, Schwachkopf</item>
+    <item suffix="1_name">Fröhliches Thanksgiving, Schwachkopf</item>
     <item suffix="3_dlg_start_1_homer">Das Mindestgehalt im Kraftwerk wird erhöht. Das bedeutet, dass mir eure 12 Donuts gar nicht mehr so viel wert sind.</item>
     <item suffix="3_dlg_start_2_homer">Was ist mit dem Klimawandel? Wir brauchen einen Haufen Donuts, um uns warmzuhalten!</item>
     <item suffix="3_dlg_start_3_systemmessage">Na schön. Hier sind noch ein paar. Aber fordere dein Glück nicht heraus, du Thanksgiving-Schwachkopf.</item>
@@ -111129,7 +111129,7 @@ Mr. Schleimi Teil 5</item>
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Beende "Spart am Vogel nicht Fleiß noch Mühe" bis zum 30. November, um einen speziellen animierten Job für King-Size-Homer freizuschalten!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Beende "Spart am Vogel nicht Fleiß noch Mühe" bis zum 1. Dezember, um einen speziellen animierten Job für King-Size-Homer freizuschalten!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Beende "Spart am Vogel nicht Fleiß noch Mühe" bis zum 5. Dezember, um einen speziellen animierten Job für King-Size-Homer freizuschalten!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Harte Arbeit</item>

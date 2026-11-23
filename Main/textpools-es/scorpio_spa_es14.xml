@@ -5086,7 +5086,7 @@ Esta es una traducción no oficial al español de la Licencia Pública General d
     <item suffix="shattereddreams_mysteryboxtoken_15">¡15 fichas rotas!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Fichas rotas</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Ficha rota</item>
-    <item suffix="shattereddreams_notif">Has completado este evento, por lo que la caja misteriosa de los sueños rotos estará disponible hasta una semana después de que termine el evento. Además, ¡te regalamos tres fichas rotas!</item>
+    <item suffix="shattereddreams_notif">Has completado este evento, por lo que la caja misteriosa de los sueños rotos estará disponible hasta una semana después de que termine el evento. Además, ¡te regalamos seis fichas rotas!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">¡Gana premios con tus sueños rotos!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">¡Se actualiza con artículos que no son únicos!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Cada caja de los sueños rotos contiene un surtido de artículos temáticos disponibles hasta el comienzo del siguiente evento.</item>
@@ -6044,7 +6044,7 @@ Esta es una traducción no oficial al español de la Licencia Pública General d
     <item suffix="tg2015_drumsticksplural">Muslos de pavo</item>
     <item suffix="tg2015_drumstickssingle">Muslo de pavo</item>
     <item suffix="tg2015_eventend">30 de noviembre</item>
-    <item suffix="tg2015_eventend_dec">1 de diciembre</item>
+    <item suffix="tg2015_eventend_dec">5 de diciembre</item>
     <item suffix="tg2015_eventtitle">Glu, glu, esfuerzo y problemas</item>
     <item suffix="tg2015_expired_1">¡Se acabó el tiempo! Termina la misión actual para ganar la recompensa.</item>
     <item suffix="tg2015_expires24_1">¡{0} termina en {1}:{2}! ¡No malgastes otro Acción de Gracias con tu familia en lugar de jugar!</item>
@@ -6054,7 +6054,7 @@ Esta es una traducción no oficial al español de la Licencia Pública General d
     <item suffix="tg2015_hubtext_expired">¡Vuelve pronto para conseguir más aventuras en Springfield!</item>
     <item suffix="tg2015_hubtext_locked">¡Continúa la historia para llegar a esta misión!</item>
     <item suffix="tg2015_intropanel_bottomtext">¡Termina todas las misiones antes del 30 de noviembre para ganar contenido nuevo!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">¡Termina todas las misiones antes del 1 de diciembre para ganar contenido nuevo!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">¡Termina todas las misiones antes del 5 de diciembre para ganar contenido nuevo!</item>
     <item suffix="tg2015_intropanel_textcolumn1">¡Es Acción de Gracias y todos discuten sobre cocinar pavos!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer es el juez designado de la competición de aves de Springfield. ¿Qué cena será la ganadora?</item>
     <item suffix="tg2015_intropanel_textcolumn3">¡Buen provecho!</item>

@@ -1,6 +1,6 @@
 ﻿<Characters>
 	<MasterList>
-		<DataID id="134000" name="Turkey_TG2015" onDeprecated="delete" endDate="Thanksgiving2015_End" />
+		<DataID id="134000" name="Turkey_TG2015" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="Thanksgiving2015_End" />
 	</MasterList>
 	<Character id="134000" name="Turkey_TG2015" unique="false" invisibleToFriends="true" hasDialogue="false" storable="false" selectInRearrange="false" minSpawnDistance="200" ignoredByCensus="true">
 		<WalkSpeed speed="40" />

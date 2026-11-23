@@ -2213,7 +2213,7 @@
 	</SpecialEvent>
 	<SpecialEvent id="134001" name="Thanksgiving2015_Store" package="Thanksgiving2015_SpecialEvents">
 		<Requirements>
-			<Requirement type="config" key="Thanksgiving2015_GameConfig:Enable:Thanksgiving2015" value="1" />
+			<!--Requirement type="config" key="Thanksgiving2015_GameConfig:Enable:Thanksgiving2015" value="1" /-->
 			<Requirement type="quest" quest="MyPad" />
 		</Requirements>
 	</SpecialEvent>

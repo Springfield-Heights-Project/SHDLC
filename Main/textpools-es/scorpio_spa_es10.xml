@@ -40008,14 +40008,14 @@ Claus Co: la gente de "me pregunto por qué hacen esto".</item>
     <item suffix="3_dlg_start_4_lisa">Mucho mejor. ¡Feliz Día de Acción de Gracias!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">Día de Acción de Gracias 2015</item>
-    <item suffix="2_1_name">Feliz… Día de Acción de Gracias 2015</item>
+    <item suffix="1_name">Día de Acción de Gracias</item>
+    <item suffix="2_1_name">Feliz… Día de Acción de Gracias</item>
     <item suffix="3_dlg_start_1_systemmessage">Siguiendo el espíritu del agradecimiento, ¡te invitamos a 7 rosquillas!</item>
     <item suffix="3_dlg_start_2_homer">¡¿Solo 7 rosquillas?! Eso no es más que calderilla si lo comparamos con los regalos de las últimas festividades.</item>
     <item suffix="3_dlg_start_3_systemmessage">Tienes razón. Siempre escuchamos vuestras opiniones; por eso, ¡toma 5 rosquillas más!</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">Feliz Acción de Gracias 2015, quejica.</item>
+    <item suffix="1_name">Feliz Acción de Gracias, quejica.</item>
     <item suffix="3_dlg_start_1_homer">Van a subir el salario mínimo de la central. Eso significa que tus 12 rosquillas ya no son tan valiosas para mí.</item>
     <item suffix="3_dlg_start_2_homer">¿Y qué hay del cambio climático? ¡Necesitamos almacenar rosquillas para mantenernos calentitos!</item>
     <item suffix="3_dlg_start_3_systemmessage">Vale, de acuerdo. Ten unas más. Pero no tientes más a la suerte, quejica de Acción de Gracias.</item>
@@ -111163,7 +111163,7 @@ Mr. Correoso V</item>
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">¡Termina Glu, glu, esfuerzo y problemas el 30 de noviembre para desbloquear un trabajo animado de Homer de tamaño king-size!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">¡Termina Glu, glu, esfuerzo y problemas antes del 1 de diciembre para desbloquear un trabajo animado de Homer XXL!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">¡Termina Glu, glu, esfuerzo y problemas antes del 5 de diciembre para desbloquear un trabajo animado de Homer XXL!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Trabajando duro</item>

@@ -119,7 +119,6 @@
 				<Action type="if">
 					<If expression="!Thanksgiving2015_QuestStarted">
 						<Then>
-							<Action type="setVariable" boolVariable="Thanksgiving2015_StartQuests" boolValue="false" addTempIfNotExisting="true" />
 							<Action type="setVariable" boolVariable="Thanksgiving2015_StartQuests" boolValue="true" addTempIfNotExisting="true" />
 						</Then>
 					</If>
@@ -300,6 +299,9 @@
 			<True>
 				<Action type="miniEventPanel">
 					<Attribute name="config">
+						<AttributeSet name="source">
+							<Attribute name="file" value="Thanksgiving2015MiniEventPopUp" />
+						</AttributeSet>
 						<AttributeSet name="playButtonText">
 							<Attribute name="text" value="UI_TG2015_PlayButton" localise="true" />
 						</AttributeSet>

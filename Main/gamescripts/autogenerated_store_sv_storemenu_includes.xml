@@ -1,3 +1,7 @@
 <StoreMenuIncludes>
-  <AutoIncludes />
+  <AutoIncludes>
+    <ObjectSetShatteredDreamsMysteryBox_StrangeCity>
+      <ObjectSet name="ShatteredDreamsMysteryBox_StrangeCity" />
+    </ObjectSetShatteredDreamsMysteryBox_StrangeCity>
+  </AutoIncludes>
 </StoreMenuIncludes>

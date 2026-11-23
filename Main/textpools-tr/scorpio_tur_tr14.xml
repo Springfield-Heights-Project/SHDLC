@@ -5113,7 +5113,7 @@ Bu, GNU Kütüphanesi Genel Kamu Lisansı'nın Türkçe diline yapılmış gayri
     <item suffix="shattereddreams_mysteryboxtoken_15">15 Harap Olmuş Jeton!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Harap Olmuş Jetonlar</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Harap Olmuş Jeton</item>
-    <item suffix="shattereddreams_notif">Bu etkinliği tamamladın, bu yüzden Harap Olmuş Hayaller Gizem Kutusu etkinlik bittikten sonra bir hafta boyunca erişilebilir olacak. Ayrıca üç Harap Olmuş Jeton kazanacaksın!</item>
+    <item suffix="shattereddreams_notif">Bu etkinliği tamamladın, bu yüzden Harap Olmuş Hayaller Gizem Kutusu etkinlik bittikten sonra bir hafta boyunca erişilebilir olacak. Ayrıca altı Harap Olmuş Jeton kazanacaksın!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Harap olmuş hayallerindeki ödülleri kazan!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Kutular yalnızca sıradan eşyalarla doludur!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Her Harap Olmuş Hayaller Kutusu'nda bir sonraki etkinlik başlayana değin erişilebilir olan yeni temalı eşyalar bulunur.</item>
@@ -6108,7 +6108,7 @@ Kötüleri Yen!</item>
     <item suffix="tg2015_drumsticksplural">Butlar</item>
     <item suffix="tg2015_drumstickssingle">But</item>
     <item suffix="tg2015_eventend">30 Kasım</item>
-    <item suffix="tg2015_eventend_dec">1 Aralık</item>
+    <item suffix="tg2015_eventend_dec">5 Aralık</item>
     <item suffix="tg2015_eventtitle">Gulu, Gulu, Zahmetli ve Zorlu</item>
     <item suffix="tg2015_expired_1">Zaman doldu! Ödülünü kazanmak için halihazırdaki görevini tamamla.</item>
     <item suffix="tg2015_expires24_1">{0} için bitime kalan {1}:{2}! Oyun oynamak varken Şükran Günü'nü ailen ve dostlarınla geçirme!</item>
@@ -6118,7 +6118,7 @@ Kötüleri Yen!</item>
     <item suffix="tg2015_hubtext_expired">Springfield'da daha fazla macera için daha sonra tekrar gel!</item>
     <item suffix="tg2015_hubtext_locked">Bu göreve ulaşmak için hikayeye devam et!</item>
     <item suffix="tg2015_intropanel_bottomtext">Yeni içeriği elde edebilmek için 30 Kasım tarihinden önce tüm görevleri tamamla!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Yeni içeriği elde edebilmek için 1 Aralık tarihinden önce tüm görevleri tamamla!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Yeni içeriği elde edebilmek için 5 Aralık tarihinden önce tüm görevleri tamamla!</item>
     <item suffix="tg2015_intropanel_textcolumn1">Şükran günündeyiz ve herkes hindi en güzel nasıl pişirilir diye tartışıyor!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer, Springfield Hindi hakimliğine atandı. Kimin yemeği birinci olacak?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Homer hepsini yiyebilecek ve hayatta kalabilecek mi?</item>

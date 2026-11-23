@@ -82,7 +82,6 @@
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-
     <!-- Springfield Games
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Categories">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
@@ -90,6 +89,14 @@
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Objects">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Thanksgiving2015 -->
+    <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Categories">
+      <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Objects">
+      <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
   </TempStores>
 
@@ -156,6 +163,11 @@
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Buildings">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Thanksgiving2015 -->
+    <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Buildings">
+      <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+    </Include>
  
 	</Buildings>
 
@@ -256,6 +268,11 @@
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
+    <!-- Thanksgiving2015 -->
+    <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Characters">
+      <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+    </Include>
+
 	</Characters>
 
 
@@ -328,6 +345,11 @@
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Decorations">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Thanksgiving2015 -->
+    <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Decorations">
+      <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
 	</Decorations>
 
@@ -453,10 +475,16 @@
     </Include-->
 
     <!-- Springfield Games
-	  <ObjectSet name="__SpringfieldGames_GameConfig:PostEvent:SDMB__" />
+    <ObjectSet name="ShatteredDreamsMysteryBox_Entertainment" />
     <Include path="StoreMenu_Temp_SpringfieldGames.xml:StoreMenuIncludes:Premium">
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Thanksgiving2015 -->
+    <ObjectSet name="ShatteredDreamsMysteryBox_StrangeCity" />
+    <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Premium">
+      <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
 	</Premium>
 
@@ -500,6 +528,11 @@
     <Include path="StoreMenu_Temp_Easter2014.xml:StoreMenuIncludes:Nature">
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- Thanksgiving2015 -->
+    <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Nature">
+      <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
   </Nature>
 

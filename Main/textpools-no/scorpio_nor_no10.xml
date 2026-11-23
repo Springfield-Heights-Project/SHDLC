@@ -40004,14 +40004,14 @@ De er ekstremt farlige for bedriftens fortjenestemarginer.
     <item suffix="3_dlg_start_4_lisa">Mye bedre. God thanksgiving!</item>
   </group>
   <group prefix="qst_happythanksgiving2015_">
-    <item suffix="1_name">God thanksgiving 2015</item>
-    <item suffix="2_1_name">God … thanksgiving 2015</item>
+    <item suffix="1_name">God thanksgiving</item>
+    <item suffix="2_1_name">God … thanksgiving</item>
     <item suffix="3_dlg_start_1_systemmessage">I tradisjonens tro, motta 7 donuts på husets regning!</item>
     <item suffix="3_dlg_start_2_homer">7 usle donuts?! Det er jo bare veksel sammenlignet med det som har blitt gitt bort under andre høytider.</item>
     <item suffix="3_dlg_start_3_systemmessage">Sant. Vi lytter alltid til det som blir sagt, så her har du 5 donuts til!</item>
   </group>
   <group prefix="qst_happythanksgiving2015jerk_">
-    <item suffix="1_name">God thanksgiving 2015, din kødd</item>
+    <item suffix="1_name">God thanksgiving, din kødd</item>
     <item suffix="3_dlg_start_1_homer">De skal øke minstelønnen på kraftverket. Som betyr at dine 12 donuts ikke er verdt like mye lengre uansett.</item>
     <item suffix="3_dlg_start_2_homer">Hva med de klimaendringene? Vi trenger en haug med donuts til å holde oss varme med!</item>
     <item suffix="3_dlg_start_3_systemmessage">Greit. Ta noen til. Men ikke vær grådig, din Thanksgiving-kødd.</item>
@@ -111127,7 +111127,7 @@ Mr. Dryppe - Del 5</item>
   </group>
   <group prefix="qst_workfromhomestationrecommendation_">
     <item suffix="3_dlg_start_1_systemmessage">Fullfør Glukk, glukk, styr og sukk innen 30. november for å låse opp den animerte «King-Size Homer»-jobben!</item>
-    <item suffix="3_dlg_start_1b_systemmessage">Fullfør Glukk, glukk, styr og sukk innen 1. desember for å låse opp den animerte «King-Size Homer»-jobben!</item>
+    <item suffix="3_dlg_start_1b_systemmessage">Fullfør Glukk, glukk, styr og sukk innen 5. desember for å låse opp den animerte «King-Size Homer»-jobben!</item>
   </group>
   <group prefix="qst_workinghard_">
     <item suffix="1_name">Hardt arbeidende</item>

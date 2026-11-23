@@ -5080,7 +5080,7 @@ Detta är en inofficiell översättning av GNU-bibliotekets allmänna licens (GN
     <item suffix="shattereddreams_mysteryboxtoken_15">15 krossade polletter</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Krossade polletter</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Krossad pollett</item>
-    <item suffix="shattereddreams_notif">Du har klarat det här evenemanget, så den mystiska Krossade drömmar-lådan är tillgänglig i en vecka efter att evenemanget avslutats. Dessutom får du tre krossade polletter!</item>
+    <item suffix="shattereddreams_notif">Du har klarat det här evenemanget, så den mystiska Krossade drömmar-lådan är tillgänglig i en vecka efter att evenemanget avslutats. Dessutom får du sex krossade polletter!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Vinn priserna från dina krossade drömmar!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Uppdaterad med endast icke unika föremål!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Varje Krossade drömmar-låda innehåller en ny lista med temagrejer som är tillgängliga fram till början av nästa evenemang.</item>
@@ -6075,7 +6075,7 @@ Besegra skurkar!</item>
     <item suffix="tg2015_drumsticksplural">Kalkonben</item>
     <item suffix="tg2015_drumstickssingle">Kalkonben</item>
     <item suffix="tg2015_eventend">Den 30 november</item>
-    <item suffix="tg2015_eventend_dec">Den 1 december</item>
+    <item suffix="tg2015_eventend_dec">Den 5 december</item>
     <item suffix="tg2015_eventtitle">Kalkoner och kakafoni</item>
     <item suffix="tg2015_expired_1">Tiden ute! Gör klart ditt nuvarande uppdrag för att få dess belöningar.</item>
     <item suffix="tg2015_expires24_1">{0} är slut om {1}:{2}! Slösa inte bort din thanksgiving genom att umgås med vänner eller familj, spela det här spelet istället!</item>
@@ -6085,7 +6085,7 @@ Besegra skurkar!</item>
     <item suffix="tg2015_hubtext_expired">Titta snart in igen efter fler äventyr i Springfield!</item>
     <item suffix="tg2015_hubtext_locked">Fortsätt på berättelsen för att nå det här uppdraget!</item>
     <item suffix="tg2015_intropanel_bottomtext">Gör alla uppdrag innan den 30 november så får du helt nytt innehåll!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Gör alla uppdrag innan den 1 december så får du helt nytt innehåll!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Gör alla uppdrag innan den 5 december så får du helt nytt innehåll!</item>
     <item suffix="tg2015_intropanel_textcolumn1">Det är thanksgiving och folk bråkar om bästa sättet att tillaga kalkon på!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer är domare på Springfields kalkonad. Vem lagar den godaste kalkonmiddagen?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Lyckas Homer äta upp allt och överleva?</item>

@@ -1,7 +1,7 @@
 ﻿<SpecialEvents>
 	<MasterList>
-		<DataID id="134000" name="Thanksgiving2015_Event" />
-		<DataID id="134001" name="Thanksgiving2015_Store" status="deprecated" onDeprecated="delete" endDate="Thanksgiving2015_End" />
+		<DataID id="134000" name="Thanksgiving2015_Event" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="Thanksgiving2015_End" /> 
+		<DataID id="134001" name="Thanksgiving2015_Store" onDeprecated="delete" startDate="Thanksgiving2015_Day" endDate="Thanksgiving2015_End" />
 	</MasterList>
 	<SpecialEvent id="134000" name="Thanksgiving2015_Event">
 		<onExit destroyHUD="true" />

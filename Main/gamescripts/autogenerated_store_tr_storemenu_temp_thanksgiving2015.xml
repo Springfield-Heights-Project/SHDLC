@@ -1,0 +1,110 @@
+<StoreMenuIncludes>
+  <AutoIncludes>
+    <ObjectSetThanksGiving2015_SacaPuritanCombo>
+      <ObjectSet name="ThanksGiving2015_SacaPuritanCombo" />
+    </ObjectSetThanksGiving2015_SacaPuritanCombo>
+    <ObjectSetThanksGiving2015_PuritanFlanders>
+      <ObjectSet name="ThanksGiving2015_PuritanFlanders" />
+    </ObjectSetThanksGiving2015_PuritanFlanders>
+    <ObjectSetThanksGiving2015_Sacagawea>
+      <ObjectSet name="ThanksGiving2015_Sacagawea" />
+    </ObjectSetThanksGiving2015_Sacagawea>
+    <ObjectSetThanksGiving2015_Turkey>
+      <ObjectSet name="ThanksGiving2015_Turkey" />
+    </ObjectSetThanksGiving2015_Turkey>
+    <ObjectSetThanksGiving2015_CaesarsPowWowCasino>
+      <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasino" />
+    </ObjectSetThanksGiving2015_CaesarsPowWowCasino>
+    <ObjectSetThanksGiving2015_PigglysSuperSmorg>
+      <ObjectSet name="ThanksGiving2015_PigglysSuperSmorg" />
+    </ObjectSetThanksGiving2015_PigglysSuperSmorg>
+    <ObjectSetThanksGiving2015_BartBalloon>
+      <ObjectSet name="ThanksGiving2015_BartBalloon" />
+    </ObjectSetThanksGiving2015_BartBalloon>
+    <ObjectSetThanksGiving2015_WorkFromHomeStation>
+      <ObjectSet name="ThanksGiving2015_WorkFromHomeStation" />
+    </ObjectSetThanksGiving2015_WorkFromHomeStation>
+    <ObjectSetThanksGiving2015_ThanksGivingBalloonSnowball2>
+      <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSnowball2" />
+    </ObjectSetThanksGiving2015_ThanksGivingBalloonSnowball2>
+    <ObjectSetThanksGiving2015_TheGrumpleParadeBalloon>
+      <ObjectSet name="ThanksGiving2015_TheGrumpleParadeBalloon" />
+    </ObjectSetThanksGiving2015_TheGrumpleParadeBalloon>
+    <ObjectSetThanksGiving2015_StampyParadeBalloon>
+      <ObjectSet name="ThanksGiving2015_StampyParadeBalloon" />
+    </ObjectSetThanksGiving2015_StampyParadeBalloon>
+    <ObjectSetThanksGiving2015_HeimlichMachine>
+      <ObjectSet name="ThanksGiving2015_HeimlichMachine" />
+    </ObjectSetThanksGiving2015_HeimlichMachine>
+    <ObjectSetThanksGiving2015_CagedTomTurkey>
+      <ObjectSet name="ThanksGiving2015_CagedTomTurkey" />
+    </ObjectSetThanksGiving2015_CagedTomTurkey>
+    <ObjectSetThanksGiving2015_RustyTheClownParadeBalloon>
+      <ObjectSet name="ThanksGiving2015_RustyTheClownParadeBalloon" />
+    </ObjectSetThanksGiving2015_RustyTheClownParadeBalloon>
+    <ObjectSetThanksGiving2015_ThanksGivingBalloonBlinky>
+      <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonBlinky" />
+    </ObjectSetThanksGiving2015_ThanksGivingBalloonBlinky>
+    <ObjectSetThanksGiving2015_ThanksGivingBalloonSantasLittle>
+      <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSantasLittle" />
+    </ObjectSetThanksGiving2015_ThanksGivingBalloonSantasLittle>
+    <ObjectSetThanksGiving2015_CaesarsPowWowCasinoSign>
+      <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasinoSign" />
+    </ObjectSetThanksGiving2015_CaesarsPowWowCasinoSign>
+    <ObjectSetThanksGiving2015_WildlifeSanctuary>
+      <ObjectSet name="ThanksGiving2015_WildlifeSanctuary" />
+    </ObjectSetThanksGiving2015_WildlifeSanctuary>
+    <ObjectSetThanksGiving2015_AncientOrnamentalPond>
+      <ObjectSet name="ThanksGiving2015_AncientOrnamentalPond" />
+    </ObjectSetThanksGiving2015_AncientOrnamentalPond>
+    <ObjectSetThanksGiving2015_HotSprings>
+      <ObjectSet name="ThanksGiving2015_HotSprings" />
+    </ObjectSetThanksGiving2015_HotSprings>
+    <ObjectSetThanksGiving2015_SpringfieldFalls>
+      <ObjectSet name="ThanksGiving2015_SpringfieldFalls" />
+    </ObjectSetThanksGiving2015_SpringfieldFalls>
+    <ObjectSetThanksGiving2015_BearCave>
+      <ObjectSet name="ThanksGiving2015_BearCave" />
+    </ObjectSetThanksGiving2015_BearCave>
+    <ObjectSetThanksGiving2015_MapleTree>
+      <ObjectSet name="ThanksGiving2015_MapleTree" />
+    </ObjectSetThanksGiving2015_MapleTree>
+    <ObjectSetThanksGiving2015_WillowTree>
+      <ObjectSet name="ThanksGiving2015_WillowTree" />
+    </ObjectSetThanksGiving2015_WillowTree>
+    <ObjectSetThanksGiving2015_FeverCabin>
+      <ObjectSet name="ThanksGiving2015_FeverCabin" />
+    </ObjectSetThanksGiving2015_FeverCabin>
+  </AutoIncludes>
+  <Categories>
+    <Category name="Thanksgiving2015" title="UI_TG2015_EventTitle" icon="ICO_MHUD_Thanksgiving2015_Store" emptyText="UI_StoreEmpty" sortList="false" newestFirst="false" eventCategory="true">
+      <Requirements>
+        <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <ObjectSet name="ThanksGiving2015_MapleTree" />
+      <ObjectSet name="ThanksGiving2015_BearCave" />
+      <ObjectSet name="ThanksGiving2015_BartBalloon" />
+      <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonBlinky" />
+      <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasino" />
+      <ObjectSet name="ThanksGiving2015_WorkFromHomeStation" />
+      <ObjectSet name="ThanksGiving2015_TheGrumpleParadeBalloon" />
+      <ObjectSet name="ThanksGiving2015_HeimlichMachine" />
+      <ObjectSet name="ThanksGiving2015_FeverCabin" />
+      <ObjectSet name="ThanksGiving2015_AncientOrnamentalPond" />
+      <ObjectSet name="ThanksGiving2015_CagedTomTurkey" />
+      <ObjectSet name="ThanksGiving2015_HotSprings" />
+      <ObjectSet name="ThanksGiving2015_RustyTheClownParadeBalloon" />
+      <ObjectSet name="ThanksGiving2015_PigglysSuperSmorg" />
+      <ObjectSet name="ThanksGiving2015_CaesarsPowWowCasinoSign" />
+      <ObjectSet name="ThanksGiving2015_PuritanFlanders" />
+      <ObjectSet name="ThanksGiving2015_Sacagawea" />
+      <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSantasLittle" />
+      <ObjectSet name="ThanksGiving2015_ThanksGivingBalloonSnowball2" />
+      <ObjectSet name="ThanksGiving2015_WillowTree" />
+      <ObjectSet name="ThanksGiving2015_SpringfieldFalls" />
+      <ObjectSet name="ThanksGiving2015_StampyParadeBalloon" />
+      <ObjectSet name="ThanksGiving2015_SacaPuritanCombo" />
+      <ObjectSet name="ThanksGiving2015_WildlifeSanctuary" />
+    </Category>
+  </Categories>
+</StoreMenuIncludes>

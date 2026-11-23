@@ -509,7 +509,7 @@
 			<Object id="992012" name="ShatteredDreamsMysteryBox_Employment" type="consumable" limitedTime="true" limitedTimeEndDate="Fore_ShatteredDreams_End"></Object>
 		</ObjectSet>
 		<ObjectSet name="ShatteredDreamsMysteryBox_StrangeCity">
-			<Object id="992013" name="ShatteredDreamsMysteryBox_StrangeCity" type="consumable" limitedTime="true" limitedTimeEndDate="THOHXXXIV_ShatteredDreamsEnd"></Object>
+			<Object id="992013" name="ShatteredDreamsMysteryBox_StrangeCity" type="consumable" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_ShatteredDreamsEnd"></Object>
 		</ObjectSet>
 		<ObjectSet name="ShatteredDreamsMysteryBox_Authority">
 			<Object id="992014" name="ShatteredDreamsMysteryBox_Authority" type="consumable" limitedTime="true" limitedTimeEndDate="NewYears2024_ShatteredDreamsEnd"></Object>

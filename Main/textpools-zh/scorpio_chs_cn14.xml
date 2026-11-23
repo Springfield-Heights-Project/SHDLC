@@ -5109,7 +5109,7 @@ Springfield。</item>
     <item suffix="shattereddreams_mysteryboxtoken_15">15 枚破碎代币！</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">多枚破碎代币</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">一枚破碎代币</item>
-    <item suffix="shattereddreams_notif">你已完成这一事件的剧情，破碎之梦神秘盒将在活动结束后一周内保持开放。而且你还可获得三枚破碎代币！</item>
+    <item suffix="shattereddreams_notif">你已完成这一事件的剧情，破碎之梦神秘盒将在活动结束后一周内保持开放。而且你还可获得六枚破碎代币！</item>
     <item suffix="shattereddreamsbox_prizelisttitle">从你的破碎之梦中赢得奖品吧！</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">只用普通道具就能更新！</item>
     <item suffix="shattereddreamsguidepanel_subtext1">每个破碎之梦神秘盒含有多个新的主题道具，在下一事件发生前一直可用。</item>
@@ -6103,7 +6103,7 @@ Springfield。</item>
     <item suffix="tg2015_drumsticksplural">火鸡腿</item>
     <item suffix="tg2015_drumstickssingle">火鸡腿</item>
     <item suffix="tg2015_eventend">11月30日</item>
-    <item suffix="tg2015_eventend_dec">12月1日</item>
+    <item suffix="tg2015_eventend_dec">12月5日</item>
     <item suffix="tg2015_eventtitle">胡吃，海塞，辛苦和烦恼</item>
     <item suffix="tg2015_expired_1">快没时间了！赶快完成你当前的任务，赢取奖励。</item>
     <item suffix="tg2015_expires24_1">{0}将在{1}:{2}结束！不要玩这个游戏浪费时间，多陪陪家人和朋友！</item>
@@ -6113,7 +6113,7 @@ Springfield。</item>
     <item suffix="tg2015_hubtext_expired">赶快回来，看看Springfield是否还有其他冒险活动！</item>
     <item suffix="tg2015_hubtext_locked">继续此故事，达到这个任务！</item>
     <item suffix="tg2015_intropanel_bottomtext">在11月30日之前完成所有任务，即可获得全新内容！</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">在12月1日之前完成所有任务，即可获得全新内容！</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">在12月5日之前完成所有任务，即可获得全新内容！</item>
     <item suffix="tg2015_intropanel_textcolumn1">感恩节到了，所有人都在为最好的火鸡烹饪方法而争论不休！</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer被任命为Springfield家禽大战的评判。谁做的菜会成为优胜菜品？</item>
     <item suffix="tg2015_intropanel_textcolumn3">Homer能否吃光一切并活下来？</item>

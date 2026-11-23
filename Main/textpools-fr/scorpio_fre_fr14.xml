@@ -5084,7 +5084,7 @@ Ceci est une traduction non-officielle de la Licence publique générale pour bi
     <item suffix="shattereddreams_mysteryboxtoken_15">15 jetons cassés !</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Jetons cassés</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Jeton cassé</item>
-    <item suffix="shattereddreams_notif">Puisque vous avez terminé cet événement, la boîte mystère Rêves brisés est disponible jusqu'à une semaine après la fin de l'événement… avec trois jetons cassés en sus !</item>
+    <item suffix="shattereddreams_notif">Puisque vous avez terminé cet événement, la boîte mystère Rêves brisés est disponible jusqu'à une semaine après la fin de l'événement… avec six jetons cassés en sus !</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Gagnez des prix pour vos rêves brisés !</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Avec uniquement des objets non uniques !</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Chaque boîte Rêves brisés contient une liste d'objets disponibles jusqu'au prochain événement.</item>
@@ -6043,7 +6043,7 @@ Triomphez des méchants !</item>
     <item suffix="tg2015_drumsticksplural">Pilons</item>
     <item suffix="tg2015_drumstickssingle">Pilon</item>
     <item suffix="tg2015_eventend">30 novembre</item>
-    <item suffix="tg2015_eventend_dec">1er décembre</item>
+    <item suffix="tg2015_eventend_dec">5 décembre</item>
     <item suffix="tg2015_eventtitle">L'appétit vient en mangeant</item>
     <item suffix="tg2015_expired_1">Le temps est écoulé ! Terminez votre quête et obtenez votre récompense.</item>
     <item suffix="tg2015_expires24_1">{0} prend fin dans {1}:{2} ! Ne gaspillez pas votre Thanksgiving en famille alors que vous pouvez le passer à jouer !</item>
@@ -6053,7 +6053,7 @@ Triomphez des méchants !</item>
     <item suffix="tg2015_hubtext_expired">Revenez vite pour vivre d'autres aventures délirantes à Springfield !</item>
     <item suffix="tg2015_hubtext_locked">Continuez l'histoire pour réussir cette quête !</item>
     <item suffix="tg2015_intropanel_bottomtext">Finissez les quêtes avant le 30 novembre pour débloquer du nouveau contenu !</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Finissez les quêtes avant le 1er décembre pour débloquer du nouveau contenu !</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Finissez les quêtes avant le 5 décembre pour débloquer du nouveau contenu !</item>
     <item suffix="tg2015_intropanel_textcolumn1">Thanksgiving approche, et tout le monde parle de dindes !</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer a été nommé juge du concours de dinde. Qui va concocter le meilleur plat ?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Homer pourra-t-il tout manger et survivre ?</item>

@@ -4,5 +4,6 @@
     <Attribute name="Value02" formula="User::getVariable('FirstPinkBasketTap')" />
     <Attribute name="Value03" formula="User::getVariable('WinterFlyByStart')" />
     <Attribute name="Value04" formula="User::getVariable('WinterFlyByEnd')" />
+    <Attribute name="Value05" formula="User::getVariable('Thanksgiving2015_StoreAvailable')" />
   </PrintValues>
 </Attributes>

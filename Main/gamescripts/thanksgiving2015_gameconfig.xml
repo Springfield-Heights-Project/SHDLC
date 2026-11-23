@@ -8,9 +8,10 @@
 		<Attribute name="Thanksgiving2015" value="0" />
 	</Enable>
 	<Dates>
-		<Attribute name="Thanksgiving2015_End" value="2014-12-01 7:00:00" />
-		<Attribute name="Thanksgiving2015_Day" value="2014-11-26 7:00" />
-		<Attribute name="JacquelineBouvier_StartDate" value="2014-11-23 8:00" />
+		<Attribute name="Thanksgiving2015_End" value="2026-12-05 7:00:00" />
+		<Attribute name="Thanksgiving2015_ShatteredDreamsEnd" value="2026-12-12 7:00:00" />
+		<Attribute name="Thanksgiving2015_Day" value="2026-11-23 7:00" />
+		<Attribute name="JacquelineBouvier_StartDate" value="2026-11-23 8:00" />
 	</Dates>
 	<ResourceQuantities>
 		<Attribute name="ResourceList01" value="20" />

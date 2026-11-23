@@ -33,6 +33,7 @@
 		<Action type="setVariable" boolVariable="Thanksgiving2015_StoreAvailable" boolValue="true" />
 		<Action type="runScript" script="Thanksgiving2015_Scripts:StoreCatRecommend" />
 		<Action type="notification" title="QST_HappyThanksgiving2015_1_name" button="UI_OK" text="QST_TurkeyTalkToo_3_dlg_End_5_SystemMessage" icon="ICO_Thanksgiving2015_Prize_LisaAndNed" />
+		<Action type="reparseBuildMenu" />
 		<Action type="focusOnMenuItem" menuCategory="Thanksgiving2015" />
 	</Thanksgiving2015_Store_Start>
 	<KingSizeDebate_Start>
@@ -225,6 +226,11 @@
 			<FormatToken key="large" value="_[TG2015_DrumsticksFromLarge]_" />
 			<FormatToken key="turkey" value="_[TG2015_DrumsticksFromTurkey]_" />
 		</Action>
+		<Action type="notificationLarge" title="CON_ShatteredDreamsMysteryBox_name" button="UI_OK" text="UI_ShatteredDreams_notif" icon="ICO_STOR_Single_ShatteredDreams_MysteryBox" />
+		<Action type="reward" save="true" ShatteredToken="6" />
+		<Action type="recommendation" recType="Promoted" name="ShatteredDreamsMysteryBox_StrangeCity" limitedTime="true" limitedTimeEndDate="Thanksgiving2015_ShatteredDreamsEnd" />
+		<Action type="reparseBuildMenu" />
+		<Action type="consumable" consumable="ShatteredDreamsMysteryBox_StrangeCity" fromInventory="false" />
 	</KingSizeThanksgiving_5_End>
 	<TheFatAndTheFutilest_1_Start>
 		<Action type="dialogue" character="Homer_KingSize" text="QST_TheFatAndTheFutilest_1_3_dlg_Start_1_KingsizeHomer" revealSpeed="medium" />
