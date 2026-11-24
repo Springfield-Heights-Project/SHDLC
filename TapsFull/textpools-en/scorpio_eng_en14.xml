@@ -5090,7 +5090,7 @@ current quest and earn its reward.</item>
     <item suffix="shattereddreams_mysteryboxtoken_15">15 Shattered Tokens!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Shattered Tokens</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Shattered Token</item>
-    <item suffix="shattereddreams_notif">You’ve completed this event, so the Shattered Dreams Mystery Box is available until the start of the next event. Plus you get 3 free Shattered Tokens!</item>
+    <item suffix="shattereddreams_notif">You’ve completed this event, so the Shattered Dreams Mystery Box is available until the start of the next event. Plus you get 6 free Shattered Tokens!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Win the prizes from your shattered dreams!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Updated with only non-unique items!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Each Shattered Dreams box contains a new list of themed items, available until the start of the next event.</item>
@@ -6085,7 +6085,7 @@ Defeat Felons!</item>
     <item suffix="tg2015_drumsticksplural">Drumsticks</item>
     <item suffix="tg2015_drumstickssingle">Drumstick</item>
     <item suffix="tg2015_eventend">November 30th</item>
-    <item suffix="tg2015_eventend_dec">December 1st</item>
+    <item suffix="tg2015_eventend_dec">December 5th</item>
     <item suffix="tg2015_eventtitle">Gobble, Gobble, Toil and Trouble</item>
     <item suffix="tg2015_expired_1">Out of time! Finish your current quest to earn its reward.</item>
     <item suffix="tg2015_expires24_1">{0} is ending in {1}:{2}! Don’t waste another Thanksgiving with friends and family instead of playing this game!</item>
@@ -6095,7 +6095,7 @@ Defeat Felons!</item>
     <item suffix="tg2015_hubtext_expired">Check back soon for more adventures in Springfield!</item>
     <item suffix="tg2015_hubtext_locked">Continue the story to reach this quest!</item>
     <item suffix="tg2015_intropanel_bottomtext">Finish all quests before November 30th to earn all-new content!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Finish all quests before December 1st to earn all-new content!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Finish all quests before December 5th to earn all-new content!</item>
     <item suffix="tg2015_intropanel_textcolumn1">It's Thanksgiving and everyone is arguing over the best way to cook a turkey!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer is appointed judge of the Springfield Fowl Face-off. Whose dinner will be the winner?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Can Homer eat it all, and live?</item>
@@ -8828,5 +8828,14 @@ KEEP UPGRADING MINDLESSLY FOREVER</item>
     <item suffix="zombiecurrency_singular">Brain</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Awards 325 MAG Points</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday Event Unlocked!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Complete up to 5 exclusive Daily Tasks each day to earn Golden Tokens—later tasks award even more! Tasks reset daily at midnight.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black Friday Mystery Boxes</item>
+    <item suffix="blackfriday2026_boxespreview_body">Preview the Mystery Boxes in the Store now, and spend your Golden Tokens starting November 27!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Earn Golden Tokens from Daily Tasks and spend them on Mystery Boxes!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Friday Mystery Boxes Are Here!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">The Black Friday Mystery Boxes are now available in the Store! Spend your Golden Tokens for 1 Token per box until December 31.</item>
+    <item suffix="blackfriday2026_boxeslocked">Unlocks November 27!</item>
   </group>
 </sbtp>

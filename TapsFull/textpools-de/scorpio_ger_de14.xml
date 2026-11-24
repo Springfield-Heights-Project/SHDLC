@@ -5036,7 +5036,7 @@ Dies ist eine inoffizielle Übersetzung der GNU Library General Public License i
     <item suffix="shattereddreams_mysteryboxtoken_15">15 zerbrochene Marken!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Zerbrochene Marken</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Zerbrochene Marke</item>
-    <item suffix="shattereddreams_notif">Du hast dieses Event abgeschlossen. Die "Geplatzte-Träume"-Überraschung ist bis eine Woche nach dem Ende des Events verfügbar. Außerdem erhältst du drei zerbrochene Marken!</item>
+    <item suffix="shattereddreams_notif">Du hast dieses Event abgeschlossen. Die "Geplatzte-Träume"-Überraschung ist bis eine Woche nach dem Ende des Events verfügbar. Außerdem erhältst du sechs zerbrochene Marken!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Gewinne mit deinen geplatzten Träumen Preise!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Mit nicht-einzigartigen Objekten aktualisiert!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Jede "Geplatzte Träume"-Box enthält eine Liste thematischer Objekte und ist bis zum Beginn des nächsten Events verfügbar.</item>
@@ -5994,7 +5994,7 @@ Besiege Verbrecher!</item>
     <item suffix="tg2015_drumsticksplural">Keulen</item>
     <item suffix="tg2015_drumstickssingle">Keule</item>
     <item suffix="tg2015_eventend">30. November</item>
-    <item suffix="tg2015_eventend_dec">1. Dezember</item>
+    <item suffix="tg2015_eventend_dec">5. Dezember</item>
     <item suffix="tg2015_eventtitle">Spart am Vogel nicht Fleiß noch Mühe</item>
     <item suffix="tg2015_expired_1">Keine Zeit mehr! Beende deine aktuelle Quest, um ihre Belohnung zu erhalten.</item>
     <item suffix="tg2015_expires24_1">{0} endet in {1}:{2}! Vergeude nicht noch ein Thanksgiving mit Freunden/Familie, statt dieses Spiel zu spielen!</item>
@@ -6004,7 +6004,7 @@ Besiege Verbrecher!</item>
     <item suffix="tg2015_hubtext_expired">Komm bald wieder für weitere Abenteuer in Springfield!</item>
     <item suffix="tg2015_hubtext_locked">Setze die Geschichte fort, um diese Quest zu erreichen!</item>
     <item suffix="tg2015_intropanel_bottomtext">Beende alle Quests vor dem 30. November und bekomme komplett neue Inhalte!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Beende alle Quests vor dem 1. Dezember, um komplett neue Inhalte zu bekommen!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Beende alle Quests vor dem 5. Dezember, um komplett neue Inhalte zu bekommen!</item>
     <item suffix="tg2015_intropanel_textcolumn1">Es ist Thanksgiving, und jeder streitet, wie man am besten einen Truthahn kocht!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer ist Preisrichter des Springfield Geflügel-Duells. Wer hat das beste Essen?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Guten Appetit!</item>
@@ -8734,5 +8734,14 @@ STEIG EINFACH IMMER WEITER AUF</item>
     <item suffix="zombiecurrency_singular">Hirn</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Bringt 325 MSG-Punkte ein</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black-Friday-Event freigeschaltet!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Schließe täglich bis zu 5 exklusive Tagesaufgaben ab, um Gold-Marken zu verdienen – spätere bringen noch mehr! Sie werden jeden Tag um Mitternacht zurückgesetzt.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black-Friday-Überraschungsboxen</item>
+    <item suffix="blackfriday2026_boxespreview_body">Sieh dir die Überraschungsboxen jetzt schon im Shop an und gib deine Gold-Marken ab dem 27. November aus!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Verdiene Gold-Marken durch Tagesaufgaben und gib sie für Überraschungsboxen aus!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black-Friday-Überraschungsboxen sind da!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Die Black-Friday-Überraschungsboxen sind jetzt im Shop erhältlich! Gib deine Gold-Marken bis zum 31. Dezember für 1 Marke pro Box aus.</item>
+    <item suffix="blackfriday2026_boxeslocked">Wird am 27. November freigeschaltet!</item>
   </group>
 </sbtp>

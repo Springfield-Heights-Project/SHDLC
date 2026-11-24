@@ -5086,7 +5086,7 @@ Esta es una traducción no oficial al español de la Licencia Pública General d
     <item suffix="shattereddreams_mysteryboxtoken_15">¡15 fichas rotas!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Fichas rotas</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Ficha rota</item>
-    <item suffix="shattereddreams_notif">Has completado este evento, por lo que la caja misteriosa de los sueños rotos estará disponible hasta una semana después de que termine el evento. Además, ¡te regalamos tres fichas rotas!</item>
+    <item suffix="shattereddreams_notif">Has completado este evento, por lo que la caja misteriosa de los sueños rotos estará disponible hasta una semana después de que termine el evento. Además, ¡te regalamos seis fichas rotas!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">¡Gana premios con tus sueños rotos!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">¡Se actualiza con artículos que no son únicos!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Cada caja de los sueños rotos contiene un surtido de artículos temáticos disponibles hasta el comienzo del siguiente evento.</item>
@@ -6044,7 +6044,7 @@ Esta es una traducción no oficial al español de la Licencia Pública General d
     <item suffix="tg2015_drumsticksplural">Muslos de pavo</item>
     <item suffix="tg2015_drumstickssingle">Muslo de pavo</item>
     <item suffix="tg2015_eventend">30 de noviembre</item>
-    <item suffix="tg2015_eventend_dec">1 de diciembre</item>
+    <item suffix="tg2015_eventend_dec">5 de diciembre</item>
     <item suffix="tg2015_eventtitle">Glu, glu, esfuerzo y problemas</item>
     <item suffix="tg2015_expired_1">¡Se acabó el tiempo! Termina la misión actual para ganar la recompensa.</item>
     <item suffix="tg2015_expires24_1">¡{0} termina en {1}:{2}! ¡No malgastes otro Acción de Gracias con tu familia en lugar de jugar!</item>
@@ -6054,7 +6054,7 @@ Esta es una traducción no oficial al español de la Licencia Pública General d
     <item suffix="tg2015_hubtext_expired">¡Vuelve pronto para conseguir más aventuras en Springfield!</item>
     <item suffix="tg2015_hubtext_locked">¡Continúa la historia para llegar a esta misión!</item>
     <item suffix="tg2015_intropanel_bottomtext">¡Termina todas las misiones antes del 30 de noviembre para ganar contenido nuevo!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">¡Termina todas las misiones antes del 1 de diciembre para ganar contenido nuevo!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">¡Termina todas las misiones antes del 5 de diciembre para ganar contenido nuevo!</item>
     <item suffix="tg2015_intropanel_textcolumn1">¡Es Acción de Gracias y todos discuten sobre cocinar pavos!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer es el juez designado de la competición de aves de Springfield. ¿Qué cena será la ganadora?</item>
     <item suffix="tg2015_intropanel_textcolumn3">¡Buen provecho!</item>
@@ -8833,5 +8833,14 @@ SIGUE MEJORANDO SIN PENSAR</item>
     <item suffix="zombiecurrency_singular">Cerebro</item>
     <item suffix="zombies">Zombis</item>
     <item suffix="zombiesandwich_excitingtext">Te da 325 puntos del SMA</item>
+    <item suffix="blackfriday2026_eventunlocked_title">¡Evento de Viernes negro desbloqueado!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">¡Completa hasta 5 Tareas diarias exclusivas al día para ganar Fichas de oro; las últimas dan aún más! Se reinician cada día a medianoche.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Cajas misteriosas del Viernes negro</item>
+    <item suffix="blackfriday2026_boxespreview_body">¡Echa un vistazo a las Cajas misteriosas en la Tienda ahora y gasta tus Fichas de oro a partir del 27 de noviembre!</item>
+    <item suffix="blackfriday2026_storetitle">Viernes negro 2026</item>
+    <item suffix="blackfriday2026_storeinfo">¡Gana Fichas de oro en las Tareas diarias y gástalas en Cajas misteriosas!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">¡Ya están aquí las Cajas misteriosas del Viernes negro!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">¡Las Cajas misteriosas del Viernes negro ya están disponibles en la Tienda! Gasta tus Fichas de oro a 1 Ficha por caja hasta el 31 de diciembre.</item>
+    <item suffix="blackfriday2026_boxeslocked">¡Se desbloquea el 27 de noviembre!</item>
   </group>
 </sbtp>

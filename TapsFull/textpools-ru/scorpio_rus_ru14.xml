@@ -5176,7 +5176,7 @@
     <item suffix="shattereddreams_mysteryboxtoken_15">15 надломанных жетонов!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Надломанные жетоны</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Надломанный жетон</item>
-    <item suffix="shattereddreams_notif">Событие завершено, и загадочный ящик «Несбывшиеся мечты» будет доступен ещё неделю после окончания события. А ещё вы получите три надломанных жетона!</item>
+    <item suffix="shattereddreams_notif">Событие завершено, и загадочный ящик «Несбывшиеся мечты» будет доступен ещё неделю после окончания события. А ещё вы получите шесть надломанных жетонов!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Выиграйте призы из несбывшихся мечтаний!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Внутри только неуникальные предметы!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Ящики «Несбывшиеся мечты» с разными тематическими предметами доступны до начала следующего события.</item>
@@ -6177,7 +6177,7 @@
     <item suffix="tg2015_drumsticksplural">Индюшачьи ножки</item>
     <item suffix="tg2015_drumstickssingle">Индюшачья ножка</item>
     <item suffix="tg2015_eventend">30-е ноября</item>
-    <item suffix="tg2015_eventend_dec">1-е декабря</item>
+    <item suffix="tg2015_eventend_dec">5-е декабря</item>
     <item suffix="tg2015_eventtitle">Кулдык, кулдык, заботы и труды</item>
     <item suffix="tg2015_expired_1">Время вышло! Заверши текущее задание и получи за него награду.</item>
     <item suffix="tg2015_expires24_1">{0} закончится через {1}ч. {2}мин.! Не трать День благодарения на семейные посиделки - играй в игру!</item>
@@ -6187,7 +6187,7 @@
     <item suffix="tg2015_hubtext_expired">Возвращайся в Спрингфилд за новой порцией приключений!</item>
     <item suffix="tg2015_hubtext_locked">Для этого задания нужно продолжить сюжетную цепочку!</item>
     <item suffix="tg2015_intropanel_bottomtext">Заверши все задания до 30-го ноября и получи новый контент!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Заверши все задания до 1-го декабря и получи новый контент!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Заверши все задания до 5-го декабря и получи новый контент!</item>
     <item suffix="tg2015_intropanel_textcolumn1">В День благодарения все спорят о рецептах индейки!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Гомер будет судить Индюшачий турнир. Чей же рецепт победит?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Сумеет ли Гомер всё съесть и выжить?</item>
@@ -8924,5 +8924,14 @@
     <item suffix="zombiecurrency_singular">Мозг</item>
     <item suffix="zombies">Зомби</item>
     <item suffix="zombiesandwich_excitingtext">Награда: 325 баллов ГМА</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Событие «Чёрная пятница» открыто!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Выполняйте до 5 особых Ежедневных заданий в день за Золотые жетоны — за последние награда ещё выше! Задания обновляются ежедневно в полночь.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Загадочные ящики Чёрной пятницы</item>
+    <item suffix="blackfriday2026_boxespreview_body">Осмотрите Загадочные ящики в Магазине уже сейчас и тратьте Золотые жетоны начиная с 27 ноября!</item>
+    <item suffix="blackfriday2026_storetitle">Чёрная пятница 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Зарабатывайте Золотые жетоны в Ежедневных заданиях и тратьте их на Загадочные ящики!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Загадочные ящики Чёрной пятницы уже здесь!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Загадочные ящики Чёрной пятницы уже доступны в Магазине! Тратьте Золотые жетоны по курсу 1 жетон за ящик до 31 декабря.</item>
+    <item suffix="blackfriday2026_boxeslocked">Откроется 27 ноября!</item>
   </group>
 </sbtp>

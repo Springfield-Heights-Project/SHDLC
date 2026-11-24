@@ -5073,7 +5073,7 @@ Je kan de huidige missie nog steeds afmaken en de beloning verdienen.</item>
     <item suffix="shattereddreams_mysteryboxtoken_15">15 verbrijzelde munten!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Verbrijzelde munten</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Verbrijzelde munt</item>
-    <item suffix="shattereddreams_notif">Je hebt dit evenement voltooid, dus de verbrijzelde dromen-mysteriedoos is beschikbaar tot een week na het einde van het evenement. Bovendien krijg je drie verbrijzelde munten!</item>
+    <item suffix="shattereddreams_notif">Je hebt dit evenement voltooid, dus de verbrijzelde dromen-mysteriedoos is beschikbaar tot een week na het einde van het evenement. Bovendien krijg je zes verbrijzelde munten!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Win de prijzen van je verbrijzelde dromen!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Bijgewerkt met volledig niet-unieke items!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Elke doos bevat een nieuwe lijst met themavoorwerpen, beschikbaar tot de start van het volgende evenement.</item>
@@ -6031,7 +6031,7 @@ Versla misdadigers!</item>
     <item suffix="tg2015_drumsticksplural">Drumsticks</item>
     <item suffix="tg2015_drumstickssingle">Drumstick</item>
     <item suffix="tg2015_eventend">30 november</item>
-    <item suffix="tg2015_eventend_dec">1 december</item>
+    <item suffix="tg2015_eventend_dec">5 december</item>
     <item suffix="tg2015_eventtitle">Groot formaat, grote moeite</item>
     <item suffix="tg2015_expired_1">De tijd is om! Voltooi je huidige missie om de beloning te verdienen.</item>
     <item suffix="tg2015_expires24_1">{0} eindigt over {1}:{2}! Verspil je Thanksgiving niet met vrienden en familie, maar speel dit spel!</item>
@@ -6041,7 +6041,7 @@ Versla misdadigers!</item>
     <item suffix="tg2015_hubtext_expired">Kom later terug voor meer avonturen in Springfield!</item>
     <item suffix="tg2015_hubtext_locked">Vervolg het verhaal om deze missie te ontgrendelen!</item>
     <item suffix="tg2015_intropanel_bottomtext">Voltooi alle missies voor 30 november om geheel nieuwe content te verdienen!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Voltooi alle missies voor 1 december om geheel nieuwe content te verdienen!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Voltooi alle missies voor 5 december om geheel nieuwe content te verdienen!</item>
     <item suffix="tg2015_intropanel_textcolumn1">Het is Thanksgiving en iedereen is aan het ruziën over het beste kalkoenrecept!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer zit in de jury van het Springfield-eetfeest. Wie maakt er het beste gerecht?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Kan Homer alles eten en het overleven?</item>
@@ -8773,5 +8773,14 @@ Blijf upgraden!</item>
     <item suffix="zombiecurrency_singular">Hersen</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Geeft 325 AvM-punten</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-evenement ontgrendeld!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Voltooi elke dag tot 5 exclusieve Dagelijkse taken om Gouden munten te verdienen — latere taken leveren nog meer op! Taken resetten dagelijks om middernacht.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black Friday-mysteriedozen</item>
+    <item suffix="blackfriday2026_boxespreview_body">Bekijk de mysteriedozen nu alvast in de winkel en besteed je Gouden munten vanaf 27 november!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Verdien Gouden munten met Dagelijkse taken en besteed ze aan Mysteriedozen!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysteriedozen zijn er!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">De Black Friday-mysteriedozen zijn nu verkrijgbaar in de winkel! Besteed je Gouden munten tot 31 december voor 1 munt per doos.</item>
+    <item suffix="blackfriday2026_boxeslocked">Wordt ontgrendeld op 27 november!</item>
   </group>
 </sbtp>

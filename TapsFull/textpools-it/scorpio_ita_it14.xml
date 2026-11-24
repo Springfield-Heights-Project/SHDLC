@@ -5078,7 +5078,7 @@ Questa è una traduzione non ufficiale in italiano della GNU Library General Pub
     <item suffix="shattereddreams_mysteryboxtoken_15">15 gettoni infranti!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Gettoni infranti</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Gettone infranto</item>
-    <item suffix="shattereddreams_notif">Hai completato questo evento, quindi la scatola misteriosa dei sogni infranti sarà disponibile fino a una settimana dopo la fine dell'evento. Inoltre ricevi tre gettoni infranti!</item>
+    <item suffix="shattereddreams_notif">Hai completato questo evento, quindi la scatola misteriosa dei sogni infranti sarà disponibile fino a una settimana dopo la fine dell'evento. Inoltre ricevi sei gettoni infranti!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Vinci premi dai tuoi sogni infranti!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Aggiornata solo con oggetti non unici!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Ogni scatola dei sogni infranti contiene una nuova lista di oggetti a tema disponibili fino al prossimo evento.</item>
@@ -6036,7 +6036,7 @@ Sconfiggi pregiudicati!</item>
     <item suffix="tg2015_drumsticksplural">Cosce di tacchino</item>
     <item suffix="tg2015_drumstickssingle">Coscia di tacchino</item>
     <item suffix="tg2015_eventend">30 novembre</item>
-    <item suffix="tg2015_eventend_dec">1 dicembre</item>
+    <item suffix="tg2015_eventend_dec">5 dicembre</item>
     <item suffix="tg2015_eventtitle">Abracadagluglu</item>
     <item suffix="tg2015_expired_1">Tempo scaduto! Finisci la missione attuale per ottenere la ricompensa.</item>
     <item suffix="tg2015_expires24_1">{0} finisce tra {1}:{2}! Non sprecare un altro Ringraziamento con gli amici e la famiglia! Gioca a questo gioco!</item>
@@ -6046,7 +6046,7 @@ Sconfiggi pregiudicati!</item>
     <item suffix="tg2015_hubtext_expired">Torna presto per altre avventure a Springfield!</item>
     <item suffix="tg2015_hubtext_locked">Continua la storia per raggiungere questa missione!</item>
     <item suffix="tg2015_intropanel_bottomtext">Completa tutte le missioni prima del 30 novembre per ottenere nuovo contenuto!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Completa tutte le missioni prima dell'1 dicembre per ottenere nuovo contenuto!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Completa tutte le missioni prima del 5 dicembre per ottenere nuovo contenuto!</item>
     <item suffix="tg2015_intropanel_textcolumn1">È il giorno del Ringraziamento e si discute sul miglior modo di cucinare un tacchino!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer è nominato giudice della Sfida del pollame di Springfield. Di chi sarà la cena migliore?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Riuscirà a finirlo?</item>
@@ -8779,5 +8779,14 @@ CONTINUA A LIVELLARE PER SEMPRE</item>
     <item suffix="zombiecurrency_singular">Cervello</item>
     <item suffix="zombies">Zombie</item>
     <item suffix="zombiesandwich_excitingtext">Assegna 325 punti AsMA</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Evento del Black Friday sbloccato!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Completa fino a 5 Incarichi giornalieri esclusivi al giorno per guadagnare Gettoni d'oro: gli ultimi danno ancora di più! Si azzerano ogni giorno a mezzanotte.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Scatole misteriose del Black Friday</item>
+    <item suffix="blackfriday2026_boxespreview_body">Guarda in anteprima le Scatole misteriose nel Negozio ora e spendi i tuoi Gettoni d'oro dal 27 novembre!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Guadagna Gettoni d'oro con gli Incarichi giornalieri e spendili in Scatole misteriose!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Le Scatole misteriose del Black Friday sono arrivate!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Le Scatole misteriose del Black Friday sono ora disponibili nel Negozio! Spendi i tuoi Gettoni d'oro al costo di 1 Gettone per scatola fino al 31 dicembre.</item>
+    <item suffix="blackfriday2026_boxeslocked">Si sblocca il 27 novembre!</item>
   </group>
 </sbtp>

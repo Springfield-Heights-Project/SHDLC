@@ -5103,7 +5103,7 @@ Dette er en uoffisiell norsk oversettelse av GNU Library General Public License.
     <item suffix="shattereddreams_mysteryboxtoken_15">15 Knuste polletter!</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">Knuste polletter</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">Knust pollett</item>
-    <item suffix="shattereddreams_notif">Du har fullført arrangementet, så Knuste drømmer-mysterieboksen er tilgjengelig i én uke etter at arrangementet avsluttes. I tillegg får du tre knuste polletter!</item>
+    <item suffix="shattereddreams_notif">Du har fullført arrangementet, så Knuste drømmer-mysterieboksen er tilgjengelig i én uke etter at arrangementet avsluttes. I tillegg får du seks knuste polletter!</item>
     <item suffix="shattereddreamsbox_prizelisttitle">Med premiene fra de knuste drømmene dine!</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">Oppdatert bare med ikke-unike gjenstander!</item>
     <item suffix="shattereddreamsguidepanel_subtext1">Hver Knuste drømmer-boks inneholder en ny liste over tematiserte gjenstander, som er tilgjengelig fram til starten av neste arrangement.</item>
@@ -6098,7 +6098,7 @@ Bekjemp forbrytere!</item>
     <item suffix="tg2015_drumsticksplural">Lår</item>
     <item suffix="tg2015_drumstickssingle">Lår</item>
     <item suffix="tg2015_eventend">30. november</item>
-    <item suffix="tg2015_eventend_dec">1. desember</item>
+    <item suffix="tg2015_eventend_dec">5. desember</item>
     <item suffix="tg2015_eventtitle">Glukk, glukk, styr og sukk</item>
     <item suffix="tg2015_expired_1">Tiden er ute! Fullfør gjeldende oppdrag for å få belønningen fra den.</item>
     <item suffix="tg2015_expires24_1">{0} er ferdig om {1}:{2}! Ikke kast bort enda en Thanksgiving sammen med venner og familie og spill heller dette spillet!</item>
@@ -6108,7 +6108,7 @@ Bekjemp forbrytere!</item>
     <item suffix="tg2015_hubtext_expired">Sjekk innom snart for flere eventyr i Springfield!</item>
     <item suffix="tg2015_hubtext_locked">Fortsett historien for å nå dette oppdraget!</item>
     <item suffix="tg2015_intropanel_bottomtext">Fullfør alle oppdrag før 30. november for å få helt nytt innhold!</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">Fullfør alle oppdrag før 1. desember for å få helt nytt innhold!</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">Fullfør alle oppdrag før 5. desember for å få helt nytt innhold!</item>
     <item suffix="tg2015_intropanel_textcolumn1">Det er Thanksgiving og alle krangler om beste måten å tilberede kalkun på!</item>
     <item suffix="tg2015_intropanel_textcolumn2">Homer er dommeren i Springfield fuglefråtsing. Hvem serverer den beste retten?</item>
     <item suffix="tg2015_intropanel_textcolumn3">Kan Homer spise alt … og overleve?</item>
@@ -8841,5 +8841,14 @@ FORTSETT DEN HJERNEDØDE OPPGRADERING</item>
     <item suffix="zombiecurrency_singular">Hjerne</item>
     <item suffix="zombies">Zombier</item>
     <item suffix="zombiesandwich_excitingtext">Gir 325 MSF-poeng</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-arrangement låst opp!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Fullfør opptil 5 eksklusive Daglige oppgaver hver dag for å tjene Gullpolletter – senere oppgaver gir enda flere! Oppgavene tilbakestilles daglig ved midnatt.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black Friday-mysteriebokser</item>
+    <item suffix="blackfriday2026_boxespreview_body">Ta en sniktitt på mysterieboksene i Butikken nå, og bruk Gullpollettene dine fra 27. november!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Tjen Gullpolletter fra Daglige oppgaver og bruk dem på Mysteriebokser!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysterieboksene er her!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Black Friday-mysterieboksene er nå tilgjengelige i Butikken! Bruk dine Gullpolletter for 1 Gullpollett per boks frem til 31. desember.</item>
+    <item suffix="blackfriday2026_boxeslocked">Låses opp 27. november!</item>
   </group>
 </sbtp>

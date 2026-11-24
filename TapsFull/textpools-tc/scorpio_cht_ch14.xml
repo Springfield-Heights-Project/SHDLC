@@ -5099,7 +5099,7 @@
     <item suffix="shattereddreams_mysteryboxtoken_15">15 枚破碎代幣！</item>
     <item suffix="shattereddreams_mysteryboxtokenplural">破碎代幣</item>
     <item suffix="shattereddreams_mysteryboxtokensingular">破碎代幣</item>
-    <item suffix="shattereddreams_notif">你已經完成這個活動，所以破碎夢想神秘盒會在活動結束後的一週內持續開放。此外，你還能獲得 3 個破碎代幣！</item>
+    <item suffix="shattereddreams_notif">你已經完成這個活動，所以破碎夢想神秘盒會在活動結束後的一週內持續開放。此外，你還能獲得 6 個破碎代幣！</item>
     <item suffix="shattereddreamsbox_prizelisttitle">從你的破碎夢想中贏得獎品！</item>
     <item suffix="shattereddreamsbox_prizelisttitle_nonuniques">只更新非獨特物品！</item>
     <item suffix="shattereddreamsguidepanel_subtext1">每一個破碎夢想盒包含一個新的主題物品清單，在下一場活動開始前都有效。</item>
@@ -6097,7 +6097,7 @@
     <item suffix="tg2015_drumsticksplural">腿</item>
     <item suffix="tg2015_drumstickssingle">腿</item>
     <item suffix="tg2015_eventend">11 月 30 日</item>
-    <item suffix="tg2015_eventend_dec">12 月 1 日</item>
+    <item suffix="tg2015_eventend_dec">12 月 5 日</item>
     <item suffix="tg2015_eventtitle">咕咕咕，不憚辛勞不憚煩</item>
     <item suffix="tg2015_expired_1">沒時間了！快完成目前的任務，贏得獎勵。</item>
     <item suffix="tg2015_expires24_1">{0}即將在 {1}:{2} 結束！別又再把感恩節浪費在親朋好友身上了，玩這個遊戲才是王道！</item>
@@ -6107,7 +6107,7 @@
     <item suffix="tg2015_hubtext_expired">儘快回來查看，春田市還有更多冒險之旅等著你！</item>
     <item suffix="tg2015_hubtext_locked">繼續故事以獲得這項任務！</item>
     <item suffix="tg2015_intropanel_bottomtext">在 11 月 30 日前完成所有任務以取得全新內容！</item>
-    <item suffix="tg2015_intropanel_bottomtext_dec">在 12 月 1 日前完成所有任務以取得全新內容！</item>
+    <item suffix="tg2015_intropanel_bottomtext_dec">在 12 月 5 日前完成所有任務以取得全新內容！</item>
     <item suffix="tg2015_intropanel_textcolumn1">感恩節到了，所有人都在爭論料理火雞的最佳方法！</item>
     <item suffix="tg2015_intropanel_textcolumn2">荷馬被指派為春田市家禽對決的裁判。究竟誰的晚餐會勝出？</item>
     <item suffix="tg2015_intropanel_textcolumn3">荷馬能否吃光所有料理並活下來？</item>
@@ -8855,5 +8855,14 @@
     <item suffix="zombiecurrency_singular">人腦</item>
     <item suffix="zombies">殭屍</item>
     <item suffix="zombiesandwich_excitingtext">獎品是 325 點 MAG 點數</item>
+    <item suffix="blackfriday2026_eventunlocked_title">黑色星期五活動已解鎖！</item>
+    <item suffix="blackfriday2026_eventunlocked_body">每天完成最多 5 項專屬每日任務即可賺取黃金代幣，越後面的獎勵越豐厚！任務於每日午夜重置。</item>
+    <item suffix="blackfriday2026_boxespreview_title">黑色星期五神秘盒</item>
+    <item suffix="blackfriday2026_boxespreview_body">立即在商店搶先瀏覽神秘盒，並於 11 月 27 日起使用黃金代幣兌換！</item>
+    <item suffix="blackfriday2026_storetitle">2026 黑色星期五</item>
+    <item suffix="blackfriday2026_storeinfo">完成每日任務賺取黃金代幣，並用來兌換神秘盒！</item>
+    <item suffix="blackfriday2026_boxesavailable_title">黑色星期五神秘盒現正推出！</item>
+    <item suffix="blackfriday2026_boxesavailable_body">黑色星期五神秘盒現已在商店上架！即日起至 12 月 31 日止，每 1 枚黃金代幣即可兌換 1 個神秘盒。</item>
+    <item suffix="blackfriday2026_boxeslocked">11月27日解鎖！</item>
   </group>
 </sbtp>
