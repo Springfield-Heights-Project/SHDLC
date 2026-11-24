@@ -8900,5 +8900,11 @@ OPGRADER I DET UENDELIGE</item>
     <item suffix="zombiecurrency_singular">Hjerne</item>
     <item suffix="zombies">Zombier</item>
     <item suffix="zombiesandwich_excitingtext">Giver 325 MSF-point i belønning</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-begivenhed låst op!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Fuldfør op til 5 eksklusive Daglige opgaver hver dag for at optjene Guldpoletter – senere opgaver giver endnu flere! Nye opgaver låses op hver 2. time og nulstilles dagligt ved midnat. Brug dine Guldpoletter på Black Friday-mysteriekasser i Butikken fra den 27. november!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Optjen Guldpoletter fra Daglige opgaver, og brug dem på Mysteriekasser!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysteriekasserne er her!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Black Friday-mysteriekasserne er nu tilgængelige i Butikken! Brug dine Guldpoletter for 1 Guldpolet pr. kasse indtil den 31. december.</item>
   </group>
 </sbtp>

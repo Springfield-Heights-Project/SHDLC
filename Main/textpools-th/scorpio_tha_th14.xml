@@ -8815,5 +8815,11 @@
     <item suffix="zombiecurrency_singular">สมอง</item>
     <item suffix="zombies">​ซอมบี้​</item>
     <item suffix="zombiesandwich_excitingtext">​มอบ​คะแนน​สนส. 325 คะแนน​</item>
+    <item suffix="blackfriday2026_eventunlocked_title">ปลดล็อกอีเวนต์แบล็กฟรายเดย์แล้ว!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">ทำภารกิจประจำวันสุดพิเศษให้สำเร็จสูงสุด 5 ภารกิจต่อวันเพื่อรับโทเค็นทองคำ โดยภารกิจหลังๆ จะให้รางวัลมากยิ่งขึ้น! ภารกิจใหม่จะปลดล็อกทุก 2 ชั่วโมงและรีเซ็ตทุกวันตอนเที่ยงคืน ใช้โทเค็นทองคำของคุณซื้อกล่องปริศนาแบล็กฟรายเดย์ได้ในร้านค้าตั้งแต่วันที่ 27 พฤศจิกายน!</item>
+    <item suffix="blackfriday2026_storetitle">แบล็กฟรายเดย์ 2026</item>
+    <item suffix="blackfriday2026_storeinfo">รับโทเค็นทองคำจากภารกิจประจำวันแล้วนำไปใช้เปิดกล่องปริศนา!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">กล่องปริศนาแบล็กฟรายเดย์มาแล้ว!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">กล่องปริศนาแบล็กฟรายเดย์วางจำหน่ายในร้านค้าแล้ว! ใช้โทเค็นทองคำในอัตรา 1 โทเค็นต่อกล่องได้จนถึงวันที่ 31 ธันวาคม</item>
   </group>
 </sbtp>

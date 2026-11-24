@@ -8773,5 +8773,11 @@ Blijf upgraden!</item>
     <item suffix="zombiecurrency_singular">Hersen</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Geeft 325 AvM-punten</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-evenement ontgrendeld!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Voltooi elke dag tot 5 exclusieve Dagelijkse taken om Gouden munten te verdienen — latere taken leveren nog meer op! Nieuwe taken worden elke 2 uur ontgrendeld en elke dag om middernacht gereset. Besteed je Gouden munten vanaf 27 november in de winkel aan Black Friday-mysteriedozen!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Verdien Gouden munten met Dagelijkse taken en besteed ze aan Mysteriedozen!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysteriedozen zijn er!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">De Black Friday-mysteriedozen zijn nu verkrijgbaar in de winkel! Besteed je Gouden munten tot 31 december voor 1 munt per doos.</item>
   </group>
 </sbtp>

@@ -8853,5 +8853,11 @@ ZİHİNSİZCE YÜKSELTMEYE DEVAM</item>
     <item suffix="zombiecurrency_singular">Beyin</item>
     <item suffix="zombies">Zombiler</item>
     <item suffix="zombiesandwich_excitingtext">325 CAS Puanı Verir</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Kara Cuma Etkinliği Açıldı!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Altın Jeton kazanmak için her gün 5 adede kadar özel Günlük Görev tamamla—sonraki görevler daha da fazla ödül verir! Yeni görevler her 2 saatte bir açılır ve her gün gece yarısında sıfırlanır. 27 Kasım'dan itibaren Altın Jetonlarını Mağaza'daki Kara Cuma Gizem Kutuları için harca!</item>
+    <item suffix="blackfriday2026_storetitle">Kara Cuma 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Günlük Görevlerden Altın Jeton kazan ve bunları Gizem Kutularında harca!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Kara Cuma Gizem Kutuları Geldi!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Kara Cuma Gizem Kutuları şimdi Mağaza'da! 31 Aralık'a kadar kutu başına 1 Altın Jeton harcayarak kutuları açabilirsin.</item>
   </group>
 </sbtp>

@@ -8734,5 +8734,11 @@ STEIG EINFACH IMMER WEITER AUF</item>
     <item suffix="zombiecurrency_singular">Hirn</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Bringt 325 MSG-Punkte ein</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black-Friday-Event freigeschaltet!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Schließe jeden Tag bis zu 5 exklusive Tagesaufgaben ab, um Gold-Marken zu verdienen – spätere Aufgaben bringen noch mehr! Neue Aufgaben werden alle 2 Stunden freigeschaltet und täglich um Mitternacht zurückgesetzt. Gib deine Gold-Marken ab dem 27. November im Shop für Black-Friday-Überraschungsboxen aus!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Verdiene Gold-Marken durch Tagesaufgaben und gib sie für Überraschungsboxen aus!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black-Friday-Überraschungsboxen sind da!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Die Black-Friday-Überraschungsboxen sind jetzt im Shop erhältlich! Gib deine Gold-Marken bis zum 31. Dezember für 1 Marke pro Box aus.</item>
   </group>
 </sbtp>

@@ -8818,5 +8818,11 @@ FORTSÄTT ATT UPPGRADERA TILLS DU STUPAR</item>
     <item suffix="zombiecurrency_singular">Hjärna</item>
     <item suffix="zombies">Zombier</item>
     <item suffix="zombiesandwich_excitingtext">Ger 325 MAG-poäng</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-evenemang upplåst!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Slutför upp till 5 exklusiva Dagliga uppgifter varje dag för att tjäna Guldpolletter – senare uppgifter ger ännu fler! Nya uppgifter låses upp varannan timme och återställs dagligen vid midnatt. Använd dina Guldpolletter på Black Fridays Mystiska lådor i Butiken från den 27 november!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Tjäna Guldpolletter från Dagliga uppgifter och använd dem på Mystiska lådor!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Fridays Mystiska lådor är här!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Black Fridays Mystiska lådor finns nu i Butiken! Använd dina Guldpolletter för 1 Guldpollett per låda fram till den 31 december.</item>
   </group>
 </sbtp>

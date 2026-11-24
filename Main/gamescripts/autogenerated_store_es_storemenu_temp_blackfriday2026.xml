@@ -1,0 +1,25 @@
+<StoreMenuIncludes>
+  <Categories>
+    <Category name="BlackFriday2026_Category" title="UI_BlackFriday2026_StoreTitle" icon="ICO_AnimalFriendlyThanksgiving_BlackFriday" res1="GoldBoxTokens" emptyText="UI_StoreEmpty" sortList="false" newestFirst="false" eventCategory="true">
+      <Requirements>
+        <Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <ObjectSet name="BlackFriday2026_AlterEgosMysteryBox" />
+      <ObjectSet name="BlackFriday2026_BronzeMysteryBox" />
+      <ObjectSet name="BlackFriday2026_CreaturesMysteryBox" />
+      <ObjectSet name="BlackFriday2026_DecorationMysteryBox" />
+      <ObjectSet name="BlackFriday2026_BuildingMysteryBox" />
+      <ObjectSet name="BlackFriday2026_GreatOutdoorsMysteryBox" />
+      <ObjectSet name="BlackFriday2026_MenMysteryBox" />
+      <ObjectSet name="BlackFriday2026_ImportsMysteryBox" />
+      <ObjectSet name="BlackFriday2026_YoungstersMysteryBox" />
+      <ObjectSet name="BlackFriday2026_RetailMysteryBox" />
+      <ObjectSet name="BlackFriday2026_WomenMysteryBox" />
+      <ObjectSet name="BlackFriday2026_GoldMysteryBox" />
+      <ObjectSet name="BlackFriday2026_CharacterMysteryBox" />
+      <ObjectSet name="BlackFriday2026_HiddenAgendaMysteryBox" />
+      <ObjectSet name="BlackFriday2026_SilverMysteryBox" />
+      <ObjectSet name="BlackFriday2026_CyberMondayMysteryBox" />
+    </Category>
+  </Categories>
+</StoreMenuIncludes>

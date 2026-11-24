@@ -8924,5 +8924,11 @@
     <item suffix="zombiecurrency_singular">Мозг</item>
     <item suffix="zombies">Зомби</item>
     <item suffix="zombiesandwich_excitingtext">Награда: 325 баллов ГМА</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Событие «Чёрная пятница» открыто!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Выполняйте до 5 особых Ежедневных заданий каждый день, чтобы зарабатывать Золотые жетоны — за последующие задания награда ещё выше! Новые задания открываются каждые 2 часа и обновляются ежедневно в полночь. Тратьте Золотые жетоны на Загадочные ящики Чёрной пятницы в Магазине начиная с 27 ноября!</item>
+    <item suffix="blackfriday2026_storetitle">Чёрная пятница 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Зарабатывайте Золотые жетоны в Ежедневных заданиях и тратьте их на Загадочные ящики!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Загадочные ящики Чёрной пятницы уже здесь!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Загадочные ящики Чёрной пятницы уже доступны в Магазине! Тратьте Золотые жетоны по курсу 1 жетон за ящик до 31 декабря.</item>
   </group>
 </sbtp>
