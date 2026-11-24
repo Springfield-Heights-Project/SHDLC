@@ -1,0 +1,133 @@
+<ScriptPackage>
+	<OnDailyTaskStarted>
+		<Action type="notificationLarge" icon="ICO_STOR_Single_AnimalFriendlyThanksgiving_BlackFridayEvent" title="UI_BlackFriday2026_StoreTitle" text="UI_NewTaskAvailableText" button="UI_OK" />
+		<Action type="runScript" script="OpenDailyChallengeSystemUINonBlockingFromGameState" package="DailyTasks_HelperScripts" />
+	</OnDailyTaskStarted>
+
+	<PickBlackFridayTask>
+		<Action type="checkExpression" expression="BlackFriday2026_DCTaskLevel">
+			<!-- 1st Daily Task: Reward Range [1, 2] Golden Tokens -->
+			<ExpressionCase value="0">
+				<Action type="random">
+					<Action type="startDailyTask" name="BF2026_DC_T1_CollectIncome" />
+					<Action type="startDailyTask" name="BF2026_DC_T1_CompleteJobs" />
+					<Action type="checkRequirements">
+						<Requirements>
+							<Requirement type="building" building="Kwik-E-Mart" />
+						</Requirements>
+						<True>
+							<Action type="startDailyTask" name="BF2026_DC_T1_BuyMilk" />
+						</True>
+					</Action>
+					<Action type="checkRequirements">
+						<Requirements>
+							<Requirement type="building" building="Kwik-E-Mart" />
+							<Requirement type="character" name="Bart" />
+						</Requirements>
+						<True>
+							<Action type="startDailyTask" name="BF2026_DC_T1_BuySquishee" />
+						</True>
+					</Action>
+				</Action>
+			</ExpressionCase>
+
+			<!-- 2nd Daily Task: Reward Range [1, 4] Golden Tokens -->
+			<ExpressionCase value="1">
+				<Action type="random">
+					<Action type="startDailyTask" name="BF2026_DC_T2_CollectIncome" />
+					<Action type="startDailyTask" name="BF2026_DC_T2_CompleteJobs" />
+					<Action type="checkRequirements">
+						<Requirements>
+							<Requirement type="group" group="KrustyBurger" />
+							<Requirement type="character" name="Bart" />
+						</Requirements>
+						<True>
+							<Action type="startDailyTask" name="BF2026_DC_T2_EatLaffyMeal" />
+						</True>
+					</Action>
+					<Action type="checkRequirements">
+						<Requirements>
+							<Requirement type="group" group="KrustyBurger" />
+						</Requirements>
+						<True>
+							<Action type="startDailyTask" name="BF2026_DC_T2_OrderDoubleShake" />
+						</True>
+					</Action>
+				</Action>
+			</ExpressionCase>
+
+			<!-- 3rd Daily Task: Reward Range [2, 5] Golden Tokens -->
+			<ExpressionCase value="2">
+				<Action type="random">
+					<Action type="startDailyTask" name="BF2026_DC_T3_CollectIncome" />
+					<Action type="startDailyTask" name="BF2026_DC_T3_CompleteJobs" />
+					<Action type="checkRequirements">
+						<Requirements>
+							<Requirement type="group" group="KrustyBurger" />
+						</Requirements>
+						<True>
+							<Action type="startDailyTask" name="BF2026_DC_T3_CheckOutPromo" />
+						</True>
+					</Action>
+					<Action type="checkRequirements">
+						<Requirements>
+							<Requirement type="building" building="Kwik-E-Mart" />
+						</Requirements>
+						<True>
+							<Action type="startDailyTask" name="BF2026_DC_T3_ComplainCheckout" />
+						</True>
+					</Action>
+				</Action>
+			</ExpressionCase>
+
+			<!-- 4th Daily Task: Reward Range [3, 6] Golden Tokens -->
+			<ExpressionCase value="3">
+				<Action type="random">
+					<Action type="startDailyTask" name="BF2026_DC_T4_CollectIncome" />
+					<Action type="startDailyTask" name="BF2026_DC_T4_CompleteJobs" />
+					<Action type="checkRequirements">
+						<Requirements>
+							<Requirement type="building" building="Kwik-E-Mart" />
+						</Requirements>
+						<True>
+							<Action type="startDailyTask" name="BF2026_DC_T4_ForgetWhyWent" />
+						</True>
+					</Action>
+					<Action type="checkRequirements">
+						<Requirements>
+							<Requirement type="building" building="AndroidsDungeon" />
+						</Requirements>
+						<True>
+							<Action type="startDailyTask" name="BF2026_DC_T4_BrowseReleases" />
+						</True>
+					</Action>
+				</Action>
+			</ExpressionCase>
+
+			<!-- 5th Daily Task: Reward Range [3, 7] Golden Tokens -->
+			<ExpressionCase value="4">
+				<Action type="random">
+					<Action type="startDailyTask" name="BF2026_DC_T5_CollectIncome" />
+					<Action type="startDailyTask" name="BF2026_DC_T5_CompleteJobs" />
+					<Action type="checkRequirements">
+						<Requirements>
+							<Requirement type="building" building="AndroidsDungeon" />
+						</Requirements>
+						<True>
+							<Action type="startDailyTask" name="BF2026_DC_T5_ShopForGifts" />
+						</True>
+					</Action>
+					<Action type="checkRequirements">
+						<Requirements>
+							<Requirement type="building" building="Kwik-E-Mart" />
+							<Requirement type="character" name="Snake" />
+						</Requirements>
+						<True>
+							<Action type="startDailyTask" name="BF2026_DC_T5_Shoplift" />
+						</True>
+					</Action>
+				</Action>
+			</ExpressionCase>
+		</Action>
+	</PickBlackFridayTask>
+</ScriptPackage>

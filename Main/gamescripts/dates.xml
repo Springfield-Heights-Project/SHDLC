@@ -453,6 +453,7 @@
 		<Include path="CrookAndLadder_Dates.xml:Dates" />
 		<Include path="StPatricks2014_Dates.xml:Dates" />
 		<Include path="Easter2014_Dates.xml:Dates" />
+		<Include path="BlackFriday2026_Dates.xml:Dates" />
 		<Date name="EA_KrustysMansion" date="2014-09-30 8:00" />
 		<Date name="EA_KrustyluStudios" date="2014-09-30 8:00" />
 		<Date name="EarlyAccess_SpringfieldClamphitheater" date="2014-11-05 14:00" />

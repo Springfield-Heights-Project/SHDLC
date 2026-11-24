@@ -8828,5 +8828,11 @@ KEEP UPGRADING MINDLESSLY FOREVER</item>
     <item suffix="zombiecurrency_singular">Brain</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Awards 325 MAG Points</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday Event Unlocked!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Complete up to 5 exclusive Daily Tasks each day to earn Golden Tokens—later tasks award even more! New tasks unlock every 2 hours and reset daily at midnight. Spend your Golden Tokens on Black Friday Mystery Boxes in the Store starting November 27!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
+    <item suffix="blackfriday2026_storeinfo">Earn Golden Tokens from Daily Tasks and spend them on Mystery Boxes!</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Friday Mystery Boxes Are Here!</item>
+    <item suffix="blackfriday2026_boxesavailable_body">The Black Friday Mystery Boxes are now available in the Store! Spend your Golden Tokens for 1 Token per box until December 31.</item>
   </group>
 </sbtp>

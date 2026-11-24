@@ -1,0 +1,13 @@
+<SpecialEvents>
+	<MasterList>
+		<DataID id="300000" name="blackfriday2026_specialevent" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+	</MasterList>
+	<SpecialEvent id="300000" name="blackfriday2026_specialevent">
+		<Variable name="BlackFriday2026_IntroSeen" value="false" />
+		<Variable name="BlackFriday2026_DCTaskLevel" value="0" />
+		<Variable name="BlackFriday2026_DCTaskCooldown" value="0" />
+		<Variable name="BlackFriday2026_DCNextTaskTime" value="0" />
+		<onExit destroyHUD="true" />
+		<LoopScript package="BlackFriday2026_Scripts" script="ResetDailyChallenges" interval="5s" loop="false" />
+	</SpecialEvent>
+</SpecialEvents>

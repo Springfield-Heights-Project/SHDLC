@@ -1,0 +1,150 @@
+<StoreMenuIncludes>
+	<Categories>
+		<Category name="BlackFriday2026_Category" title="UI_BlackFriday2026_StoreTitle" icon="ICO_AnimalFriendlyThanksgiving_BlackFriday" res1="GoldBoxTokens" emptyText="UI_StoreEmpty" sortList="false" newestFirst="false" eventCategory="true">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<RecommendationPriority>
+				<Recommendation type="Event" />
+				<Recommendation type="Promoted" />
+				<Recommendation type="Special" />
+				<Recommendation type="Timed" />
+				<Recommendation type="DoIt" />
+				<Recommendation type="ActiveQuest" />
+				<Recommendation type="LimitedTime" />
+				<Recommendation type="Expansion" />
+				<Recommendation type="EarlyAccess" />
+				<Recommendation type="New" />
+				<Recommendation type="CharacterMention" />
+				<Recommendation type="SystemMention" />
+				<Recommendation type="PopularTime" />
+				<Recommendation type="NewQuests" />
+				<Recommendation type="PopularLevel" />
+				<Recommendation type="PurchaseFailed" />
+				<Recommendation type="PopularFriends" />
+				<Recommendation type="CompleteSet" />
+				<Recommendation type="OtherLand" />
+				<Recommendation type="RandomItem" />
+			</RecommendationPriority>
+			<ObjectSet name="BlackFriday2026_GoldMysteryBox" />
+			<ObjectSet name="BlackFriday2026_SilverMysteryBox" />
+			<ObjectSet name="BlackFriday2026_BronzeMysteryBox" />
+			<ObjectSet name="BlackFriday2026_RetailMysteryBox" />
+			<ObjectSet name="BlackFriday2026_DecorationMysteryBox" />
+			<ObjectSet name="BlackFriday2026_BuildingMysteryBox" />
+			<ObjectSet name="BlackFriday2026_CyberMondayMysteryBox" />
+			<ObjectSet name="BlackFriday2026_CharacterMysteryBox" />
+			<ObjectSet name="BlackFriday2026_GreatOutdoorsMysteryBox" />
+			<ObjectSet name="BlackFriday2026_CreaturesMysteryBox" />
+			<ObjectSet name="BlackFriday2026_AlterEgosMysteryBox" />
+			<ObjectSet name="BlackFriday2026_ImportsMysteryBox" />
+			<ObjectSet name="BlackFriday2026_HiddenAgendaMysteryBox" />
+			<ObjectSet name="BlackFriday2026_YoungstersMysteryBox" />
+			<ObjectSet name="BlackFriday2026_WomenMysteryBox" />
+			<ObjectSet name="BlackFriday2026_MenMysteryBox" />
+		</Category>
+	</Categories>
+	<Objects>
+		<ScriptObject name="BlackFriday2026_OnePanel" title="UI_BlackFriday2026_StoreTitle" icon="ICO_STOR_Single_AnimalFriendlyThanksgiving_BlackFridayEvent" buttonText="UI_GoTo" buttonColour="BD2B2BFF" script="BlackFriday2026_Scripts:EnterBlackFriday2026StoreCategory" recommendationColours="SpringCleaning2016" infoText="UI_BlackFriday2026_StoreInfo" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+		</ScriptObject>
+		<ObjectSet name="BlackFriday2026_GoldMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300600" name="BlackFriday2026_Gold_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_SilverMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300601" name="BlackFriday2026_Silver_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_BronzeMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300602" name="BlackFriday2026_Bronze_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_RetailMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300611" name="BlackFriday2026_Retail_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_DecorationMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300615" name="BlackFriday2026_Decorations_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_BuildingMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300614" name="BlackFriday2026_Buildings_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_CyberMondayMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300612" name="BlackFriday2026_Cyber_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_CharacterMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300608" name="BlackFriday2026_Characters_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_GreatOutdoorsMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300609" name="BlackFriday2026_GreatOutdoors_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_CreaturesMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300607" name="BlackFriday2026_Creatures_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_AlterEgosMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300606" name="BlackFriday2026_AlterEgos_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_ImportsMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300610" name="BlackFriday2026_Imports_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_HiddenAgendaMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300613" name="BlackFriday2026_HiddenAgenda_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_YoungstersMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300605" name="BlackFriday2026_Youngsters_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_WomenMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300604" name="BlackFriday2026_Women_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+		<ObjectSet name="BlackFriday2026_MenMysteryBox">
+			<Requirements>
+				<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="300603" name="BlackFriday2026_Men_MysteryBox" type="consumable" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		</ObjectSet>
+	</Objects>
+</StoreMenuIncludes>

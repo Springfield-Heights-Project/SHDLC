@@ -1,0 +1,42 @@
+<ScriptPackage>
+	<!-- Daily Reset via Calendar::NextWDay::00:00 (Stonecutters pattern) -->
+	<ResetDailyChallenges>
+		<Action type="if">
+			<If>
+				<Requirement type="formula" formula="lessThan(User::getVariable('BlackFriday2026_DCTaskCooldown'), serverTime(0))" />
+				<Then>
+					<Action type="setVariable" intVariable="BlackFriday2026_DCTaskCooldown" intValue="System::evaluate('Calendar::NextWDay::00:00')" />
+					<Action type="setVariable" intVariable="BlackFriday2026_DCTaskLevel" intValue="0" />
+					<Action type="setVariable" intVariable="BlackFriday2026_DCNextTaskTime" intValue="0" />
+				</Then>
+			</If>
+		</Action>
+	</ResetDailyChallenges>
+
+	<!-- Called when any Black Friday 2026 daily task completes -->
+	<DailyTaskCompleted parallel="true">
+		<Action type="setVariable" intVariable="BlackFriday2026_DCNextTaskTime" intValue="serverTime(0) + 7200" asExpression="true" />
+		<Action type="setVariable" intVariable="BlackFriday2026_DCTaskLevel" intValue="BlackFriday2026_DCTaskLevel+1" />
+		<Action type="delay" time="1" />
+		<Action type="runScript" script="OpenDailyChallengeSystemUINonBlockingFromGameState" package="DailyTasks_HelperScripts" />
+	</DailyTaskCompleted>
+
+	<!-- Called once all 5 daily tasks for the day are finished -->
+	<AllDailyChallengesFinished_End>
+		<Action type="setVariable" intVariable="BlackFriday2026_DCTaskLevel" intValue="BlackFriday2026_DCTaskLevel+1" />
+		<Action type="message" title="UI_BlackFriday2026_StoreTitle" text="UI_AllOfTodayDailyChallenges_Finished" waitForDismiss="true" />
+	</AllDailyChallengesFinished_End>
+
+	<!-- Store Category Recommendation & Navigation (Active from Nov 27 00:00 to Dec 31) -->
+	<RecommendStoreCategory ignoreHUD="true">
+		<Action type="reparseBuildMenu" />
+		<Action type="clearRecommendations" category="Event" name="BlackFriday2026_OnePanel" />
+		<Action type="recommendation" recType="Event" name="BlackFriday2026_OnePanel" eventName="UI_BlackFriday2026_StoreTitle" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
+		<Action type="reparseBuildMenu" />
+		<Action type="notificationLarge" icon="ICO_STOR_Single_AllAmericanAuction_GoldMysteryBox" title="UI_BlackFriday2026_BoxesAvailable_Title" text="UI_BlackFriday2026_BoxesAvailable_Body" button="UI_OK" />
+		<Action type="focusOnMenuItem" menuCategory="BlackFriday2026_Category" />
+	</RecommendStoreCategory>
+	<EnterBlackFriday2026StoreCategory ignoreHUD="true">
+		<Action type="focusOnMenuItem" menuCategory="BlackFriday2026_Category" />
+	</EnterBlackFriday2026StoreCategory>
+</ScriptPackage>

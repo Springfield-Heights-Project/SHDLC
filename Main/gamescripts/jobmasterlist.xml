@@ -240,6 +240,7 @@
 	<Package name="ABartFuture_Jobs" />
 	<Package name="TSTOTE_Jobs" />
 	<Package name="NewHorizons_Jobs" />
+	<Package name="BlackFriday2026_Jobs" />
 	<IDMasterList>
 		<Package name="Jobs" rangeFrom="1" rangeTo="999">
 			<DataID id="1" name="ShopAtKwikEMart" />
@@ -4122,6 +4123,9 @@
 		</Package>
 		<Package name="NewHorizons_Jobs" rangeFrom="285000" rangeTo="285999">
 			<Include path="NewHorizons_Jobs.xml:Jobs:MasterList" />
+		</Package>
+		<Package name="BlackFriday2026_Jobs" rangeFrom="300000" rangeTo="300999">
+			<Include path="BlackFriday2026_Jobs.xml:Jobs:MasterList" />
 		</Package>
 	</IDMasterList>
 </JobMasterList>

@@ -487,6 +487,23 @@
 				<Attribute name="250" value="ICO_Task3Graphic" />
 				<Attribute name="400" value="ICO_Task4Graphic" />
 			</AttributeSet>
+			<AttributeSet name="GoldBoxTokens">
+				<Requirement type="formula" formula="lessThan(BlackFriday2026_DCTaskLevel, 2)" />
+				<Attribute name="1" value="ICO_PRIZ_AllAmericanAuction_BlackFridayPrize1_MD" />
+				<Attribute name="2" value="ICO_PRIZ_AllAmericanAuction_BlackFridayPrize1_MD" />
+				<Attribute name="3" value="ICO_PRIZ_AllAmericanAuction_BlackFridayPrize1_MD" />
+				<Attribute name="4" value="ICO_PRIZ_AllAmericanAuction_BlackFridayPrize1_MD" />
+			</AttributeSet>
+			<AttributeSet name="GoldBoxTokens">
+				<Requirement type="formula" formula="lessThan(BlackFriday2026_DCTaskLevel, 2)" not="true" />
+				<Attribute name="1" value="ICO_PRIZ_Thanksgiving2018_TenGoldenTokens_MD" />
+				<Attribute name="2" value="ICO_PRIZ_Thanksgiving2018_TenGoldenTokens_MD" />
+				<Attribute name="3" value="ICO_PRIZ_Thanksgiving2018_TenGoldenTokens_MD" />
+				<Attribute name="4" value="ICO_PRIZ_Thanksgiving2018_TenGoldenTokens_MD" />
+				<Attribute name="5" value="ICO_PRIZ_Thanksgiving2018_TenGoldenTokens_MD" />
+				<Attribute name="6" value="ICO_PRIZ_Thanksgiving2018_TenGoldenTokens_MD" />
+				<Attribute name="7" value="ICO_PRIZ_Thanksgiving2018_TenGoldenTokens_MD" />
+			</AttributeSet>
 		</Attribute>
 		<Attribute name="topBannerGraphicAnimOverrides">
 			<AttributeSet name="donuts">

@@ -1,0 +1,539 @@
+<Quests>
+	<MasterList>
+		<!-- Black To The Future Intro Questline (Pts. 1-5) -->
+		<DataID id="300000" name="BlackToTheFuture_1" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300002" name="BlackToTheFuture_2" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300003" name="BlackToTheFuture_3" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300004" name="BlackToTheFuture_4" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300005" name="BlackToTheFuture_5" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300001" name="BlackFriday2026_RecommendStore" onDeprecated="delete" startDate="BlackFriday2026_BoxesStart" endDate="BlackFriday2026_End" />
+		<DataID id="300010" name="BlackFriday2026_NextDailyChallenge" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300011" name="BlackFriday2026_AllDailyChallengesFinished" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<!-- Tier 1 Tasks [1, 2] Golden Tokens -->
+		<DataID id="300100" name="BF2026_DC_T1_CollectIncome" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300101" name="BF2026_DC_T1_CompleteJobs" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300102" name="BF2026_DC_T1_BuyMilk" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300103" name="BF2026_DC_T1_BuySquishee" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<!-- Tier 2 Tasks [1, 4] Golden Tokens -->
+		<DataID id="300110" name="BF2026_DC_T2_CollectIncome" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300111" name="BF2026_DC_T2_CompleteJobs" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300112" name="BF2026_DC_T2_EatLaffyMeal" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300113" name="BF2026_DC_T2_OrderDoubleShake" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<!-- Tier 3 Tasks [2, 5] Golden Tokens -->
+		<DataID id="300120" name="BF2026_DC_T3_CollectIncome" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300121" name="BF2026_DC_T3_CompleteJobs" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300122" name="BF2026_DC_T3_CheckOutPromo" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300123" name="BF2026_DC_T3_ComplainCheckout" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<!-- Tier 4 Tasks [3, 6] Golden Tokens -->
+		<DataID id="300130" name="BF2026_DC_T4_CollectIncome" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300131" name="BF2026_DC_T4_CompleteJobs" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300132" name="BF2026_DC_T4_ForgetWhyWent" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300133" name="BF2026_DC_T4_BrowseReleases" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<!-- Tier 5 Tasks [3, 7] Golden Tokens -->
+		<DataID id="300140" name="BF2026_DC_T5_CollectIncome" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300141" name="BF2026_DC_T5_CompleteJobs" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300142" name="BF2026_DC_T5_ShopForGifts" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300143" name="BF2026_DC_T5_Shoplift" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+	</MasterList>
+
+	<!-- ==================== BLACK TO THE FUTURE QUESTLINE ==================== -->
+	<Quest id="300000" name="BlackToTheFuture_1" tags="sidequest" textpoolName="QST_BlackToTheFuture_1_1_name" icon="AnimalFriendlyThanksgiving_CurrencyMysteryBox">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
+		<Requirements>
+			<Requirement type="quest" quest="MyPad" />
+			<Requirement type="land" land="Springfield" />
+			<Requirement type="time" start="BlackFriday2026_Start" end="BlackFriday2026_End" triggerEvent="true" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_1_Start" triggerType="character" character="Homer" />
+		<Objectives>
+			<Objective type="complete job" character="Smithers" job="BF2026_NegotiateWithSpringfielders" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_1_2_obj_1">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Smithers" />
+				</BranchCondition>
+			</Objective>
+			<Objective type="complete job" character="Burns" job="BF2026_HonkTheHornFuriously" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_1_2_obj_2">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Burns" />
+				</BranchCondition>
+			</Objective>
+			<Objective type="complete job" character="Homer" job="BF2026_CampOutForDeals" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_1_2_obj_fallback">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Burns" not="true" />
+				</BranchCondition>
+			</Objective>
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_1_End" />
+		<Reward money="100" xp="10" />
+	</Quest>
+
+	<Quest id="300002" name="BlackToTheFuture_2" tags="sidequest" textpoolName="QST_BlackToTheFuture_2_1_name" icon="AnimalFriendlyThanksgiving_CurrencyMysteryBox">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
+		<Requirements>
+			<Requirement type="quest" quest="BlackToTheFuture_1" />
+			<Requirement type="land" land="Springfield" />
+			<Requirement type="time" start="BlackFriday2026_Start" end="BlackFriday2026_End" triggerEvent="true" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_2_Start" />
+		<Objectives>
+			<Objective type="complete job" character="Burns" job="BF2026_AbsorbConceptOfBlackFriday" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_2_2_obj_1">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Burns" />
+				</BranchCondition>
+			</Objective>
+			<Objective type="complete job" character="Smithers" job="BF2026_TakeNotesOnRetailPsychology" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_2_2_obj_2">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Smithers" />
+				</BranchCondition>
+			</Objective>
+			<Objective type="complete job" character="Homer" job="BF2026_CampOutForDeals" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_1_2_obj_fallback">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Burns" not="true" />
+				</BranchCondition>
+			</Objective>
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_2_End" />
+		<Reward money="100" xp="10" />
+	</Quest>
+
+	<Quest id="300003" name="BlackToTheFuture_3" tags="sidequest" textpoolName="QST_BlackToTheFuture_3_1_name" icon="AnimalFriendlyThanksgiving_CurrencyMysteryBox">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
+		<Requirements>
+			<Requirement type="quest" quest="BlackToTheFuture_2" />
+			<Requirement type="land" land="Springfield" />
+			<Requirement type="time" start="BlackFriday2026_Start" end="BlackFriday2026_End" triggerEvent="true" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_3_Start" />
+		<Objectives>
+			<Objective type="complete job" character="Quimby" job="BF2026_BlameTheCitizens" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_3_2_obj_1">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Quimby" />
+				</BranchCondition>
+			</Objective>
+			<Objective type="complete job" character="Burns" job="BF2026_PitchGoldenTokens" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_3_2_obj_2">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Burns" />
+				</BranchCondition>
+			</Objective>
+			<Objective type="complete job" group="NormalSpringfielders" job="BF2026_TradeCashForTokens" quantity="5" progress="quest" showProgress="true" textpoolName="QST_BlackToTheFuture_3_2_obj_3" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_3_End" />
+		<Reward money="100" xp="10" />
+	</Quest>
+
+	<Quest id="300004" name="BlackToTheFuture_4" tags="sidequest" textpoolName="QST_BlackToTheFuture_4_1_name" icon="AnimalFriendlyThanksgiving_CurrencyMysteryBox">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
+		<Requirements>
+			<Requirement type="quest" quest="BlackToTheFuture_3" />
+			<Requirement type="land" land="Springfield" />
+			<Requirement type="time" start="BlackFriday2026_Start" end="BlackFriday2026_End" triggerEvent="true" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_4_Start" />
+		<Objectives>
+			<Objective type="complete job" character="Lisa" job="BF2026_ExplainBasicEconomics" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_4_2_obj_1" />
+			<Objective type="complete job" character="Burns" job="BF2026_PrintMoreWorthlessTokens" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_4_2_obj_2">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Burns" />
+				</BranchCondition>
+			</Objective>
+			<Objective type="complete job" character="Homer" job="BF2026_BiteAToken" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_4_2_obj_3" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_4_End" />
+		<Reward money="100" xp="10" />
+	</Quest>
+
+	<Quest id="300005" name="BlackToTheFuture_5" tags="sidequest" textpoolName="QST_BlackToTheFuture_5_1_name" icon="AnimalFriendlyThanksgiving_CurrencyMysteryBox">
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
+		<Requirements>
+			<Requirement type="quest" quest="BlackToTheFuture_4" />
+			<Requirement type="land" land="Springfield" />
+			<Requirement type="time" start="BlackFriday2026_Start" end="BlackFriday2026_End" triggerEvent="true" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_5_Start" />
+		<Objectives>
+			<Objective type="complete job" group="NormalSpringfielders" job="BF2026_PrepareToRiot" quantity="5" progress="quest" showProgress="true" textpoolName="QST_BlackToTheFuture_5_2_obj_1" />
+			<Objective type="complete job" character="Burns" job="BF2026_SecretlyBribeQuimby" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_5_2_obj_2">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Burns" />
+				</BranchCondition>
+			</Objective>
+			<Objective type="complete job" character="Smithers" job="BF2026_DepositBlackFridayMoney" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_5_2_obj_3">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Smithers" />
+				</BranchCondition>
+			</Objective>
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_5_End" />
+		<Reward money="200" xp="20" />
+		<EndOfQuestline />
+	</Quest>
+
+	<!-- Store Recommendation & Boxes Available Notification (Nov 27 00:00 through Dec 31) -->
+	<Quest id="300001" name="BlackFriday2026_RecommendStore" tags="dummy" start_waits_idle="true" end_waits_idle="false">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+			<Requirement type="land" land="Springfield" />
+		</Requirements>
+		<StartScript package="BlackFriday2026_Scripts" name="RecommendStoreCategory" />
+		<Objectives>
+			<Objective type="none" suppressCompleteSound="true" />
+		</Objectives>
+	</Quest>
+
+	<!-- Daily Challenge Controller (Stonecutters pattern, 5 tasks/day with 2h cooldown) -->
+	<Quest id="300010" name="BlackFriday2026_NextDailyChallenge" repeatable="true" tags="dummy">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="quest" quest="FreshOffTheDonutTruck_5" />
+			<Requirement type="formula" formula="lessThan(BlackFriday2026_DCTaskLevel, 5)" />
+			<Requirement type="formula" formula="lessThan(BlackFriday2026_DCNextTaskTime, serverTime(0))" />
+			<Requirement type="formula" formula="lessThan(System::evaluate('DailyTasksSystem::AvailableTasks'), 3)" />
+			<Requirement type="gamestate" state="GameState_InGame" />
+			<Requirement type="gamestate" state="State_DailyChallengeSystemMenu" not="true" />
+			<Requirement type="conditional" logic="AND">
+				<Requirement type="active quest" quest="BF2026_DC_T1_CollectIncome" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T1_CompleteJobs" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T1_BuyMilk" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T1_BuySquishee" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T2_CollectIncome" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T2_CompleteJobs" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T2_EatLaffyMeal" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T2_OrderDoubleShake" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T3_CollectIncome" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T3_CompleteJobs" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T3_CheckOutPromo" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T3_ComplainCheckout" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T4_CollectIncome" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T4_CompleteJobs" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T4_ForgetWhyWent" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T4_BrowseReleases" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T5_CollectIncome" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T5_CompleteJobs" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T5_ShopForGifts" not="true" />
+				<Requirement type="active quest" quest="BF2026_DC_T5_Shoplift" not="true" />
+			</Requirement>
+		</Requirements>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="PickBlackFridayTask" />
+		<Objectives>
+			<Objective type="none" suppressCompleteSound="true" />
+		</Objectives>
+	</Quest>
+
+	<!-- All 5 Daily Challenges Completed for Today -->
+	<Quest id="300011" name="BlackFriday2026_AllDailyChallengesFinished" repeatable="true" tags="dummy">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="variable" variable="BlackFriday2026_DCTaskLevel" count="5" />
+			<Requirement type="gamestate" state="State_DailyChallengeSystemMenu" not="true" />
+		</Requirements>
+		<EndScript package="BlackFriday2026_Scripts" name="AllDailyChallengesFinished_End" />
+		<Objectives>
+			<Objective type="none" suppressCompleteSound="true" />
+		</Objectives>
+		<ExpiryData>
+			<Requirement type="variable" variable="BlackFriday2026_DCTaskLevel" count="6" />
+		</ExpiryData>
+	</Quest>
+
+	<!-- ==================== TIER 1 DAILY TASKS ([1, 2] Golden Tokens) ==================== -->
+	<Quest id="300100" name="BF2026_DC_T1_CollectIncome" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task01">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="shop collect" rewardsCollected="yes" group="Home|Eatery|Shop|MiscCash|PaysTaxes" quantity="5" progress="quest" textpoolName="QST_DC_SlumLordMillionaire_1_2_obj_1" GoToBehaviour="doit" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300101" name="BF2026_DC_T1_CompleteJobs" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task01">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete any job" quantity="3" progress="quest" textpoolName="QST_DC_BackToWork_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300102" name="BF2026_DC_T1_BuyMilk" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task01">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="building" building="Kwik-E-Mart" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete job" group="NormalSpringfielders" job="BF2026_BuyMilk" quantity="3" progress="quest" showProgress="true" textpoolName="QST_DC_JustTheBasics_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300103" name="BF2026_DC_T1_BuySquishee" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task01">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="building" building="Kwik-E-Mart" />
+			<Requirement type="character" name="Bart" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete job" job="BF2026_BuyASquishee" quantity="2" progress="quest" showProgress="true" textpoolName="QST_DC_SugarRush_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+
+	<!-- ==================== TIER 2 DAILY TASKS ([1, 4] Golden Tokens) ==================== -->
+	<Quest id="300110" name="BF2026_DC_T2_CollectIncome" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task02">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="shop collect" rewardsCollected="yes" group="Home|Eatery|Shop|MiscCash|PaysTaxes" quantity="10" progress="quest" textpoolName="QST_DC_SlumLordMillionaire_1_2_obj_1" GoToBehaviour="doit" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300111" name="BF2026_DC_T2_CompleteJobs" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task02">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete any job" quantity="5" progress="quest" textpoolName="QST_DC_BackToWork_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300112" name="BF2026_DC_T2_EatLaffyMeal" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task02">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="group" group="KrustyBurger" />
+			<Requirement type="character" name="Bart" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete job" job="BF2026_EatLaffyMeal" quantity="2" progress="quest" showProgress="true" textpoolName="QST_DC_ToyMayContainLead_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300113" name="BF2026_DC_T2_OrderDoubleShake" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task02">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="group" group="KrustyBurger" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete job" job="BF2026_OrderADoubleShake" quantity="2" progress="quest" showProgress="true" textpoolName="QST_DC_DoubleDown_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+
+	<!-- ==================== TIER 3 DAILY TASKS ([2, 5] Golden Tokens) ==================== -->
+	<Quest id="300120" name="BF2026_DC_T3_CollectIncome" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task03">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="shop collect" rewardsCollected="yes" group="Home|Eatery|Shop|MiscCash|PaysTaxes" quantity="15" progress="quest" textpoolName="QST_DC_SlumLordMillionaire_1_2_obj_1" GoToBehaviour="doit" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300121" name="BF2026_DC_T3_CompleteJobs" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task03">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete any job" quantity="8" progress="quest" textpoolName="QST_DC_BackToWork_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300122" name="BF2026_DC_T3_CheckOutPromo" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task03">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="group" group="KrustyBurger" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete job" group="NormalSpringfielders" job="BF2026_CheckOutLatestPromo" quantity="3" progress="quest" showProgress="true" textpoolName="QST_DC_TwiceTheCalories_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300123" name="BF2026_DC_T3_ComplainCheckout" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task03">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="building" building="Kwik-E-Mart" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete job" job="BF2026_ComplainAtCheckout" quantity="2" progress="quest" showProgress="true" textpoolName="QST_DC_DaylightRobbery_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+
+	<!-- ==================== TIER 4 DAILY TASKS ([3, 6] Golden Tokens) ==================== -->
+	<Quest id="300130" name="BF2026_DC_T4_CollectIncome" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task04">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="shop collect" rewardsCollected="yes" group="Home|Eatery|Shop|MiscCash|PaysTaxes" quantity="25" progress="quest" textpoolName="QST_DC_SlumLordMillionaire_1_2_obj_1" GoToBehaviour="doit" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300131" name="BF2026_DC_T4_CompleteJobs" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task04">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete any job" quantity="12" progress="quest" textpoolName="QST_DC_BackToWork_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300132" name="BF2026_DC_T4_ForgetWhyWent" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task04">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="building" building="Kwik-E-Mart" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete job" job="BF2026_ForgetWhyTheyWent" quantity="3" progress="quest" showProgress="true" textpoolName="QST_DC_WaitASec_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300133" name="BF2026_DC_T4_BrowseReleases" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task04">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="building" building="AndroidsDungeon" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete job" job="BF2026_BrowseLatestReleases" quantity="3" progress="quest" showProgress="true" textpoolName="QST_DC_ItsNotALibrary_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+
+	<!-- ==================== TIER 5 DAILY TASKS ([3, 7] Golden Tokens) ==================== -->
+	<Quest id="300140" name="BF2026_DC_T5_CollectIncome" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task05">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="shop collect" rewardsCollected="yes" group="Home|Eatery|Shop|MiscCash|PaysTaxes" quantity="35" progress="quest" textpoolName="QST_DC_SlumLordMillionaire_1_2_obj_1" GoToBehaviour="doit" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300141" name="BF2026_DC_T5_CompleteJobs" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task05">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete any job" quantity="15" progress="quest" textpoolName="QST_DC_BackToWork_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300142" name="BF2026_DC_T5_ShopForGifts" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task05">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="building" building="AndroidsDungeon" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete job" group="NormalSpringfielders" job="BF2026_ShopForGifts" quantity="5" progress="quest" showProgress="true" textpoolName="QST_DC_NerdWhoHasEverything_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+	<Quest id="300143" name="BF2026_DC_T5_Shoplift" textpoolName="UI_BlackFriday2026_StoreTitle" autostatechange="false" start_waits_idle="false" repeatable="true" weight="1" dailyTask="true" rewardPool="BlackFriday2026_Task05">
+		<Requirements>
+			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
+			<Requirement type="building" building="Kwik-E-Mart" />
+			<Requirement type="character" name="Snake" />
+		</Requirements>
+		<ExpiryData>
+			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
+		</ExpiryData>
+		<StartScript package="BlackFriday2026_Scripts_DailyTasks" name="OnDailyTaskStarted" />
+		<Objectives>
+			<Objective type="complete job" job="BF2026_Shoplift" quantity="3" progress="quest" showProgress="true" textpoolName="QST_DC_FourFingerDiscount_1_2_obj_1" />
+		</Objectives>
+		<EndScript package="BlackFriday2026_Scripts" name="DailyTaskCompleted" />
+	</Quest>
+</Quests>

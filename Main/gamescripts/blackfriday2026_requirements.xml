@@ -1,0 +1,12 @@
+<Requirements>
+	<Event_Active>
+		<Requirement type="quest" quest="MyPad" />
+		<Requirement type="time" start="BlackFriday2026_Start" end="BlackFriday2026_End" triggerEvent="true" />
+		<Requirement type="quest" quest="BlackToTheFuture_5" />
+	</Event_Active>
+	<StoreCategory_Unlocked>
+		<Requirement type="quest" quest="MyPad" />
+		<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" triggerEvent="true" />
+		<Requirement type="quest" quest="BlackToTheFuture_5" />
+	</StoreCategory_Unlocked>
+</Requirements>

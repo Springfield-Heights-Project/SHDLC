@@ -178,6 +178,7 @@
 	<Package name="ABartFuture_SpecialEvents" />
 	<Package name="TSTOTE_SpecialEvents" />
 	<Package name="NewHorizons_SpecialEvents" />
+	<Package name="Custom_SpecialEvents" />
 	<IDMasterList>
 		<Package name="SpecialEvents" rangeFrom="1" rangeTo="2000">
 			<DataID id="1" name="THOH" status="deprecated" onDeprecated="delete" startDate="ThohStartDate" endDate="ThohEndDate" />
@@ -844,6 +845,9 @@
 		</Package>
 		<Package name="NewHorizons_SpecialEvents" rangeFrom="285000" rangeTo="285999">
 			<Include path="NewHorizons_SpecialEvents.xml:SpecialEvents:MasterList" />
+		</Package>
+		<Package name="Custom_SpecialEvents" rangeFrom="300000" rangeTo="300999">
+			<Include path="Custom_SpecialEvents.xml:SpecialEvents:MasterList" />
 		</Package>
 	</IDMasterList>
 	<SpecialEvent id="1" name="THOH" package="SpecialEvents">
@@ -5485,6 +5489,12 @@
   <SpecialEvent id="285002" name="DuffGardensInventory" package="NewHorizons_SpecialEvents">
 		<Requirements>
 			<Requirement type="building owned" building="DuffGardens" />
+		</Requirements>
+	</SpecialEvent>
+	<SpecialEvent id="300000" name="blackfriday2026_specialevent" package="Custom_SpecialEvents">
+		<Requirements>
+			<Requirement type="quest" quest="MyPad" />
+			<Requirement type="time" start="BlackFriday2026_Start" end="BlackFriday2026_End" triggerEvent="true" />
 		</Requirements>
 	</SpecialEvent>
 </SpecialEventList>

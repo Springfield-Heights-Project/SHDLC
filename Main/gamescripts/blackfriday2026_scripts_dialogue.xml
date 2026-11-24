@@ -1,0 +1,92 @@
+<ScriptPackage>
+	<!-- ==================== BLACK TO THE FUTURE PT. 1 ==================== -->
+	<BlackToTheFuture_1_Start>
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_1_3_dlg_Start_1_Burns" revealSpeed="medium" emotion="shouting" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_1_3_dlg_Start_2_Smithers" revealSpeed="medium" emotion="nervous" />
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_1_3_dlg_Start_3_Burns" revealSpeed="medium" emotion="angry" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_1_3_dlg_Start_4_Smithers" revealSpeed="medium" emotion="annoyed" />
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_1_3_dlg_Start_5_Burns" revealSpeed="medium" emotion="annoyed" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_1_3_dlg_Start_6_Smithers" revealSpeed="medium" emotion="nervous" />
+		<Action type="dialogue" character="Homer" text="QST_BlackToTheFuture_1_3_dlg_Start_7_Homer" revealSpeed="medium" emotion="happyyell" />
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_1_3_dlg_Start_8_Burns" revealSpeed="medium" emotion="shouting" />
+	</BlackToTheFuture_1_Start>
+	<BlackToTheFuture_1_End>
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_1_3_dlg_End_1_Smithers" revealSpeed="medium" emotion="sad" />
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_1_3_dlg_End_2_Burns" revealSpeed="medium" emotion="surprised" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_1_3_dlg_End_3_Smithers" revealSpeed="medium" emotion="annoyed" />
+	</BlackToTheFuture_1_End>
+
+	<!-- ==================== BLACK TO THE FUTURE PT. 2 ==================== -->
+	<BlackToTheFuture_2_Start>
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_2_3_dlg_Start_1_Smithers" revealSpeed="medium" emotion="sad" />
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_2_3_dlg_Start_2_Burns" revealSpeed="medium" emotion="annoyed" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_2_3_dlg_Start_3_Smithers" revealSpeed="medium" />
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_2_3_dlg_Start_4_Burns" revealSpeed="medium" emotion="annoyed" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_2_3_dlg_Start_5_Smithers" revealSpeed="medium" />
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_2_3_dlg_Start_6_Burns" revealSpeed="medium" emotion="surprised" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_2_3_dlg_Start_7_Smithers" revealSpeed="medium" emotion="confused" />
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_2_3_dlg_Start_8_Burns" revealSpeed="medium" emotion="diabolical" />
+	</BlackToTheFuture_2_Start>
+	<BlackToTheFuture_2_End>
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_2_3_dlg_End_1_Burns" revealSpeed="medium" emotion="happy" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_2_3_dlg_End_2_Smithers" revealSpeed="medium" emotion="nervous" />
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_2_3_dlg_End_3_Burns" revealSpeed="medium" emotion="diabolical" />
+	</BlackToTheFuture_2_End>
+
+	<!-- ==================== BLACK TO THE FUTURE PT. 3 ==================== -->
+	<BlackToTheFuture_3_Start>
+		<Action type="dialogue" character="Quimby" text="QST_BlackToTheFuture_3_3_dlg_Start_1_Quimby" revealSpeed="medium" emotion="stern" />
+		<Action type="dialogue" character="Moe" text="QST_BlackToTheFuture_3_3_dlg_Start_2_Moe" revealSpeed="medium" emotion="angry" />
+		<Action type="dialogue" character="FatTony" text="QST_BlackToTheFuture_3_3_dlg_Start_3_FatTony" revealSpeed="medium" emotion="suspicious" />
+		<Action type="dialogue" character="Quimby" text="QST_BlackToTheFuture_3_3_dlg_Start_4_Quimby" revealSpeed="medium" emotion="embarrassed" />
+		<Action type="dialogue" character="MrBurns_MrSnrub" text="QST_BlackToTheFuture_3_3_dlg_Start_5_Snrub" revealSpeed="medium" emotion="happy" />
+		<Action type="dialogue" character="Homer" text="QST_BlackToTheFuture_3_3_dlg_Start_6_Homer" revealSpeed="medium" emotion="ooh" />
+		<Action type="dialogue" character="MrBurns_MrSnrub" text="QST_BlackToTheFuture_3_3_dlg_Start_7_Snrub" revealSpeed="medium" emotion="happy" />
+		<Action type="dialogue" character="Wiggum" text="QST_BlackToTheFuture_3_3_dlg_Start_8_Wiggum" revealSpeed="medium" emotion="happy" />
+	</BlackToTheFuture_3_Start>
+	<BlackToTheFuture_3_End>
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_3_3_dlg_End_1_Smithers" revealSpeed="medium" emotion="surprised" />
+		<Action type="dialogue" character="MrBurns_MrSnrub" text="QST_BlackToTheFuture_3_3_dlg_End_2_Snrub" revealSpeed="medium" emotion="happy" />
+		<Action type="dialogue" character="Homer" text="QST_BlackToTheFuture_3_3_dlg_End_3_Homer" revealSpeed="medium" emotion="woohoo" />
+	</BlackToTheFuture_3_End>
+
+	<!-- ==================== BLACK TO THE FUTURE PT. 4 ==================== -->
+	<BlackToTheFuture_4_Start>
+		<Action type="dialogue" character="Lisa" text="QST_BlackToTheFuture_4_3_dlg_Start_1_Lisa" revealSpeed="medium" emotion="shouting" />
+		<Action type="dialogue" character="MrBurns_MrSnrub" text="QST_BlackToTheFuture_4_3_dlg_Start_2_Snrub" revealSpeed="medium" />
+		<Action type="dialogue" character="Lisa" text="QST_BlackToTheFuture_4_3_dlg_Start_3_Lisa" revealSpeed="medium" emotion="annoyed" />
+		<Action type="dialogue" character="MrBurns_MrSnrub" text="QST_BlackToTheFuture_4_3_dlg_Start_4_Snrub" revealSpeed="medium" emotion="happy" />
+		<Action type="dialogue" character="CBGuy" text="QST_BlackToTheFuture_4_3_dlg_Start_5_CBGuy" revealSpeed="medium" emotion="happy" />
+		<Action type="dialogue" character="MrBurns_MrSnrub" text="QST_BlackToTheFuture_4_3_dlg_Start_6_Snrub" revealSpeed="medium" emotion="happy" />
+		<Action type="dialogue" character="Ralph" text="QST_BlackToTheFuture_4_3_dlg_Start_7_Ralph" revealSpeed="medium" emotion="sad" />
+		<Action type="dialogue" character="Homer" text="QST_BlackToTheFuture_4_3_dlg_Start_8_Homer" revealSpeed="medium" emotion="happy" />
+	</BlackToTheFuture_4_Start>
+	<BlackToTheFuture_4_End>
+		<Action type="dialogue" character="Lisa" text="QST_BlackToTheFuture_4_3_dlg_End_1_Lisa" revealSpeed="medium" emotion="defeated" />
+		<Action type="dialogue" character="MrBurns_MrSnrub" text="QST_BlackToTheFuture_4_3_dlg_End_2_Snrub" revealSpeed="medium" emotion="happy" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_4_3_dlg_End_3_Smithers" revealSpeed="medium" emotion="nervous" />
+	</BlackToTheFuture_4_End>
+
+	<!-- ==================== BLACK TO THE FUTURE PT. 5 ==================== -->
+	<BlackToTheFuture_5_Start>
+		<Action type="dialogue" character="Moe" text="QST_BlackToTheFuture_5_3_dlg_Start_1_Moe" revealSpeed="medium" emotion="angry" />
+		<Action type="dialogue" character="Willy" text="QST_BlackToTheFuture_5_3_dlg_Start_2_Willy" revealSpeed="medium" emotion="angry" />
+		<Action type="dialogue" character="MrBurns_MrSnrub" text="QST_BlackToTheFuture_5_3_dlg_Start_3_Snrub" revealSpeed="medium" />
+		<Action type="dialogue" character="Quimby" text="QST_BlackToTheFuture_5_3_dlg_Start_4_Quimby" revealSpeed="medium" emotion="sly" />
+		<Action type="dialogue" character="MrBurns_MrSnrub" text="QST_BlackToTheFuture_5_3_dlg_Start_5_Snrub" revealSpeed="medium" />
+		<Action type="dialogue" character="Lenny" text="QST_BlackToTheFuture_5_3_dlg_Start_6_Lenny" revealSpeed="medium" emotion="confused" />
+		<Action type="dialogue" character="MrBurns_MrSnrub" text="QST_BlackToTheFuture_5_3_dlg_Start_7_Snrub" revealSpeed="medium" emotion="happy" />
+		<Action type="dialogue" character="Homer" text="QST_BlackToTheFuture_5_3_dlg_Start_8_Homer" revealSpeed="medium" emotion="confused" />
+		<Action type="dialogue" character="Lisa" text="QST_BlackToTheFuture_5_3_dlg_Start_9_Lisa" revealSpeed="medium" emotion="suspicious" />
+		<Action type="dialogue" character="Homer" text="QST_BlackToTheFuture_5_3_dlg_Start_10_Homer" revealSpeed="medium" emotion="woohoo" />
+	</BlackToTheFuture_5_Start>
+	<BlackToTheFuture_5_End>
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_5_3_dlg_End_1_Burns" revealSpeed="medium" emotion="happy" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_5_3_dlg_End_2_Smithers" revealSpeed="medium" emotion="confused" />
+		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_5_3_dlg_End_3_Burns" revealSpeed="medium" emotion="diabolical" />
+		<Action type="notificationLarge" icon="ICO_STOR_Single_AnimalFriendlyThanksgiving_BlackFridayEvent" title="UI_BlackFriday2026_EventUnlocked_Title" text="UI_BlackFriday2026_EventUnlocked_Body" button="UI_OK" />
+		<Action type="setVariable" boolVariable="BlackFriday2026_IntroSeen" boolValue="true" />
+		<Action type="runScript" script="ResetDailyChallenges" package="BlackFriday2026_Scripts" />
+		<Action type="reparseBuildMenu" />
+	</BlackToTheFuture_5_End>
+</ScriptPackage>

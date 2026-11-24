@@ -1,0 +1,288 @@
+<Jobs>
+	<MasterList>
+		<!-- Daily Task Jobs -->
+		<DataID id="300000" name="BF2026_BuyMilk" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300001" name="BF2026_BuyASquishee" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300002" name="BF2026_EatLaffyMeal" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300003" name="BF2026_OrderADoubleShake" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300004" name="BF2026_CheckOutLatestPromo" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300005" name="BF2026_ComplainAtCheckout" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300006" name="BF2026_ForgetWhyTheyWent" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300007" name="BF2026_BrowseLatestReleases" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300008" name="BF2026_ShopForGifts" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300009" name="BF2026_Shoplift" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<!-- Black To The Future Questline Jobs -->
+		<DataID id="300010" name="BF2026_NegotiateWithSpringfielders" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300011" name="BF2026_HonkTheHornFuriously" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300012" name="BF2026_AbsorbConceptOfBlackFriday" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300013" name="BF2026_TakeNotesOnRetailPsychology" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300014" name="BF2026_BlameTheCitizens" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300015" name="BF2026_PitchGoldenTokens" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300016" name="BF2026_TradeCashForTokens" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300017" name="BF2026_ExplainBasicEconomics" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300018" name="BF2026_PrintMoreWorthlessTokens" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300019" name="BF2026_BiteAToken" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300020" name="BF2026_PrepareToRiot" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300021" name="BF2026_SecretlyBribeQuimby" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300022" name="BF2026_CampOutForDeals" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300023" name="BF2026_DepositBlackFridayMoney" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+	</MasterList>
+	<JobDefaults>
+		<Subland value="Springfield" />
+	</JobDefaults>
+
+	<!-- ==================== DAILY TASK JOBS ==================== -->
+	<!-- Tier 1 Jobs (1h) -->
+	<Job id="300000" name="BF2026_BuyMilk" textpoolName="JOB_BuyMilk_name" time="1h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BF2026_DC_T1_BuyMilk" />
+		</VisibilityRequirements>
+		<Group name="KwikEMart" />
+		<CharacterGroup name="NormalSpringfielders" good="true" skin="">
+			<ExcludeCharacter name="Apu" />
+		</CharacterGroup>
+	</Job>
+	<Job id="300001" name="BF2026_BuyASquishee" textpoolName="JOB_BuyASquishee_name" time="1h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BF2026_DC_T1_BuySquishee" />
+		</VisibilityRequirements>
+		<Group name="KwikEMart" />
+		<CharacterGroup name="Youngster" good="true" skin="" />
+	</Job>
+	<!-- Tier 2 Jobs (2h) -->
+	<Job id="300002" name="BF2026_EatLaffyMeal" textpoolName="JOB_EatLaffyMeal_name" time="2h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BF2026_DC_T2_EatLaffyMeal" />
+		</VisibilityRequirements>
+		<Group name="KrustyBurger" />
+		<CharacterGroup name="Youngster" good="true" skin="" />
+	</Job>
+	<Job id="300003" name="BF2026_OrderADoubleShake" textpoolName="JOB_OrderADoubleShake_name" time="2h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BF2026_DC_T2_OrderDoubleShake" />
+		</VisibilityRequirements>
+		<Group name="KrustyBurger" />
+		<CharacterGroup name="Glutton" good="true" skin="" />
+	</Job>
+	<!-- Tier 3 Jobs (4h) -->
+	<Job id="300004" name="BF2026_CheckOutLatestPromo" textpoolName="JOB_CheckOutLatestPromo_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BF2026_DC_T3_CheckOutPromo" />
+		</VisibilityRequirements>
+		<Group name="KrustyBurger" />
+		<CharacterGroup name="NormalSpringfielders" good="true" skin="" />
+	</Job>
+	<Job id="300005" name="BF2026_ComplainAtCheckout" textpoolName="JOB_ComplainAtCheckout_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BF2026_DC_T3_ComplainCheckout" />
+		</VisibilityRequirements>
+		<Group name="KwikEMart" />
+		<CharacterGroup name="Pessimist" good="false" skin="" />
+	</Job>
+	<!-- Tier 4 Jobs (4h) -->
+	<Job id="300006" name="BF2026_ForgetWhyTheyWent" textpoolName="JOB_ForgetWhyTheyWent_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BF2026_DC_T4_ForgetWhyWent" />
+		</VisibilityRequirements>
+		<Group name="KwikEMart" />
+		<CharacterGroup name="Dimwit" good="true" skin="" />
+	</Job>
+	<Job id="300007" name="BF2026_BrowseLatestReleases" textpoolName="JOB_BrowseLatestReleases_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BF2026_DC_T4_BrowseReleases" />
+		</VisibilityRequirements>
+		<Location name="AndroidsDungeon" />
+		<CharacterGroup name="Youngster" good="true" skin="" />
+	</Job>
+	<!-- Tier 5 Jobs (4h-8h) -->
+	<Job id="300008" name="BF2026_ShopForGifts" textpoolName="JOB_ShopForGifts_name" time="8h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BF2026_DC_T5_ShopForGifts" />
+		</VisibilityRequirements>
+		<Location name="AndroidsDungeon" />
+		<CharacterGroup name="NormalSpringfielders" good="true" skin="" />
+	</Job>
+	<Job id="300009" name="BF2026_Shoplift" textpoolName="JOB_Shoplift_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BF2026_DC_T5_Shoplift" />
+		</VisibilityRequirements>
+		<Group name="KwikEMart" />
+		<CharacterGroup name="Criminal" good="true" skin="" />
+	</Job>
+
+	<!-- ==================== BLACK TO THE FUTURE QUESTLINE JOBS ==================== -->
+	<!-- Pt. 1 -->
+	<Job id="300010" name="BF2026_NegotiateWithSpringfielders" textpoolName="JOB_BF2026_NegotiateWithSpringfielders_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_1" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="SpringfieldMall" />
+			<Building name="TownHall" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Smithers" good="false" />
+	</Job>
+	<Job id="300011" name="BF2026_HonkTheHornFuriously" textpoolName="JOB_BF2026_HonkTheHornFuriously_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_1" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="BurnsLimo" />
+			<Building name="BurnsVintageLimousine" />
+			<Building name="BurnsManor" />
+			<Building name="PowerPlant" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Burns" good="false" />
+	</Job>
+	<Job id="300022" name="BF2026_CampOutForDeals" textpoolName="JOB_BF2026_CampOutForDeals_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="conditional" logic="OR">
+				<Requirement type="active quest" quest="BlackToTheFuture_1" />
+				<Requirement type="active quest" quest="BlackToTheFuture_2" />
+			</Requirement>
+		</VisibilityRequirements>
+		<Location>
+			<Building name="SpringfieldMall" />
+			<Building name="TownHall" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Homer" good="true" />
+	</Job>
+
+	<!-- Pt. 2 -->
+	<Job id="300012" name="BF2026_AbsorbConceptOfBlackFriday" textpoolName="JOB_BF2026_AbsorbConceptOfBlackFriday_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_2" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="BurnsManor" />
+			<Building name="PowerPlant" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Burns" good="true" />
+	</Job>
+	<Job id="300013" name="BF2026_TakeNotesOnRetailPsychology" textpoolName="JOB_BF2026_TakeNotesOnRetailPsychology_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_2" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="SpringfieldMall" />
+			<Building name="TownHall" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Smithers" good="true" />
+	</Job>
+
+	<!-- Pt. 3 -->
+	<Job id="300014" name="BF2026_BlameTheCitizens" textpoolName="JOB_BF2026_BlameTheCitizens_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_3" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="SpringfieldMall" />
+			<Building name="TownHall" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Quimby" good="true" />
+	</Job>
+	<Job id="300015" name="BF2026_PitchGoldenTokens" textpoolName="JOB_BF2026_PitchGoldenTokens_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_3" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="SpringfieldMall" />
+			<Building name="TownHall" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Burns" good="true" />
+	</Job>
+	<Job id="300016" name="BF2026_TradeCashForTokens" textpoolName="JOB_BF2026_TradeCashForTokens_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_3" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="SpringfieldMall" />
+			<Building name="TownHall" />
+			<Group name="BrownHouse" />
+		</Location>
+		<CharacterGroup name="NormalSpringfielders" good="true" skin="">
+			<ExcludeCharacter name="Burns" />
+			<ExcludeCharacter name="Quimby" />
+		</CharacterGroup>
+	</Job>
+
+	<!-- Pt. 4 -->
+	<Job id="300017" name="BF2026_ExplainBasicEconomics" textpoolName="JOB_BF2026_ExplainBasicEconomics_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_4" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="SpringfieldMall" />
+			<Building name="TownHall" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Lisa" good="false" />
+	</Job>
+	<Job id="300018" name="BF2026_PrintMoreWorthlessTokens" textpoolName="JOB_BF2026_PrintMoreWorthlessTokens_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_4" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="PowerPlant" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Burns" good="true" />
+	</Job>
+	<Job id="300019" name="BF2026_BiteAToken" textpoolName="JOB_BF2026_BiteAToken_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_4" />
+		</VisibilityRequirements>
+		<Location>
+			<Group name="SimpsonHouses" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Homer" good="true" />
+	</Job>
+
+	<!-- Pt. 5 -->
+	<Job id="300020" name="BF2026_PrepareToRiot" textpoolName="JOB_BF2026_PrepareToRiot_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_5" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="SpringfieldMall" />
+			<Building name="TownHall" />
+			<Group name="BrownHouse" />
+		</Location>
+		<CharacterGroup name="NormalSpringfielders" good="true" skin="">
+			<ExcludeCharacter name="Burns" />
+			<ExcludeCharacter name="Smithers" />
+		</CharacterGroup>
+	</Job>
+	<Job id="300021" name="BF2026_SecretlyBribeQuimby" textpoolName="JOB_BF2026_SecretlyBribeQuimby_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_5" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="SpringfieldMall" />
+			<Building name="TownHall" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Burns" good="false" />
+	</Job>
+	<Job id="300023" name="BF2026_DepositBlackFridayMoney" textpoolName="JOB_BF2026_DepositBlackFridayMoney_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_5" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="FirstBankOfSpringfield" />
+			<Building name="NationalBankOfSpringfield" />
+			<Building name="BurnsManor" />
+			<Building name="PowerPlant" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Smithers" good="true" />
+	</Job>
+</Jobs>
