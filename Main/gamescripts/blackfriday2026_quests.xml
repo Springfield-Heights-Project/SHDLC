@@ -42,13 +42,14 @@
 		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="MyPad" />
+			<Requirement type="quest started" quest="KingSizeThanksgiving_1" />
 			<Requirement type="land" land="Springfield" />
 			<Requirement type="time" start="BlackFriday2026_Start" end="BlackFriday2026_End" triggerEvent="true" />
 		</Requirements>
 		<ExpiryData>
 			<Requirement type="time" start="BlackFriday2026_End" triggerEvent="true" />
 		</ExpiryData>
-		<StartScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_1_Start" triggerType="character" character="Homer" />
+		<StartScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_1_Start" triggerType="character" character="Burns" />
 		<Objectives>
 			<Objective type="complete job" character="Smithers" job="BF2026_NegotiateWithSpringfielders" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_1_2_obj_1">
 				<BranchCondition>
@@ -151,7 +152,16 @@
 					<Requirement type="characterunlocked" name="Burns" />
 				</BranchCondition>
 			</Objective>
-			<Objective type="complete job" character="Homer" job="BF2026_BiteAToken" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_4_2_obj_3" />
+			<Objective type="complete job" character="Ralph" job="BF2026_BiteAToken" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_4_2_obj_3">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Ralph" />
+				</BranchCondition>
+			</Objective>
+			<Objective type="complete job" character="Homer" job="BF2026_BiteAToken_Homer" quantity="1" progress="quest" textpoolName="QST_BlackToTheFuture_4_2_obj_3_fallback">
+				<BranchCondition>
+					<Requirement type="characterunlocked" name="Ralph" not="true" />
+				</BranchCondition>
+			</Objective>
 		</Objectives>
 		<EndScript package="BlackFriday2026_Scripts_Dialogue" name="BlackToTheFuture_4_End" />
 		<Reward money="100" xp="10" />
@@ -199,13 +209,12 @@
 		</Objectives>
 	</Quest>
 
-	<!-- Daily Challenge Controller (Stonecutters pattern, 5 tasks/day with 2h cooldown) -->
+	<!-- Daily Challenge Controller (Stonecutters pattern, 5 tasks/day) -->
 	<Quest id="300010" name="BlackFriday2026_NextDailyChallenge" repeatable="true" tags="dummy">
 		<Requirements>
 			<Requirement type="reqList" location="BlackFriday2026_Requirements:Event_Active" />
 			<Requirement type="quest" quest="FreshOffTheDonutTruck_5" />
 			<Requirement type="formula" formula="lessThan(BlackFriday2026_DCTaskLevel, 5)" />
-			<Requirement type="formula" formula="lessThan(BlackFriday2026_DCNextTaskTime, serverTime(0))" />
 			<Requirement type="formula" formula="lessThan(System::evaluate('DailyTasksSystem::AvailableTasks'), 3)" />
 			<Requirement type="gamestate" state="GameState_InGame" />
 			<Requirement type="gamestate" state="State_DailyChallengeSystemMenu" not="true" />

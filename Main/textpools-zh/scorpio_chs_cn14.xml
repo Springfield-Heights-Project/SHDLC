@@ -8847,10 +8847,13 @@ Krusty说话玩偶</item>
     <item suffix="zombies">僵尸</item>
     <item suffix="zombiesandwich_excitingtext">奖励325点MAG积分</item>
     <item suffix="blackfriday2026_eventunlocked_title">黑色星期五活动已解锁！</item>
-    <item suffix="blackfriday2026_eventunlocked_body">每天完成最多5个专属每日任务即可赚取黄金代币——越靠后的任务奖励越丰厚！新任务每2小时解锁一次，并于每日午夜重置。11月27日起，可在商店中使用黄金代币购买黑色星期五神秘盒！</item>
+    <item suffix="blackfriday2026_eventunlocked_body">每天完成最多5个专属每日任务即可赚取黄金代币，越靠后的奖励越丰厚！任务于每日午夜刷新。</item>
+    <item suffix="blackfriday2026_boxespreview_title">黑色星期五神秘盒</item>
+    <item suffix="blackfriday2026_boxespreview_body">立即在商店抢先预览神秘盒，并于11月27日起使用黄金代币购买！</item>
     <item suffix="blackfriday2026_storetitle">2026黑色星期五</item>
     <item suffix="blackfriday2026_storeinfo">完成每日任务赚取黄金代币，并用它们兑换神秘盒！</item>
     <item suffix="blackfriday2026_boxesavailable_title">黑色星期五神秘盒现已上架！</item>
     <item suffix="blackfriday2026_boxesavailable_body">黑色星期五神秘盒现已在商店上架！截至12月31日，每枚黄金代币即可兑换1个神秘盒。</item>
+    <item suffix="blackfriday2026_boxeslocked">11月27日解锁！</item>
   </group>
 </sbtp>

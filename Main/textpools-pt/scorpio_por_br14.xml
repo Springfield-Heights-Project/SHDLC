@@ -8835,10 +8835,13 @@ CONTINUE MELHORANDO PARA SEMPRE</item>
     <item suffix="zombies">Zumbis</item>
     <item suffix="zombiesandwich_excitingtext">Premia 325 Pontos SAM</item>
     <item suffix="blackfriday2026_eventunlocked_title">Evento Black Friday desbloqueado!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Conclua até 5 Tarefas Diárias exclusivas por dia para ganhar Tokens de Ouro — as últimas tarefas dão ainda mais! Novas tarefas são desbloqueadas a cada 2 horas e reiniciam todo dia à meia-noite. Gaste seus Tokens de Ouro em Caixas de Mistérios da Black Friday na Loja a partir de 27 de novembro!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Conclua até 5 Tarefas Diárias exclusivas por dia para ganhar Tokens de Ouro — as últimas dão ainda mais! Elas reiniciam todo dia à meia-noite.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Caixas de Mistérios da Black Friday</item>
+    <item suffix="blackfriday2026_boxespreview_body">Confira as Caixas de Mistérios na Loja agora mesmo e gaste seus Tokens de Ouro a partir de 27 de novembro!</item>
     <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday2026_storeinfo">Ganhe Tokens de Ouro nas Tarefas Diárias e gaste-os em Caixas de Mistérios!</item>
     <item suffix="blackfriday2026_boxesavailable_title">As Caixas de Mistérios da Black Friday chegaram!</item>
     <item suffix="blackfriday2026_boxesavailable_body">As Caixas de Mistérios da Black Friday já estão disponíveis na Loja! Gaste seus Tokens de Ouro por 1 Token por caixa até 31 de dezembro.</item>
+    <item suffix="blackfriday2026_boxeslocked">Desbloqueia em 27 de novembro!</item>
   </group>
 </sbtp>

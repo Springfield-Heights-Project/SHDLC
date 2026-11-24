@@ -21,6 +21,9 @@
 		<VisibilityRequirements>
 			<Requirement type="reqList" location="Thanksgiving2018_Requirements:Gold_MysteryBox_Available"/>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Gold_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Gold_MysteryBox__"/>
@@ -48,6 +51,9 @@
 				<Requirement type="building owned" building="PowersHouse"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Silver_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Silver_MysteryBox__"/>
@@ -83,6 +89,9 @@
 				<Requirement type="reqList" location="Thanksgiving2018_Requirements:DragonBundleGOB_Available" not="true"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Bronze_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Bronze_MysteryBox__"/>
@@ -118,6 +127,9 @@
 				<Requirement type="building owned" building="MasterHypnotistTent"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Men_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Men_MysteryBox__"/>
@@ -153,6 +165,9 @@
 				<Requirement type="reqList" location="Thanksgiving2018_Requirements:GingerAndAmber_Available" not="true"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Women_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Women_MysteryBox__"/>
@@ -185,6 +200,9 @@
 				<Requirement type="building owned" building="LovejoyResidence"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Youngsters_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Youngsters_MysteryBox__"/>
@@ -243,6 +261,9 @@
 				<Requirement type="reqList" location="Thanksgiving2018_Requirements:ReclusiveMrBurnsAndBurnsCasino_Available" not="true"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_AlterEgos_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_AlterEgos_MysteryBox__"/>
@@ -272,6 +293,9 @@
 				<Requirement type="reqList" location="Thanksgiving2018_Requirements:BurnsDragonLairAndWizardLisa_Available" not="true"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Creatures_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Creatures_MysteryBox__"/>
@@ -303,6 +327,9 @@
 				<Requirement type="building owned" building="ESBNSportsDesk"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Characters_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Characters_MysteryBox__"/>
@@ -330,6 +357,9 @@
 				<Requirement type="building owned" building="Murderhorn"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_GreatOutdoors_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_GreatOutdoors_MysteryBox__"/>
@@ -364,6 +394,9 @@
 				<Requirement type="building owned" building="FortuneMegastore"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Imports_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Imports_MysteryBox__"/>
@@ -401,6 +434,9 @@
 				<Requirement type="building owned" building="LottoNLiquor"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Retail_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Retail_MysteryBox__"/>
@@ -425,6 +461,9 @@
 				<Requirement type="reqList" location="Thanksgiving2018_Requirements:ElectricCarBundle_GOB_Available" not="true"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Cyber_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Cyber_MysteryBox__"/>
@@ -456,6 +495,9 @@
 				<Requirement type="building owned" building="ScotlandYard"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_HiddenAgenda_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_HiddenAgenda_MysteryBox__"/>
@@ -485,6 +527,9 @@
 				<Requirement type="building owned" building="KingHomersSkyscraper"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Buildings_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Buildings_MysteryBox__"/>
@@ -513,6 +558,9 @@
 				<Requirement type="building owned" building="SimpsonsHouseboat"/>
 			</Requirement>
 		</VisibilityRequirements>
+		<Requirements>
+			<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" text="UI_BlackFriday2026_BoxesLocked"/>
+		</Requirements>
 		<BuildMenuText text="CON_Thanksgiving2018_Decorations_MysteryBox_desc"/>
 		<Sell allowed="false"/>
 		<Cost GoldBoxTokens="__BlackFriday2026_GameConfig:Costs:BlackFriday2026_Decorations_MysteryBox__"/>

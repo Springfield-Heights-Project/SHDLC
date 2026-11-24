@@ -112919,7 +112919,10 @@ Mr. Dryppe - Del 5</item>
     <item suffix="1_3_dlg_start_4_smithers">Sir, det er et fortau. Og det står en enorm kø med mennesker på det.</item>
     <item suffix="1_3_dlg_start_5_burns">Hvis bilen min får plass, er det en vei! Dessuten, hva gjør alle disse idiotene her ute? Burde de ikke vært på jobb?</item>
     <item suffix="1_3_dlg_start_6_smithers">Egentlig, sir, så ER de idiotene dine ansatte. De camper ute for Black Friday-salget. Og... huff da, det er Homer Simpson som leder folkemengden.</item>
-    <item suffix="1_3_dlg_start_7_homer">Ingen jobb! Bare tilbud! Ingen jobb! Bare tilbud!</item>
+    <item suffix="1_3_dlg_start_7_homer">Hva vil vi ha?!</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">Billige TV-er!</item>
+    <item suffix="1_3_dlg_start_7c_homer">Når vil vi ha dem?!</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">NÅ!</item>
     <item suffix="1_3_dlg_start_8_burns">Simpson?! Den ubrukelige slasken koster meg en formue! Få disse bøndene ut av veien min, Smithers, før jeg kjører dem ned selv!</item>
     <item suffix="1_3_dlg_end_1_smithers">*Andpusten* Det nytter ikke, sir! De rikker seg ikke en tomme!</item>
     <item suffix="1_3_dlg_end_2_burns">Hva?! Truet du med å trekke dem i lønn?</item>
@@ -112935,9 +112938,9 @@ Mr. Dryppe - Del 5</item>
     <item suffix="2_3_dlg_start_6_burns">Vent litt... La meg se om jeg forstår dette riktig. Du sier til meg at i dag er allmennheten 500 % dummere enn vanlig?!</item>
     <item suffix="2_3_dlg_start_7_smithers">Statistisk sett, ja, sir.</item>
     <item suffix="2_3_dlg_start_8_burns">Utmerket... Glem sikkerhetskonferansen, Smithers. Dette gir meg en strålende idé.</item>
-    <item suffix="2_3_dlg_end_1_burns">Jeg har det, Smithers! Hvis disse toskene er desperate etter å kaste bort pengene sine, kan de like gjerne kaste dem rett i MINE lommer!</item>
-    <item suffix="2_3_dlg_end_2_smithers">Det er utspekulert, sir, selv om innbyggerne kanskje blir mistenksomme hvis DU plutselig begynner å kjøre en Black Friday-kampanje.</item>
-    <item suffix="2_3_dlg_end_3_burns">Hvem sa noe om at JEG skal kjøre den? Hent løsbarten min, Smithers. Det er på tide å avlegge Ordfører Quimby et besøk.</item>
+    <item suffix="2_3_dlg_end_1_burns">Jeg har det, Smithers! Hvis disse toskene er desperate etter å kaste bort pengene sine, kan de like gjerne kaste dem rett i mine lommer!</item>
+    <item suffix="2_3_dlg_end_2_smithers">Det er utspekulert, sir, selv om innbyggerne kanskje blir mistenksomme hvis du plutselig begynner å kjøre en Black Friday-kampanje.</item>
+    <item suffix="2_3_dlg_end_3_burns">Hvem sa noe om at jeg skal kjøre den? Hent løsbarten min, Smithers. Det er på tide å avlegge Ordfører Quimby et besøk.</item>
     <item suffix="3_1_name">Black til fremtiden – del 3</item>
     <item suffix="3_2_obj_1">Få Ordfører Quimby til å gi innbyggerne skylda</item>
     <item suffix="3_2_obj_2">Få Mr. Snrub til å selge inn Gullpolletter</item>
@@ -112948,7 +112951,7 @@ Mr. Dryppe - Del 5</item>
     <item suffix="3_3_dlg_start_4_quimby">Ha-ha! Ja, vel, øh, det var investeringer i infrastruktur! Poenget er at vårt eneste håp er at dere idioter shopper til dere stuper denne Black Friday og redder økonomien vår!</item>
     <item suffix="3_3_dlg_start_5_snrub">Hallo! Mitt navn er Mr. Snrub, og jeg kommer fra... et sted langt borte! Ja, det får duge.</item>
     <item suffix="3_3_dlg_start_6_homer">Ååh, en mystisk fremmed! Jeg stoler på ham allerede!</item>
-    <item suffix="3_3_dlg_start_7_snrub">I stedet for å bruke kjedelige, skitne kontanter på Black Friday-handelen, foreslår jeg at dere bytter alle pengene deres hos MEG mot skinnende nye Gullpolletter! Dere kan bruke dem til å kjøpe hva som helst!</item>
+    <item suffix="3_3_dlg_start_7_snrub">I stedet for å bruke kjedelige, skitne kontanter på Black Friday-handelen, foreslår jeg at dere bytter alle pengene deres hos meg mot skinnende nye Gullpolletter! Dere kan bruke dem til å kjøpe hva som helst!</item>
     <item suffix="3_3_dlg_start_8_wiggum">Vent – vi gir deg våre ekte penger, og du gir oss arkademynter? Skriv meg opp!</item>
     <item suffix="3_3_dlg_end_1_smithers">*Hvisker* Sir, jeg kan ikke tro at den barten faktisk fungerte. De tømmer bankkontoene sine!</item>
     <item suffix="3_3_dlg_end_2_snrub">Selvfølgelig fungerte den, Smithers! På Black Friday kunne du solgt disse kronidiotene en pose jord hvis du bare satte et skinnende klistremerke på den.</item>
@@ -112956,7 +112959,8 @@ Mr. Dryppe - Del 5</item>
     <item suffix="4_1_name">Black til fremtiden – del 4</item>
     <item suffix="4_2_obj_1">Få Lisa til å prøve å forklare grunnleggende økonomi</item>
     <item suffix="4_2_obj_2">Få Mr. Snrub til å trykke flere verdiløse polletter</item>
-    <item suffix="4_2_obj_3">Få Homer til å bite i en pollett for å sjekke om den er av sjokolade</item>
+    <item suffix="4_2_obj_3">Få Ralph til å bite i en pollett for å sjekke om den er av sjokolade</item>
+    <item suffix="4_2_obj_3_fallback">Få Homer til å bite i en pollett for å sjekke om den er av sjokolade</item>
     <item suffix="4_3_dlg_start_1_lisa">Stopp! Alle sammen, stopp! Bytter dere helt seriøst ekte amerikanske dollar mot billige plastmynter?! Dette er åpenbart svindel! Og Mr. Snrub er helt tydelig bare Mr. Burns med bart!</item>
     <item suffix="4_3_dlg_start_2_snrub">Hårreisende! Mitt navn er Snrub! S-N-R-U-B! Hør her, lille jente, du forstår åpenbart ikke de MASSIVE fordelene med Gullpolletter!</item>
     <item suffix="4_3_dlg_start_3_lisa">Nevn én.</item>
@@ -112978,12 +112982,12 @@ Mr. Dryppe - Del 5</item>
     <item suffix="5_3_dlg_start_4_quimby">Øh-eh, anse det som et valgkampbidrag, Mr. Snrub! Bare få disse galningene til å roe seg før de brenner ned kjøpesenteret!</item>
     <item suffix="5_3_dlg_start_5_snrub">Hmpf. Greit nok. Hør etter, sinte mobb! Dere trenger ikke penger for å få flere Gullpolletter!</item>
     <item suffix="5_3_dlg_start_6_lenny">Gjør vi ikke?</item>
-    <item suffix="5_3_dlg_start_7_snrub">Nei! Fra og med nå kan dere tjene UBEGRENSEDE Gullpolletter bare ved å utføre en rekke helt tilfeldige, meningsløse firetimersoppgaver rundt om i byen!</item>
+    <item suffix="5_3_dlg_start_7_snrub">Nei! Fra og med nå kan dere tjene UBEGRENSEDE Gullpolletter bare ved å utføre en rekke helt tilfeldige, meningsløse oppgaver rundt om i byen!</item>
     <item suffix="5_3_dlg_start_8_homer">Vent litt... gjøre tilfeldige, meningsløse oppgaver i timesvis bare for å tjene en falsk valuta vi kan bruke på ting vi ikke trenger?</item>
     <item suffix="5_3_dlg_start_9_lisa">Høres ikke det mistenkelig kjent ut?</item>
     <item suffix="5_3_dlg_start_10_homer">Niks! Ikke i det hele tatt! Kom igjen, alle sammen, la oss sette i gang!</item>
     <item suffix="5_3_dlg_end_1_burns">Ha! Det virket! Byen er roet ned, myndighetene glemte sikkerhetskonferansen min, og jeg er rikere enn noen gang!</item>
     <item suffix="5_3_dlg_end_2_smithers">Du er et geni, sir. Men hva skal de egentlig kjøpe for alle de pollettene de tjener?</item>
-    <item suffix="5_3_dlg_end_3_burns">Å, ikke vet jeg. Gammelt skrot fra loftet mitt, mysteriebokser, kanskje en lett brukt monorail. La Black Friday-galskapen begynne!</item>
+    <item suffix="5_3_dlg_end_3_burns">Å, ikke vet jeg. Gammelt skrot fra loftet mitt, mysteriebokser, kanskje sollys så snart jeg får solblokkeren min til å virke igjen. La Black Friday-galskapen begynne!</item>
   </group>
 </sbtp>

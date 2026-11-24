@@ -112935,7 +112935,10 @@ Puisse Dieu exaucer ma prière !</item>
     <item suffix="1_3_dlg_start_4_smithers">Monsieur, c'est un trottoir. Et il y a une file interminable de gens dessus.</item>
     <item suffix="1_3_dlg_start_5_burns">Si ma voiture passe, c'est une route ! D'ailleurs, que font tous ces idiots dehors ? Ne devraient-ils pas être au travail ?</item>
     <item suffix="1_3_dlg_start_6_smithers">À vrai dire, monsieur, ces idiots SONT vos employés. Ils campent pour les soldes du Black Friday. Et... oh mon Dieu, c'est Homer Simpson qui mène la foule.</item>
-    <item suffix="1_3_dlg_start_7_homer">Pas de boulot ! Que des promos ! Pas de boulot ! Que des promos !</item>
+    <item suffix="1_3_dlg_start_7_homer">Qu'est-ce qu'on veut ?!</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">Des télés pas chères !</item>
+    <item suffix="1_3_dlg_start_7c_homer">Quand est-ce qu'on les veut ?!</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">MAINTENANT !</item>
     <item suffix="1_3_dlg_start_8_burns">Simpson ?! Ce fainéant inutile me coûte une fortune ! Débarrassez-moi de ces manants, Smithers, avant que je ne les écrase moi-même !</item>
     <item suffix="1_3_dlg_end_1_smithers">*Essoufflé* C'est inutile, monsieur ! Ils ne bougent pas d'un pouce !</item>
     <item suffix="1_3_dlg_end_2_burns">Quoi ?! Les avez-vous menacés de leur retenir leur salaire ?</item>
@@ -112951,9 +112954,9 @@ Puisse Dieu exaucer ma prière !</item>
     <item suffix="2_3_dlg_start_6_burns">Une seconde... Résumons la situation. Vous êtes en train de me dire qu'aujourd'hui, le grand public est 500 % plus stupide que d'habitude ?!</item>
     <item suffix="2_3_dlg_start_7_smithers">Statistiquement parlant, oui, monsieur.</item>
     <item suffix="2_3_dlg_start_8_burns">Excellent... Oubliez la convention sur la sûreté, Smithers. Cela me donne une idée brillante.</item>
-    <item suffix="2_3_dlg_end_1_burns">J'ai trouvé, Smithers ! Si ces imbéciles tiennent tant à jeter leur argent par les fenêtres, autant qu'ils le jettent directement dans MES poches !</item>
-    <item suffix="2_3_dlg_end_2_smithers">C'est diabolique, monsieur, mais les habitants risquent de se méfier si VOUS lancez soudain une opération Black Friday.</item>
-    <item suffix="2_3_dlg_end_3_burns">Qui a dit que c'était MOI qui allais la mener ? Allez chercher ma fausse moustache, Smithers. Il est temps de rendre visite au Maire Quimby.</item>
+    <item suffix="2_3_dlg_end_1_burns">J'ai trouvé, Smithers ! Si ces imbéciles tiennent tant à jeter leur argent par les fenêtres, autant qu'ils le jettent directement dans mes poches !</item>
+    <item suffix="2_3_dlg_end_2_smithers">C'est diabolique, monsieur, mais les habitants risquent de se méfier si vous lancez soudain une opération Black Friday.</item>
+    <item suffix="2_3_dlg_end_3_burns">Qui a dit que c'était moi qui allais la mener ? Allez chercher ma fausse moustache, Smithers. Il est temps de rendre visite au Maire Quimby.</item>
     <item suffix="3_1_name">Retour vers le Black Friday, Partie 3</item>
     <item suffix="3_2_obj_1">Demandez au Maire Quimby de blâmer les citoyens</item>
     <item suffix="3_2_obj_2">Demandez à M. Snrub de vendre les Jetons en or</item>
@@ -112972,7 +112975,8 @@ Puisse Dieu exaucer ma prière !</item>
     <item suffix="4_1_name">Retour vers le Black Friday, Partie 4</item>
     <item suffix="4_2_obj_1">Demandez à Lisa d'essayer d'expliquer les bases de l'économie</item>
     <item suffix="4_2_obj_2">Demandez à M. Snrub de fabriquer encore plus de jetons sans valeur</item>
-    <item suffix="4_2_obj_3">Demandez à Homer de mordre un jeton pour vérifier s'il est en chocolat</item>
+    <item suffix="4_2_obj_3">Demandez à Ralph de mordre un jeton pour vérifier s'il est en chocolat</item>
+    <item suffix="4_2_obj_3_fallback">Demandez à Homer de mordre un jeton pour vérifier s'il est en chocolat</item>
     <item suffix="4_3_dlg_start_1_lisa">Stop ! Tout le monde, arrêtez ! Vous échangez vraiment des vrais dollars américains contre des pièces en plastique bas de gamme ?! C'est une arnaque évidente ! Et M. Snrub, c'est clairement M. Burns avec une moustache !</item>
     <item suffix="4_3_dlg_start_2_snrub">Ridicule ! Mon nom est Snrub ! S-N-R-U-B ! Voyons, fillette, il est évident que tu ne comprends pas les ÉNORMES avantages des Jetons en or !</item>
     <item suffix="4_3_dlg_start_3_lisa">Citez-en un.</item>
@@ -112994,12 +112998,12 @@ Puisse Dieu exaucer ma prière !</item>
     <item suffix="5_3_dlg_start_4_quimby">Euh... considérez cela comme une contribution de campagne, M. Snrub ! Mais calmez ces fous furieux avant qu'ils n'incendient le centre commercial !</item>
     <item suffix="5_3_dlg_start_5_snrub">Hmph. Très bien. Attention, foule en colère ! Vous n'avez pas besoin d'argent pour obtenir davantage de Jetons en or !</item>
     <item suffix="5_3_dlg_start_6_lenny">Vraiment ?</item>
-    <item suffix="5_3_dlg_start_7_snrub">Non ! Dès maintenant, vous pouvez gagner des Jetons en or ILLIMITÉS simplement en effectuant une série de tâches de quatre heures complètement aléatoires et absurdes dans toute la ville !</item>
+    <item suffix="5_3_dlg_start_7_snrub">Non ! Dès maintenant, vous pouvez gagner des Jetons en or ILLIMITÉS simplement en effectuant une série de tâches complètement aléatoires et absurdes dans toute la ville !</item>
     <item suffix="5_3_dlg_start_8_homer">Attends une seconde... faire des tâches aléatoires et absurdes pendant des heures juste pour gagner une fausse monnaie à dépenser dans des trucs dont on n'a pas besoin ?</item>
     <item suffix="5_3_dlg_start_9_lisa">Ça ne te paraît pas étrangement familier ?</item>
     <item suffix="5_3_dlg_start_10_homer">Non ! Pas du tout ! Allez tout le monde, au boulot !</item>
     <item suffix="5_3_dlg_end_1_burns">Ha ! Ça a marché ! La ville est calmée, les fédéraux ont oublié ma convention sur la sûreté, et je suis plus riche que jamais !</item>
     <item suffix="5_3_dlg_end_2_smithers">Vous êtes un génie, monsieur. Cela dit, que vont-ils bien pouvoir acheter avec tous ces jetons qu'ils gagnent ?</item>
-    <item suffix="5_3_dlg_end_3_burns">Oh, je ne sais pas. De vieilles bricoles de mon grenier, des boîtes mystères, peut-être un monorail d'occasion. Que la folie du Black Friday commence !</item>
+    <item suffix="5_3_dlg_end_3_burns">Oh, je ne sais pas. De vieilles bricoles de mon grenier, des boîtes mystères, peut-être de la lumière du soleil dès que j'aurai remis mon bloque-soleil en marche. Que la folie du Black Friday commence !</item>
   </group>
 </sbtp>

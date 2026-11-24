@@ -4,6 +4,14 @@
 		<Requirement type="time" start="BlackFriday2026_Start" end="BlackFriday2026_End" triggerEvent="true" />
 		<Requirement type="quest" quest="BlackToTheFuture_5" />
 	</Event_Active>
+	<StoreCategory_Visible>
+		<Requirement type="quest" quest="MyPad" />
+		<Requirement type="time" start="BlackFriday2026_Start" end="BlackFriday2026_End" triggerEvent="true" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="quest" quest="BlackToTheFuture_5" />
+			<Requirement type="variable" variable="BlackFriday2026_IntroSeen" />
+		</Requirement>
+	</StoreCategory_Visible>
 	<StoreCategory_Unlocked>
 		<Requirement type="quest" quest="MyPad" />
 		<Requirement type="time" start="BlackFriday2026_BoxesStart" end="BlackFriday2026_End" triggerEvent="true" />

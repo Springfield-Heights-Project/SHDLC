@@ -8748,10 +8748,13 @@ DNA {1}개</item>
     <item suffix="zombies">좀비</item>
     <item suffix="zombiesandwich_excitingtext">325 몬배협 포인트를 제공합니다.</item>
     <item suffix="blackfriday2026_eventunlocked_title">블랙 프라이데이 이벤트 잠금 해제!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">매일 최대 5개의 특별 일일 과제를 완료하고 골드 토큰을 획득하세요. 후반 과제일수록 더 많은 보상을 드립니다! 새 과제는 2시간마다 열리며 매일 자정에 초기화됩니다. 11월 27일부터 상점에서 골드 토큰으로 블랙 프라이데이 수수께끼 상자를 구매하세요!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">매일 최대 5개의 특별 일일 과제를 완료하고 골드 토큰을 얻으세요. 후반 과제일수록 보상이 커집니다! 과제는 매일 자정에 초기화됩니다.</item>
+    <item suffix="blackfriday2026_boxespreview_title">블랙 프라이데이 수수께끼 상자</item>
+    <item suffix="blackfriday2026_boxespreview_body">지금 상점에서 수수께끼 상자를 미리 살펴보고, 11월 27일부터 골드 토큰으로 구매해 보세요!</item>
     <item suffix="blackfriday2026_storetitle">블랙 프라이데이 2026</item>
     <item suffix="blackfriday2026_storeinfo">일일 과제로 골드 토큰을 획득하고 수수께끼 상자에 사용하세요!</item>
     <item suffix="blackfriday2026_boxesavailable_title">블랙 프라이데이 수수께끼 상자 출시!</item>
     <item suffix="blackfriday2026_boxesavailable_body">지금 상점에서 블랙 프라이데이 수수께끼 상자를 만나보세요! 12월 31일까지 상자당 골드 토큰 1개로 구매할 수 있습니다.</item>
+    <item suffix="blackfriday2026_boxeslocked">11월 27일에 잠금 해제!</item>
   </group>
 </sbtp>

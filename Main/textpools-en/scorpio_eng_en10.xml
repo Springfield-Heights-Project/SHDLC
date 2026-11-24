@@ -112924,7 +112924,10 @@ Mr. Dripley Pt. 5</item>
     <item suffix="1_3_dlg_start_4_smithers">Sir, that’s a sidewalk. And there’s a huge line of people standing on it.</item>
     <item suffix="1_3_dlg_start_5_burns">If my car fits, it’s a road! Besides, what are all these idiots doing out here anyway? Shouldn't they be at work?</item>
     <item suffix="1_3_dlg_start_6_smithers">Actually, sir, those idiots ARE your employees. They’re camped out for Black Friday sales. And... oh dear, that's Homer Simpson leading the crowd.</item>
-    <item suffix="1_3_dlg_start_7_homer">No work! Only deals! No work! Only deals!</item>
+    <item suffix="1_3_dlg_start_7_homer">What do we want?!</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">Cheap TVs!</item>
+    <item suffix="1_3_dlg_start_7c_homer">When do we want 'em?!</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">NOW!</item>
     <item suffix="1_3_dlg_start_8_burns">Simpson?! That useless drone is costing me a fortune! Get these peasants out of my way, Smithers, before I run them over myself!</item>
     <item suffix="1_3_dlg_end_1_smithers">*Out of breath* It's no use, sir! They won't budge an inch!</item>
     <item suffix="1_3_dlg_end_2_burns">What?! Did you threaten to dock their pay?</item>
@@ -112940,9 +112943,9 @@ Mr. Dripley Pt. 5</item>
     <item suffix="2_3_dlg_start_6_burns">Wait a minute... Let me get this straight. You're telling me that today, the general public is 500% stupider than usual?!</item>
     <item suffix="2_3_dlg_start_7_smithers">Statistically speaking, yes, sir.</item>
     <item suffix="2_3_dlg_start_8_burns">Excellent... Forget the safety convention, Smithers. This gives me a brilliant idea.</item>
-    <item suffix="2_3_dlg_end_1_burns">I've got it, Smithers! If these fools are desperate to throw their money away, they might as well throw it directly into MY pockets!</item>
-    <item suffix="2_3_dlg_end_2_smithers">That's devious, sir, though the townspeople might be suspicious if YOU suddenly start running a Black Friday promotion.</item>
-    <item suffix="2_3_dlg_end_3_burns">Who said anything about ME running it? Fetch my fake mustache, Smithers. It's time to pay Mayor Quimby a visit.</item>
+    <item suffix="2_3_dlg_end_1_burns">I've got it, Smithers! If these fools are desperate to throw their money away, they might as well throw it directly into my pockets!</item>
+    <item suffix="2_3_dlg_end_2_smithers">That's devious, sir, though the townspeople might be suspicious if you suddenly start running a Black Friday promotion.</item>
+    <item suffix="2_3_dlg_end_3_burns">Who said anything about me running it? Fetch my fake mustache, Smithers. It's time to pay Mayor Quimby a visit.</item>
     <item suffix="3_1_name">Black To The Future Pt. 3</item>
     <item suffix="3_2_obj_1">Make Mayor Quimby Blame the Citizens</item>
     <item suffix="3_2_obj_2">Make Mr. Snrub Pitch Golden Tokens</item>
@@ -112953,7 +112956,7 @@ Mr. Dripley Pt. 5</item>
     <item suffix="3_3_dlg_start_4_quimby">Ha-ha! Yes, well, er, those were infrastructure investments! Point is, our only hope is for you idiots to shop 'til you drop this Black Friday and save our economy!</item>
     <item suffix="3_3_dlg_start_5_snrub">Hello! My name is Mr. Snrub, and I come from... someplace far away! Yes, that will do.</item>
     <item suffix="3_3_dlg_start_6_homer">Ooh, a mysterious stranger! I trust him already!</item>
-    <item suffix="3_3_dlg_start_7_snrub">Instead of using boring, filthy cash for your Black Friday shopping, I propose you trade all your money to ME for shiny new Golden Tokens! You can use them to buy anything you want!</item>
+    <item suffix="3_3_dlg_start_7_snrub">Instead of using boring, filthy cash for your Black Friday shopping, I propose you trade all your money to me for shiny new Golden Tokens! You can use them to buy anything you want!</item>
     <item suffix="3_3_dlg_start_8_wiggum">Wait—we give you our real money, and you give us arcade coins? Sign me up!</item>
     <item suffix="3_3_dlg_end_1_smithers">*Whispering* Sir, I can't believe that mustache actually worked. They're emptying their bank accounts!</item>
     <item suffix="3_3_dlg_end_2_snrub">Of course it worked, Smithers! On Black Friday, you could sell these morons a bag of dirt if you put a shiny sticker on it.</item>
@@ -112961,7 +112964,8 @@ Mr. Dripley Pt. 5</item>
     <item suffix="4_1_name">Black To The Future Pt. 4</item>
     <item suffix="4_2_obj_1">Make Lisa Try to Explain Basic Economics</item>
     <item suffix="4_2_obj_2">Make Mr. Snrub Print More Worthless Tokens</item>
-    <item suffix="4_2_obj_3">Make Homer Bite a Token to Check if It's Chocolate</item>
+    <item suffix="4_2_obj_3">Make Ralph Bite a Token to Check if It's Chocolate</item>
+    <item suffix="4_2_obj_3_fallback">Make Homer Bite a Token to Check if It's Chocolate</item>
     <item suffix="4_3_dlg_start_1_lisa">Stop! Everybody, stop! Are you seriously trading real US currency for cheap plastic coins?! This is an obvious scam! And Mr. Snrub is clearly just Mr. Burns with a mustache!</item>
     <item suffix="4_3_dlg_start_2_snrub">Preposterous! My name is Snrub! S-N-R-U-B! Now, little girl, clearly you don't understand the MASSIVE advantages of Golden Tokens!</item>
     <item suffix="4_3_dlg_start_3_lisa">Name one.</item>
@@ -112983,12 +112987,12 @@ Mr. Dripley Pt. 5</item>
     <item suffix="5_3_dlg_start_4_quimby">Er-uh, consider it a campaign contribution, Mr. Snrub! Just calm these lunatics down before they burn down the mall!</item>
     <item suffix="5_3_dlg_start_5_snrub">Hmph. Very well. Attention, angry mob! You don't need money to get more Golden Tokens!</item>
     <item suffix="5_3_dlg_start_6_lenny">We don't?</item>
-    <item suffix="5_3_dlg_start_7_snrub">No! Starting right now, you can earn UNLIMITED Golden Tokens simply by performing a series of completely random, meaningless four-hour tasks around town!</item>
+    <item suffix="5_3_dlg_start_7_snrub">No! Starting right now, you can earn UNLIMITED Golden Tokens simply by performing a series of completely random, meaningless tasks around town!</item>
     <item suffix="5_3_dlg_start_8_homer">Wait a second... doing random, pointless tasks for hours just to earn a fake currency we can spend on stuff we don't need?</item>
     <item suffix="5_3_dlg_start_9_lisa">Doesn't that sound suspiciously familiar?</item>
     <item suffix="5_3_dlg_start_10_homer">Nope! Not at all! Come on, everybody, let's get to work!</item>
     <item suffix="5_3_dlg_end_1_burns">Ha! It worked! The town is pacified, the feds forgot about my safety convention, and I'm richer than ever!</item>
     <item suffix="5_3_dlg_end_2_smithers">You're a genius, sir. Although, what exactly are they going to buy with all those tokens they're earning?</item>
-    <item suffix="5_3_dlg_end_3_burns">Oh, I don't know. Old junk from my attic, mystery boxes, maybe a slightly used monorail. Let the Black Friday madness begin!</item>
+    <item suffix="5_3_dlg_end_3_burns">Oh, I don't know. Old junk from my attic, mystery boxes, maybe sunlight once I get my sun blocker working again. Let the Black Friday madness begin!</item>
   </group>
 </sbtp>

@@ -112995,7 +112995,10 @@ Evergreen Terrace街上啊。</item>
     <item suffix="1_3_dlg_start_4_smithers">先生，那是人行道。而且上面排着一大群人呢。</item>
     <item suffix="1_3_dlg_start_5_burns">只要我的车开得进去，那就是马路！再说了，这帮蠢货大清早跑出来干嘛？他们不该在上班吗？</item>
     <item suffix="1_3_dlg_start_6_smithers">其实，先生，这帮蠢货正是您的员工。他们在这儿通宵排队等黑色星期五打折。还有……哎呀，带头的居然是Homer Simpson。</item>
-    <item suffix="1_3_dlg_start_7_homer">不上班！只要打折！不上班！只要打折！</item>
+    <item suffix="1_3_dlg_start_7_homer">我们要什么？！</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">便宜电视！</item>
+    <item suffix="1_3_dlg_start_7c_homer">我们什么时候要？！</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">现在就要！</item>
     <item suffix="1_3_dlg_start_8_burns">Simpson？！那个没用的打工仔害我损失了一大笔钱！Smithers，赶紧把这帮贱民从我面前轰走，免得我亲自开车碾过去！</item>
     <item suffix="1_3_dlg_end_1_smithers">*喘着粗气* 没用，先生！他们一步都不肯挪！</item>
     <item suffix="1_3_dlg_end_2_burns">什么？！你没威胁说要扣他们工资吗？</item>
@@ -113032,7 +113035,8 @@ Evergreen Terrace街上啊。</item>
     <item suffix="4_1_name">《回到黑色未来》第4章</item>
     <item suffix="4_2_obj_1">让Lisa尝试解释基础经济学</item>
     <item suffix="4_2_obj_2">让Snrub先生印制更多毫无价值的代币</item>
-    <item suffix="4_2_obj_3">让Homer咬一口代币看看是不是巧克力</item>
+    <item suffix="4_2_obj_3">让Ralph咬一口代币看看是不是巧克力</item>
+    <item suffix="4_2_obj_3_fallback">让Homer咬一口代币看看是不是巧克力</item>
     <item suffix="4_3_dlg_start_1_lisa">住手！大家都住手！你们真的拿货真价实的美元去换廉价塑料币吗？！这明摆着是骗局！而且Snrub先生分明就是粘了胡子的Burns先生！</item>
     <item suffix="4_3_dlg_start_2_snrub">荒谬！我叫Snrub！S-N-R-U-B！小姑娘，看来你完全不了解黄金代币的巨大优势！</item>
     <item suffix="4_3_dlg_start_3_lisa">那你说一个听听。</item>
@@ -113054,12 +113058,12 @@ Evergreen Terrace街上啊。</item>
     <item suffix="5_3_dlg_start_4_quimby">呃——唔，就当是竞选捐款吧，Snrub先生！你赶紧把这群疯子安抚下来，别让他们把商场给烧了！</item>
     <item suffix="5_3_dlg_start_5_snrub">哼，好吧。愤怒的暴民们听着！你们不需要花钱就能获得更多黄金代币！</item>
     <item suffix="5_3_dlg_start_6_lenny">真的不用？</item>
-    <item suffix="5_3_dlg_start_7_snrub">不用！从现在开始，只要在镇上完成一系列完全随机、毫无意义的四小时任务，你们就能赚取无限量的黄金代币！</item>
+    <item suffix="5_3_dlg_start_7_snrub">不用！从现在开始，只要在镇上完成一系列完全随机、毫无意义的任务，你们就能赚取无限量的黄金代币！</item>
     <item suffix="5_3_dlg_start_8_homer">等一下……花好几个小时做些随机又毫无意义的任务，就为了赚一种假货币去买我们根本不需要的东西？</item>
     <item suffix="5_3_dlg_start_9_lisa">这听起来难道不觉得似曾相识吗？</item>
     <item suffix="5_3_dlg_start_10_homer">不觉得！完全不觉得！走吧，大伙儿，干活去喽！</item>
     <item suffix="5_3_dlg_end_1_burns">哈！成了！镇民们平息下来了，联邦政府也忘了我的安全大会，而我比以往任何时候都更有钱了！</item>
     <item suffix="5_3_dlg_end_2_smithers">您真是天才，先生。不过，他们辛辛苦苦赚来那么多代币，到底能买些什么呢？</item>
-    <item suffix="5_3_dlg_end_3_burns">哦，我哪知道。我阁楼里的旧破烂、神秘盒，或许还有一列稍微用过的单轨列车。让黑色星期五的狂欢开始吧！</item>
+    <item suffix="5_3_dlg_end_3_burns">哦，我哪知道。我阁楼里的旧破烂、神秘盒，等我把遮阳机修好之后，或许还能卖阳光呢。让黑色星期五的狂欢开始吧！</item>
   </group>
 </sbtp>

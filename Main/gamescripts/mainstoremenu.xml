@@ -146,10 +146,10 @@
 
     <!-- BlackFriday2026 -->
     <Include path="StoreMenu_Temp_BlackFriday2026.xml:StoreMenuIncludes:Categories">
-      <Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+      <Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Visible" />
     </Include>
     <Include path="StoreMenu_Temp_BlackFriday2026.xml:StoreMenuIncludes:Objects">
-      <Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Unlocked" />
+      <Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Visible" />
     </Include>
 
   <!-- Settings -->

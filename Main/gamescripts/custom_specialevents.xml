@@ -6,7 +6,6 @@
 		<Variable name="BlackFriday2026_IntroSeen" value="false" />
 		<Variable name="BlackFriday2026_DCTaskLevel" value="0" />
 		<Variable name="BlackFriday2026_DCTaskCooldown" value="0" />
-		<Variable name="BlackFriday2026_DCNextTaskTime" value="0" />
 		<onExit destroyHUD="true" />
 		<LoopScript package="BlackFriday2026_Scripts" script="ResetDailyChallenges" interval="5s" loop="false" />
 	</SpecialEvent>

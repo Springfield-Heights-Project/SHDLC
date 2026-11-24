@@ -112905,7 +112905,10 @@ Ele não estava morto ou coisa parecida?</item>
     <item suffix="1_3_dlg_start_4_smithers">Senhor, aquilo é uma calçada. E tem uma fila enorme de pessoas parada nela.</item>
     <item suffix="1_3_dlg_start_5_burns">Se o meu carro cabe, é rua! Além disso, o que todos esses idiotas estão fazendo aqui fora? Não deveriam estar trabalhando?</item>
     <item suffix="1_3_dlg_start_6_smithers">Na verdade, senhor, esses idiotas SÃO os seus funcionários. Eles estão acampados para as promoções da Black Friday. E... oh, céus, aquele é o Homer Simpson liderando a multidão.</item>
-    <item suffix="1_3_dlg_start_7_homer">Nada de trabalho! Só ofertas! Nada de trabalho! Só ofertas!</item>
+    <item suffix="1_3_dlg_start_7_homer">O que nós queremos?!</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">TVs baratas!</item>
+    <item suffix="1_3_dlg_start_7c_homer">Quando nós queremos?!</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">AGORA!</item>
     <item suffix="1_3_dlg_start_8_burns">Simpson?! Aquele zangão inútil está me custando uma fortuna! Tire esses plebeus do meu caminho, Smithers, antes que eu mesmo passe por cima deles!</item>
     <item suffix="1_3_dlg_end_1_smithers">*Sem fôlego* Não adianta, senhor! Eles não saem do lugar nem um centímetro!</item>
     <item suffix="1_3_dlg_end_2_burns">O quê?! Você ameaçou descontar do salário deles?</item>
@@ -112921,9 +112924,9 @@ Ele não estava morto ou coisa parecida?</item>
     <item suffix="2_3_dlg_start_6_burns">Espere um minuto... Deixe-me ver se entendi direito. Você está me dizendo que, hoje, o público em geral está 500% mais estúpido do que o normal?!</item>
     <item suffix="2_3_dlg_start_7_smithers">Estatisticamente falando, sim, senhor.</item>
     <item suffix="2_3_dlg_start_8_burns">Excelente... Esqueça a convenção de segurança, Smithers. Isso me deu uma ideia brilhante.</item>
-    <item suffix="2_3_dlg_end_1_burns">Já sei, Smithers! Se esses tolos estão desesperados para jogar dinheiro fora, que joguem direto nos MEUS bolsos!</item>
-    <item suffix="2_3_dlg_end_2_smithers">Isso é diabólico, senhor, mas os moradores podem desconfiar se o SENHOR começar de repente a fazer uma promoção de Black Friday.</item>
-    <item suffix="2_3_dlg_end_3_burns">Quem disse que EU vou comandar isso? Pegue meu bigode falso, Smithers. É hora de fazer uma visita ao Prefeito Quimby.</item>
+    <item suffix="2_3_dlg_end_1_burns">Já sei, Smithers! Se esses tolos estão desesperados para jogar dinheiro fora, que joguem direto nos meus bolsos!</item>
+    <item suffix="2_3_dlg_end_2_smithers">Isso é diabólico, senhor, mas os moradores podem desconfiar se o senhor começar de repente a fazer uma promoção de Black Friday.</item>
+    <item suffix="2_3_dlg_end_3_burns">Quem disse que eu vou comandar isso? Pegue meu bigode falso, Smithers. É hora de fazer uma visita ao Prefeito Quimby.</item>
     <item suffix="3_1_name">De Volta para a Black Friday Pt. 3</item>
     <item suffix="3_2_obj_1">Faça o Prefeito Quimby culpar os cidadãos</item>
     <item suffix="3_2_obj_2">Faça o Sr. Snrub promover os Tokens de Ouro</item>
@@ -112934,7 +112937,7 @@ Ele não estava morto ou coisa parecida?</item>
     <item suffix="3_3_dlg_start_4_quimby">Ha-ha! Sim, bem, ãh, aquilo eram investimentos em infraestrutura! A questão é que nossa única esperança é que vocês, idiotas, comprem até cair nesta Black Friday e salvem a nossa economia!</item>
     <item suffix="3_3_dlg_start_5_snrub">Olá! Meu nome é Sr. Snrub, e eu venho de... um lugar bem distante! Sim, isso serve.</item>
     <item suffix="3_3_dlg_start_6_homer">Ooh, um estranho misterioso! Já confio nele!</item>
-    <item suffix="3_3_dlg_start_7_snrub">Em vez de usar dinheiro vivo chato e sujo nas suas compras da Black Friday, proponho que troquem todo o seu dinheiro COMIGO por reluzentes e novos Tokens de Ouro! Vocês podem usá-los para comprar o que quiserem!</item>
+    <item suffix="3_3_dlg_start_7_snrub">Em vez de usar dinheiro vivo chato e sujo nas suas compras da Black Friday, proponho que troquem todo o seu dinheiro comigo por reluzentes e novos Tokens de Ouro! Vocês podem usá-los para comprar o que quiserem!</item>
     <item suffix="3_3_dlg_start_8_wiggum">Espera — a gente te dá dinheiro de verdade e você dá fichas de fliperama? Tô dentro!</item>
     <item suffix="3_3_dlg_end_1_smithers">*Sussurrando* Senhor, não acredito que aquele bigode realmente funcionou. Eles estão esvaziando as contas bancárias!</item>
     <item suffix="3_3_dlg_end_2_snrub">Claro que funcionou, Smithers! Na Black Friday, dá para vender um saco de terra para esses idiotas se você colar um adesivo brilhante nele.</item>
@@ -112942,7 +112945,8 @@ Ele não estava morto ou coisa parecida?</item>
     <item suffix="4_1_name">De Volta para a Black Friday Pt. 4</item>
     <item suffix="4_2_obj_1">Faça a Lisa tentar explicar economia básica</item>
     <item suffix="4_2_obj_2">Faça o Sr. Snrub fabricar mais tokens sem valor</item>
-    <item suffix="4_2_obj_3">Faça o Homer morder um token para ver se é de chocolate</item>
+    <item suffix="4_2_obj_3">Faça o Ralph morder um token para ver se é de chocolate</item>
+    <item suffix="4_2_obj_3_fallback">Faça o Homer morder um token para ver se é de chocolate</item>
     <item suffix="4_3_dlg_start_1_lisa">Parem! Todo mundo, pare! Vocês estão mesmo trocando dólares de verdade por moedas de plástico barato?! Isso é um golpe óbvio! E o Sr. Snrub é claramente só o Sr. Burns de bigode!</item>
     <item suffix="4_3_dlg_start_2_snrub">Absurdo! Meu nome é Snrub! S-N-R-U-B! Agora, mocinha, claramente você não entende as ENORMES vantagens dos Tokens de Ouro!</item>
     <item suffix="4_3_dlg_start_3_lisa">Diga uma.</item>
@@ -112964,12 +112968,12 @@ Ele não estava morto ou coisa parecida?</item>
     <item suffix="5_3_dlg_start_4_quimby">Ãh-hum, considere uma contribuição de campanha, Sr. Snrub! Só acalme esses lunáticos antes que eles coloquem fogo no shopping!</item>
     <item suffix="5_3_dlg_start_5_snrub">Hmph. Muito bem. Atenção, multidão enfurecida! Vocês não precisam de dinheiro para conseguir mais Tokens de Ouro!</item>
     <item suffix="5_3_dlg_start_6_lenny">Não precisamos?</item>
-    <item suffix="5_3_dlg_start_7_snrub">Não! A partir de agora, vocês podem ganhar Tokens de Ouro ILIMITADOS simplesmente cumprindo uma série de tarefas de quatro horas completamente aleatórias e sem sentido pela cidade!</item>
+    <item suffix="5_3_dlg_start_7_snrub">Não! A partir de agora, vocês podem ganhar Tokens de Ouro ILIMITADOS simplesmente cumprindo uma série de tarefas completamente aleatórias e sem sentido pela cidade!</item>
     <item suffix="5_3_dlg_start_8_homer">Espera um segundo... fazer tarefas aleatórias e sem sentido por horas só para ganhar uma moeda falsa que podemos gastar em coisas que não precisamos?</item>
     <item suffix="5_3_dlg_start_9_lisa">Isso não parece suspeitosamente familiar?</item>
     <item suffix="5_3_dlg_start_10_homer">Não! Nem um pouco! Vamos lá, pessoal, mãos à obra!</item>
     <item suffix="5_3_dlg_end_1_burns">Há! Funcionou! A cidade foi apaziguada, os federais esqueceram da minha convenção de segurança e eu estou mais rico do que nunca!</item>
     <item suffix="5_3_dlg_end_2_smithers">O senhor é um gênio, senhor. Embora... o que exatamente eles vão comprar com todos esses tokens que estão ganhando?</item>
-    <item suffix="5_3_dlg_end_3_burns">Oh, sei lá. Velharias do meu sótão, caixas de mistérios, talvez um monotrilho seminovo. Que comece a loucura da Black Friday!</item>
+    <item suffix="5_3_dlg_end_3_burns">Oh, sei lá. Velharias do meu sótão, caixas de mistérios, talvez luz solar assim que eu fizer meu bloqueador de sol funcionar de novo. Que comece a loucura da Black Friday!</item>
   </group>
 </sbtp>

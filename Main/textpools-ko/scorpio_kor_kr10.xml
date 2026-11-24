@@ -112987,7 +112987,10 @@ Homer가 그런 짓을 하지 말라고 하는 TikTok 영상을 올리게 해야
     <item suffix="1_3_dlg_start_4_smithers">사장님, 거긴 인도입니다. 게다가 사람들이 길게 줄을 서 있습니다.</item>
     <item suffix="1_3_dlg_start_5_burns">내 차가 들어가면 그게 바로 도로일세! 그나저나 저 멍청이들은 밖에서 다 뭘 하고 있는 건가? 지금쯤 일하고 있어야 할 텐데?</item>
     <item suffix="1_3_dlg_start_6_smithers">사실 사장님, 저 멍청이들이 바로 사장님 직원들입니다. 블랙 프라이데이 세일을 기다리며 노숙 중입니다. 그리고... 어머나, Homer Simpson이 무리를 이끌고 있군요.</item>
-    <item suffix="1_3_dlg_start_7_homer">일은 싫어! 세일만 좋아! 일은 싫어! 세일만 좋아!</item>
+    <item suffix="1_3_dlg_start_7_homer">우리가 원하는 건?!</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">싼 TV!</item>
+    <item suffix="1_3_dlg_start_7c_homer">언제 원하느냐?!</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">지금 당장!</item>
     <item suffix="1_3_dlg_start_8_burns">Simpson이라고?! 저 쓸모없는 일벌레 때문에 엄청난 손해를 보고 있군! 내가 직접 밀어버리기 전에 저 천민들을 치우게, Smithers!</item>
     <item suffix="1_3_dlg_end_1_smithers">*숨을 헐떡이며* 소용없습니다, 사장님! 꿈쩍도 하지 않습니다!</item>
     <item suffix="1_3_dlg_end_2_burns">뭐라고?! 월급을 깎겠다고 협박은 해봤나?</item>
@@ -113024,7 +113027,8 @@ Homer가 그런 짓을 하지 말라고 하는 TikTok 영상을 올리게 해야
     <item suffix="4_1_name">블랙 투 더 퓨처 IV</item>
     <item suffix="4_2_obj_1">Lisa에게 기초 경제학 설명 시도하라고 하기</item>
     <item suffix="4_2_obj_2">Mr. Snrub에게 쓸모없는 토큰을 더 찍어내라고 하기</item>
-    <item suffix="4_2_obj_3">Homer에게 초콜릿인지 확인하려고 토큰 깨물어 보라고 하기</item>
+    <item suffix="4_2_obj_3">Ralph에게 초콜릿인지 확인하려고 토큰 깨물어 보라고 하기</item>
+    <item suffix="4_2_obj_3_fallback">Homer에게 초콜릿인지 확인하려고 토큰 깨물어 보라고 하기</item>
     <item suffix="4_3_dlg_start_1_lisa">멈춰요! 모두 멈춰요! 진짜 미국 달러를 싸구려 플라스틱 동전이랑 바꾸고 있는 거예요?! 이건 명백한 사기라고요! 그리고 Mr. Snrub은 누가 봐도 콧수염만 붙인 Mr. Burns잖아요!</item>
     <item suffix="4_3_dlg_start_2_snrub">터무니없는 소리! 내 이름은 Snrub이야! S-N-R-U-B! 꼬마 아가씨, 넌 골드 토큰의 엄청난 장점을 전혀 모르는군!</item>
     <item suffix="4_3_dlg_start_3_lisa">딱 하나만 대보세요.</item>
@@ -113046,12 +113050,12 @@ Homer가 그런 짓을 하지 말라고 하는 TikTok 영상을 올리게 해야
     <item suffix="5_3_dlg_start_4_quimby">어-음, 선거 자금 기부로 쳐두죠, Mr. Snrub! 제발 저 미치광이들이 백화점을 불태우기 전에 진정시켜 주시오!</item>
     <item suffix="5_3_dlg_start_5_snrub">흥. 좋소. 주목하라, 성난 군중이여! 골드 토큰을 더 얻는 데 돈은 필요 없다!</item>
     <item suffix="5_3_dlg_start_6_lenny">필요 없다고요?</item>
-    <item suffix="5_3_dlg_start_7_snrub">그렇다! 지금 당장부터 마을 곳곳에서 완전히 무작위적이고 의미 없는 4시간짜리 과제들을 수행하기만 하면 골드 토큰을 무제한으로 얻을 수 있다!</item>
+    <item suffix="5_3_dlg_start_7_snrub">그렇다! 지금 당장부터 마을 곳곳에서 완전히 무작위적이고 의미 없는 과제들을 수행하기만 하면 골드 토큰을 무제한으로 얻을 수 있다!</item>
     <item suffix="5_3_dlg_start_8_homer">잠깐만... 필요도 없는 물건에 쓸 가짜 화폐를 벌려고 몇 시간씩 무작위적이고 무의미한 과제를 한다고?</item>
     <item suffix="5_3_dlg_start_9_lisa">그거 왠지 수상할 정도로 익숙하게 들리지 않아요?</item>
     <item suffix="5_3_dlg_start_10_homer">아니! 전혀! 자, 다들 일하러 가자!</item>
     <item suffix="5_3_dlg_end_1_burns">하! 먹혔군! 마을은 잠잠해졌고, 연방 정부는 내 안전 회의를 잊어버렸고, 난 그 어느 때보다 부자가 됐어!</item>
     <item suffix="5_3_dlg_end_2_smithers">정말 천재십니다, 사장님. 그런데 저 사람들이 번 토큰으로 대체 뭘 사게 되는 건가요?</item>
-    <item suffix="5_3_dlg_end_3_burns">글쎄, 나도 모르겠네. 내 다락방의 낡은 잡동사니나 수수께끼 상자, 아니면 살짝 중고인 모노레일 정도겠지. 블랙 프라이데이의 광기를 시작하자고!</item>
+    <item suffix="5_3_dlg_end_3_burns">글쎄, 나도 모르겠네. 내 다락방의 낡은 잡동사니나 수수께끼 상자, 아니면 태양 차단기를 다시 고치고 나면 햇빛이라도 팔아 보지. 블랙 프라이데이의 광기를 시작하자고!</item>
   </group>
 </sbtp>

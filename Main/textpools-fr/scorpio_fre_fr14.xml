@@ -8786,10 +8786,13 @@ BRAVO, CONTINUEZ COMME ÇA !</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Débloque 325 points GAM !</item>
     <item suffix="blackfriday2026_eventunlocked_title">Événement Black Friday débloqué !</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Accomplissez jusqu'à 5 Tâches quotidiennes exclusives chaque jour pour gagner des Jetons en or : les dernières tâches en rapportent encore plus ! De nouvelles tâches se débloquent toutes les 2 heures et se réinitialisent chaque jour à minuit. Dépensez vos Jetons en or dans les Boîtes mystères du Black Friday à la Boutique dès le 27 novembre !</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Accomplissez jusqu'à 5 Tâches quotidiennes exclusives par jour pour gagner des Jetons en or : les dernières en rapportent encore plus ! Réinitialisation chaque jour à minuit.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Boîtes mystères du Black Friday</item>
+    <item suffix="blackfriday2026_boxespreview_body">Découvrez les Boîtes mystères dans la Boutique dès maintenant et dépensez vos Jetons en or à partir du 27 novembre !</item>
     <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday2026_storeinfo">Gagnez des Jetons en or grâce aux Tâches quotidiennes et dépensez-les dans des Boîtes mystères !</item>
     <item suffix="blackfriday2026_boxesavailable_title">Les Boîtes mystères du Black Friday sont là !</item>
     <item suffix="blackfriday2026_boxesavailable_body">Les Boîtes mystères du Black Friday sont désormais disponibles dans la Boutique ! Dépensez vos Jetons en or à raison d'1 Jeton par boîte jusqu'au 31 décembre.</item>
+    <item suffix="blackfriday2026_boxeslocked">Débloqué le 27 novembre !</item>
   </group>
 </sbtp>

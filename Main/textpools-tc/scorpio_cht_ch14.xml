@@ -8856,10 +8856,13 @@
     <item suffix="zombies">殭屍</item>
     <item suffix="zombiesandwich_excitingtext">獎品是 325 點 MAG 點數</item>
     <item suffix="blackfriday2026_eventunlocked_title">黑色星期五活動已解鎖！</item>
-    <item suffix="blackfriday2026_eventunlocked_body">每天完成最多 5 項專屬每日任務即可賺取黃金代幣——越後面的任務獎勵越豐厚！新任務每 2 小時解鎖一次，並於每日午夜重置。11 月 27 日起，可在商店使用黃金代幣兌換黑色星期五神秘盒！</item>
+    <item suffix="blackfriday2026_eventunlocked_body">每天完成最多 5 項專屬每日任務即可賺取黃金代幣，越後面的獎勵越豐厚！任務於每日午夜重置。</item>
+    <item suffix="blackfriday2026_boxespreview_title">黑色星期五神秘盒</item>
+    <item suffix="blackfriday2026_boxespreview_body">立即在商店搶先瀏覽神秘盒，並於 11 月 27 日起使用黃金代幣兌換！</item>
     <item suffix="blackfriday2026_storetitle">2026 黑色星期五</item>
     <item suffix="blackfriday2026_storeinfo">完成每日任務賺取黃金代幣，並用來兌換神秘盒！</item>
     <item suffix="blackfriday2026_boxesavailable_title">黑色星期五神秘盒現正推出！</item>
     <item suffix="blackfriday2026_boxesavailable_body">黑色星期五神秘盒現已在商店上架！即日起至 12 月 31 日止，每 1 枚黃金代幣即可兌換 1 個神秘盒。</item>
+    <item suffix="blackfriday2026_boxeslocked">11月27日解鎖！</item>
   </group>
 </sbtp>

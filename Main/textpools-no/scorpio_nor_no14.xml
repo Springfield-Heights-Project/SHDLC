@@ -8842,10 +8842,13 @@ FORTSETT DEN HJERNEDØDE OPPGRADERING</item>
     <item suffix="zombies">Zombier</item>
     <item suffix="zombiesandwich_excitingtext">Gir 325 MSF-poeng</item>
     <item suffix="blackfriday2026_eventunlocked_title">Black Friday-arrangement låst opp!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Fullfør opptil 5 eksklusive Daglige oppgaver hver dag for å tjene Gullpolletter – senere oppgaver gir enda flere! Nye oppgaver låses opp hver 2. time og tilbakestilles daglig ved midnatt. Bruk dine Gullpolletter på Black Friday-mysteriebokser i Butikken fra 27. november!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Fullfør opptil 5 eksklusive Daglige oppgaver hver dag for å tjene Gullpolletter – senere oppgaver gir enda flere! Oppgavene tilbakestilles daglig ved midnatt.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black Friday-mysteriebokser</item>
+    <item suffix="blackfriday2026_boxespreview_body">Ta en sniktitt på mysterieboksene i Butikken nå, og bruk Gullpollettene dine fra 27. november!</item>
     <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday2026_storeinfo">Tjen Gullpolletter fra Daglige oppgaver og bruk dem på Mysteriebokser!</item>
     <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysterieboksene er her!</item>
     <item suffix="blackfriday2026_boxesavailable_body">Black Friday-mysterieboksene er nå tilgjengelige i Butikken! Bruk dine Gullpolletter for 1 Gullpollett per boks frem til 31. desember.</item>
+    <item suffix="blackfriday2026_boxeslocked">Låses opp 27. november!</item>
   </group>
 </sbtp>

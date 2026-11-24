@@ -113114,7 +113114,10 @@
     <item suffix="1_3_dlg_start_4_smithers">先生，那是人行道。而且上面排了一大長串的人。</item>
     <item suffix="1_3_dlg_start_5_burns">只要我的車開得進去，那就是馬路！再說了，這群笨蛋跑出來幹嘛？他們不該去上班嗎？</item>
     <item suffix="1_3_dlg_start_6_smithers">其實，先生，這群笨蛋正是您的員工。他們在這兒夜宿排隊等黑色星期五特賣。而且……天啊，帶頭的竟然是荷馬·辛普森。</item>
-    <item suffix="1_3_dlg_start_7_homer">不上班！只要優惠！不上班！只要優惠！</item>
+    <item suffix="1_3_dlg_start_7_homer">我們要什麼？！</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">便宜電視！</item>
+    <item suffix="1_3_dlg_start_7c_homer">我們什麼時候要？！</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">現在就要！</item>
     <item suffix="1_3_dlg_start_8_burns">辛普森？！那個沒用的打工仔害我損失慘重！史密瑟斯，快把這群賤民從我眼前趕走，免得我親自開車碾過去！</item>
     <item suffix="1_3_dlg_end_1_smithers">*氣喘吁吁* 沒用，先生！他們一步都不肯讓！</item>
     <item suffix="1_3_dlg_end_2_burns">什麼？！你沒威脅要扣他們薪水嗎？</item>
@@ -113151,7 +113154,8 @@
     <item suffix="4_1_name">《回到黑色未來》第 4 章</item>
     <item suffix="4_2_obj_1">讓點子試著解釋基礎經濟學</item>
     <item suffix="4_2_obj_2">讓斯恩伯先生印製更多毫無價值的代幣</item>
-    <item suffix="4_2_obj_3">讓荷馬咬一口代幣看看是不是巧克力</item>
+    <item suffix="4_2_obj_3">讓拉魯夫咬一口代幣看看是不是巧克力</item>
+    <item suffix="4_2_obj_3_fallback">讓荷馬咬一口代幣看看是不是巧克力</item>
     <item suffix="4_3_dlg_start_1_lisa">住手！大家全都住手！你們真的拿貨真價實的美元去換廉價塑膠幣嗎？！這明擺著就是詐騙！而且斯恩伯先生根本就是黏了假鬍子的伯恩斯先生！</item>
     <item suffix="4_3_dlg_start_2_snrub">荒謬！我叫斯恩伯！S-N-R-U-B！小妹妹，看來你完全不懂黃金代幣的巨大優勢！</item>
     <item suffix="4_3_dlg_start_3_lisa">你說一個來聽聽。</item>
@@ -113173,12 +113177,12 @@
     <item suffix="5_3_dlg_start_4_quimby">呃——嗯，就當是競選捐款吧，斯恩伯先生！快把這群瘋子安撫下來，別讓他們把百貨公司給燒了！</item>
     <item suffix="5_3_dlg_start_5_snrub">哼，好吧。憤怒的暴民們注意了！你們不需要花錢就能獲得更多黃金代幣！</item>
     <item suffix="5_3_dlg_start_6_lenny">真的不用？</item>
-    <item suffix="5_3_dlg_start_7_snrub">不用！從現在起，只要在城裡完成一連串完全隨機、毫無意義的四小時任務，你們就能賺取無限量的黃金代幣！</item>
+    <item suffix="5_3_dlg_start_7_snrub">不用！從現在起，只要在城裡完成一連串完全隨機、毫無意義的任務，你們就能賺取無限量的黃金代幣！</item>
     <item suffix="5_3_dlg_start_8_homer">等一下……花好幾個小時做些隨機又無意義的任務，就為了賺一種假貨幣，再去買我們根本不需要的東西？</item>
     <item suffix="5_3_dlg_start_9_lisa">這聽起來難道不覺得似曾相識嗎？</item>
     <item suffix="5_3_dlg_start_10_homer">不覺得！完全不覺得！走吧，大家，上工去囉！</item>
     <item suffix="5_3_dlg_end_1_burns">哈！成功了！鎮民們平靜下來了，聯邦政府也忘了我的安全大會，而我比以往任何時候都更有錢了！</item>
     <item suffix="5_3_dlg_end_2_smithers">您真是天才，先生。不過，他們賺來那麼多代幣，到底要拿去買什麼呢？</item>
-    <item suffix="5_3_dlg_end_3_burns">喔，我哪知道。我閣樓裡的舊破爛、神秘盒，說不定還有一列稍微用過的單軌電車。讓黑色星期五的狂熱開始吧！</item>
+    <item suffix="5_3_dlg_end_3_burns">喔，我哪知道。我閣樓裡的舊破爛、神秘盒，等我把遮陽機修好之後，說不定還能賣陽光呢。讓黑色星期五的狂熱開始吧！</item>
   </group>
 </sbtp>

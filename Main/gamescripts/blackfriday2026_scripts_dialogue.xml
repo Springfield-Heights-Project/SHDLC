@@ -4,10 +4,13 @@
 		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_1_3_dlg_Start_1_Burns" revealSpeed="medium" emotion="shouting" />
 		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_1_3_dlg_Start_2_Smithers" revealSpeed="medium" emotion="nervous" />
 		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_1_3_dlg_Start_3_Burns" revealSpeed="medium" emotion="angry" />
-		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_1_3_dlg_Start_4_Smithers" revealSpeed="medium" emotion="annoyed" />
+		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_1_3_dlg_Start_4_Smithers" revealSpeed="medium" emotion="nervous" />
 		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_1_3_dlg_Start_5_Burns" revealSpeed="medium" emotion="annoyed" />
 		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_1_3_dlg_Start_6_Smithers" revealSpeed="medium" emotion="nervous" />
 		<Action type="dialogue" character="Homer" text="QST_BlackToTheFuture_1_3_dlg_Start_7_Homer" revealSpeed="medium" emotion="happyyell" />
+		<Action type="dialogue" character="Lenny" text="QST_BlackToTheFuture_1_3_dlg_Start_7b_LennyAndCarl" revealSpeed="medium" emotion="carlshout" />
+		<Action type="dialogue" character="Homer" text="QST_BlackToTheFuture_1_3_dlg_Start_7c_Homer" revealSpeed="medium" emotion="happyyell" />
+		<Action type="dialogue" character="Lenny" text="QST_BlackToTheFuture_1_3_dlg_Start_7d_LennyAndCarl" revealSpeed="medium" emotion="carlshout" />
 		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_1_3_dlg_Start_8_Burns" revealSpeed="medium" emotion="shouting" />
 	</BlackToTheFuture_1_Start>
 	<BlackToTheFuture_1_End>
@@ -85,8 +88,11 @@
 		<Action type="dialogue" character="Smithers" text="QST_BlackToTheFuture_5_3_dlg_End_2_Smithers" revealSpeed="medium" emotion="confused" />
 		<Action type="dialogue" character="Burns" text="QST_BlackToTheFuture_5_3_dlg_End_3_Burns" revealSpeed="medium" emotion="diabolical" />
 		<Action type="notificationLarge" icon="ICO_STOR_Single_AnimalFriendlyThanksgiving_BlackFridayEvent" title="UI_BlackFriday2026_EventUnlocked_Title" text="UI_BlackFriday2026_EventUnlocked_Body" button="UI_OK" />
+		<Action type="message" title="UI_BlackFriday2026_BoxesPreview_Title" text="UI_BlackFriday2026_BoxesPreview_Body" waitForDismiss="true" />
 		<Action type="setVariable" boolVariable="BlackFriday2026_IntroSeen" boolValue="true" />
 		<Action type="runScript" script="ResetDailyChallenges" package="BlackFriday2026_Scripts" />
+		<Action type="clearRecommendations" category="Event" name="BlackFriday2026_OnePanel" />
+		<Action type="recommendation" recType="Event" name="BlackFriday2026_OnePanel" eventName="UI_BlackFriday2026_StoreTitle" limitedTime="true" limitedTimeEndDate="BlackFriday2026_End" />
 		<Action type="reparseBuildMenu" />
 	</BlackToTheFuture_5_End>
 </ScriptPackage>

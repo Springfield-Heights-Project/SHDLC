@@ -8780,10 +8780,13 @@ CONTINUA A LIVELLARE PER SEMPRE</item>
     <item suffix="zombies">Zombie</item>
     <item suffix="zombiesandwich_excitingtext">Assegna 325 punti AsMA</item>
     <item suffix="blackfriday2026_eventunlocked_title">Evento del Black Friday sbloccato!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Completa fino a 5 Incarichi giornalieri esclusivi al giorno per guadagnare Gettoni d'oro: gli incarichi successivi offrono ancora più ricompense! Nuovi incarichi si sbloccano ogni 2 ore e si azzerano ogni giorno a mezzanotte. Spendi i tuoi Gettoni d'oro nelle Scatole misteriose del Black Friday nel Negozio a partire dal 27 novembre!</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Completa fino a 5 Incarichi giornalieri esclusivi al giorno per guadagnare Gettoni d'oro: gli ultimi danno ancora di più! Si azzerano ogni giorno a mezzanotte.</item>
+    <item suffix="blackfriday2026_boxespreview_title">Scatole misteriose del Black Friday</item>
+    <item suffix="blackfriday2026_boxespreview_body">Guarda in anteprima le Scatole misteriose nel Negozio ora e spendi i tuoi Gettoni d'oro dal 27 novembre!</item>
     <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday2026_storeinfo">Guadagna Gettoni d'oro con gli Incarichi giornalieri e spendili in Scatole misteriose!</item>
     <item suffix="blackfriday2026_boxesavailable_title">Le Scatole misteriose del Black Friday sono arrivate!</item>
     <item suffix="blackfriday2026_boxesavailable_body">Le Scatole misteriose del Black Friday sono ora disponibili nel Negozio! Spendi i tuoi Gettoni d'oro al costo di 1 Gettone per scatola fino al 31 dicembre.</item>
+    <item suffix="blackfriday2026_boxeslocked">Si sblocca il 27 novembre!</item>
   </group>
 </sbtp>

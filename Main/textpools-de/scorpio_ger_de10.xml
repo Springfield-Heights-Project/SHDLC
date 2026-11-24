@@ -112921,7 +112921,10 @@ Mr. Schleimi Teil 5</item>
     <item suffix="1_3_dlg_start_4_smithers">Sir, das ist ein Gehweg. Und darauf steht eine riesige Menschenschlange.</item>
     <item suffix="1_3_dlg_start_5_burns">Wo mein Auto draufpasst, ist auch eine Straße! Außerdem, was machen all diese Idioten überhaupt hier draußen? Sollten die nicht bei der Arbeit sein?</item>
     <item suffix="1_3_dlg_start_6_smithers">Genau genommen, Sir, SIND diese Idioten Ihre Mitarbeiter. Sie campen hier für die Black-Friday-Angebote. Und ... oh je, Homer Simpson führt die Menge an.</item>
-    <item suffix="1_3_dlg_start_7_homer">Keine Arbeit! Nur Schnäppchen! Keine Arbeit! Nur Schnäppchen!</item>
+    <item suffix="1_3_dlg_start_7_homer">Was wollen wir?!</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">Billige Fernseher!</item>
+    <item suffix="1_3_dlg_start_7c_homer">Wann wollen wir sie?!</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">JETZT!</item>
     <item suffix="1_3_dlg_start_8_burns">Simpson?! Diese nutzlose Drohne kostet mich ein Vermögen! Schaffen Sie mir diesen Pöbel aus dem Weg, Smithers, bevor ich ihn persönlich überfahre!</item>
     <item suffix="1_3_dlg_end_1_smithers">*Außer Atem* Es hat keinen Zweck, Sir! Sie weichen keinen Zentimeter!</item>
     <item suffix="1_3_dlg_end_2_burns">Was?! Haben Sie ihnen nicht gedroht, den Lohn zu kürzen?</item>
@@ -112937,9 +112940,9 @@ Mr. Schleimi Teil 5</item>
     <item suffix="2_3_dlg_start_6_burns">Einen Augenblick mal ... Lassen Sie mich das richtig verstehen. Sie sagen mir, dass die breite Masse heute 500 % dümmer ist als sonst?!</item>
     <item suffix="2_3_dlg_start_7_smithers">Statistisch gesehen ja, Sir.</item>
     <item suffix="2_3_dlg_start_8_burns">Ausgezeichnet ... Vergessen Sie die Sicherheitskonferenz, Smithers. Das bringt mich auf eine brillante Idee.</item>
-    <item suffix="2_3_dlg_end_1_burns">Ich hab's, Smithers! Wenn diese Narren unbedingt ihr Geld zum Fenster hinauswerfen wollen, können sie es genauso gut direkt in MEINE Taschen werfen!</item>
-    <item suffix="2_3_dlg_end_2_smithers">Das ist genial diabolisch, Sir, allerdings könnten die Stadtbewohner misstrauisch werden, wenn SIE plötzlich eine Black-Friday-Aktion starten.</item>
-    <item suffix="2_3_dlg_end_3_burns">Wer hat denn gesagt, dass ICH sie starte? Holen Sie meinen falschen Schnurrbart, Smithers. Es ist Zeit, Bürgermeister Quimby einen Besuch abzustatten.</item>
+    <item suffix="2_3_dlg_end_1_burns">Ich hab's, Smithers! Wenn diese Narren unbedingt ihr Geld zum Fenster hinauswerfen wollen, können sie es genauso gut direkt in meine Taschen werfen!</item>
+    <item suffix="2_3_dlg_end_2_smithers">Das ist genial diabolisch, Sir, allerdings könnten die Stadtbewohner misstrauisch werden, wenn Sie plötzlich eine Black-Friday-Aktion starten.</item>
+    <item suffix="2_3_dlg_end_3_burns">Wer hat denn gesagt, dass ich sie starte? Holen Sie meinen falschen Schnurrbart, Smithers. Es ist Zeit, Bürgermeister Quimby einen Besuch abzustatten.</item>
     <item suffix="3_1_name">Black in die Zukunft – Teil 3</item>
     <item suffix="3_2_obj_1">Lass Bürgermeister Quimby den Bürgern die Schuld geben</item>
     <item suffix="3_2_obj_2">Lass Mr. Snrub Gold-Marken anpreisen</item>
@@ -112950,7 +112953,7 @@ Mr. Schleimi Teil 5</item>
     <item suffix="3_3_dlg_start_4_quimby">Ha-ha! Ja, nun, äh, das waren Infrastrukturinvestitionen! Entscheidend ist, dass unsere einzige Hoffnung darin besteht, dass ihr Idioten an diesem Black Friday bis zum Umfallen einkauft und unsere Wirtschaft rettet!</item>
     <item suffix="3_3_dlg_start_5_snrub">Hallo! Mein Name ist Mr. Snrub, und ich komme von ... irgendwo weit weg! Ja, das passt.</item>
     <item suffix="3_3_dlg_start_6_homer">Ooh, ein geheimnisvoller Fremder! Dem vertraue ich jetzt schon!</item>
-    <item suffix="3_3_dlg_start_7_snrub">Statt langweiliges, schmutziges Bargeld für euren Black-Friday-Einkauf zu verwenden, schlage ich vor, ihr tauscht all euer Geld bei MIR gegen funkelnde neue Gold-Marken ein! Damit könnt ihr alles kaufen, was ihr wollt!</item>
+    <item suffix="3_3_dlg_start_7_snrub">Statt langweiliges, schmutziges Bargeld für euren Black-Friday-Einkauf zu verwenden, schlage ich vor, ihr tauscht all euer Geld bei mir gegen funkelnde neue Gold-Marken ein! Damit könnt ihr alles kaufen, was ihr wollt!</item>
     <item suffix="3_3_dlg_start_8_wiggum">Moment – wir geben Ihnen unser echtes Geld und Sie geben uns Spielhallen-Münzen? Ich bin dabei!</item>
     <item suffix="3_3_dlg_end_1_smithers">*Flüstert* Sir, ich kann nicht fassen, dass dieser Schnurrbart wirklich funktioniert hat. Sie räumen ihre Bankkonten leer!</item>
     <item suffix="3_3_dlg_end_2_snrub">Natürlich hat er funktioniert, Smithers! Am Black Friday könnte man diesen Trotteln einen Sack Dreck verkaufen, solange nur ein glänzender Aufkleber drauf klebt.</item>
@@ -112958,7 +112961,8 @@ Mr. Schleimi Teil 5</item>
     <item suffix="4_1_name">Black in die Zukunft – Teil 4</item>
     <item suffix="4_2_obj_1">Lass Lisa versuchen, einfache Wirtschaft zu erklären</item>
     <item suffix="4_2_obj_2">Lass Mr. Snrub mehr wertlose Marken drucken</item>
-    <item suffix="4_2_obj_3">Lass Homer in eine Marke beißen, um zu prüfen, ob sie aus Schokolade ist</item>
+    <item suffix="4_2_obj_3">Lass Ralph in eine Marke beißen, um zu prüfen, ob sie aus Schokolade ist</item>
+    <item suffix="4_2_obj_3_fallback">Lass Homer in eine Marke beißen, um zu prüfen, ob sie aus Schokolade ist</item>
     <item suffix="4_3_dlg_start_1_lisa">Stopp! Alle mal herhören, stopp! Tauscht ihr ernsthaft echte US-Dollar gegen billige Plastikmünzen?! Das ist ein offensichtlicher Betrug! Und Mr. Snrub ist doch ganz eindeutig einfach Mr. Burns mit Schnurrbart!</item>
     <item suffix="4_3_dlg_start_2_snrub">Absurd! Mein Name ist Snrub! S-N-R-U-B! Nun, kleines Mädchen, offensichtlich verstehst du die GEWALTIGEN Vorteile von Gold-Marken nicht!</item>
     <item suffix="4_3_dlg_start_3_lisa">Nennen Sie einen.</item>
@@ -112980,12 +112984,12 @@ Mr. Schleimi Teil 5</item>
     <item suffix="5_3_dlg_start_4_quimby">Äh-ähm, betrachten Sie es als Wahlkampfspende, Mr. Snrub! Beruhigen Sie nur diese Irren, bevor sie das Einkaufszentrum abfackeln!</item>
     <item suffix="5_3_dlg_start_5_snrub">Hmph. Nun gut. Achtung, wütender Mob! Ihr braucht gar kein Geld, um mehr Gold-Marken zu bekommen!</item>
     <item suffix="5_3_dlg_start_6_lenny">Echt nicht?</item>
-    <item suffix="5_3_dlg_start_7_snrub">Nein! Ab sofort könnt ihr UNBEGRENZT Gold-Marken verdienen, indem ihr einfach eine Reihe völlig zufälliger, sinnloser vierstündiger Aufgaben in der ganzen Stadt erledigt!</item>
+    <item suffix="5_3_dlg_start_7_snrub">Nein! Ab sofort könnt ihr UNBEGRENZT Gold-Marken verdienen, indem ihr einfach eine Reihe völlig zufälliger, sinnloser Aufgaben in der ganzen Stadt erledigt!</item>
     <item suffix="5_3_dlg_start_8_homer">Moment mal ... stundenlang zufällige, sinnlose Aufgaben erledigen, nur um eine Spielwährung zu verdienen, die wir für Zeug ausgeben können, das wir nicht brauchen?</item>
     <item suffix="5_3_dlg_start_9_lisa">Kommt dir das nicht verdächtig bekannt vor?</item>
     <item suffix="5_3_dlg_start_10_homer">Nö! Überhaupt nicht! Los, Leute, machen wir uns an die Arbeit!</item>
     <item suffix="5_3_dlg_end_1_burns">Ha! Es hat funktioniert! Die Stadt ist besänftigt, die Bundesbehörden haben meine Sicherheitskonferenz vergessen und ich bin reicher denn je!</item>
     <item suffix="5_3_dlg_end_2_smithers">Sie sind ein Genie, Sir. Allerdings: Was genau sollen die Leute eigentlich mit all den Marken kaufen, die sie verdienen?</item>
-    <item suffix="5_3_dlg_end_3_burns">Ach, was weiß ich. Alten Plunder von meinem Dachboden, Überraschungsboxen, vielleicht eine leicht gebrauchte Einschienenbahn. Möge der Black-Friday-Wahnsinn beginnen!</item>
+    <item suffix="5_3_dlg_end_3_burns">Ach, was weiß ich. Alten Plunder von meinem Dachboden, Überraschungsboxen, vielleicht Sonnenlicht, sobald mein Sonnenblocker wieder funktioniert. Möge der Black-Friday-Wahnsinn beginnen!</item>
   </group>
 </sbtp>

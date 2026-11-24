@@ -113010,7 +113010,10 @@ dat- pesten- niet- mag-wereld!</item>
     <item suffix="1_3_dlg_start_4_smithers">Meneer, dat is een stoep. En er staat een gigantische rij mensen op.</item>
     <item suffix="1_3_dlg_start_5_burns">Als mijn auto erop past, is het een weg! Trouwens, wat doen al die idioten hier buiten? Horen die niet aan het werk te zijn?</item>
     <item suffix="1_3_dlg_start_6_smithers">Eigenlijk, meneer, ZIJN die idioten uw werknemers. Ze kamperen hier voor de Black Friday-uitverkoop. En... o jee, dat is Homer Simpson die de menigte aanvoert.</item>
-    <item suffix="1_3_dlg_start_7_homer">Geen werk! Alleen koopjes! Geen werk! Alleen koopjes!</item>
+    <item suffix="1_3_dlg_start_7_homer">Wat willen we?!</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">Goedkope tv's!</item>
+    <item suffix="1_3_dlg_start_7c_homer">Wanneer willen we ze?!</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">NU!</item>
     <item suffix="1_3_dlg_start_8_burns">Simpson?! Die nutteloze loonslaaf kost me een fortuin! Haal dit gepeupel uit mijn weg, Smithers, voordat ik ze zelf platrij!</item>
     <item suffix="1_3_dlg_end_1_smithers">*Buiten adem* Het heeft geen zin, meneer! Ze wijken geen centimeter!</item>
     <item suffix="1_3_dlg_end_2_burns">Wat?! Heb je niet gedreigd hun loon in te houden?</item>
@@ -113026,9 +113029,9 @@ dat- pesten- niet- mag-wereld!</item>
     <item suffix="2_3_dlg_start_6_burns">Wacht eens even... Begrijp ik het nou goed? Zeg je me dat het grote publiek vandaag 500% dommer is dan normaal?!</item>
     <item suffix="2_3_dlg_start_7_smithers">Statistisch gezien wel, meneer.</item>
     <item suffix="2_3_dlg_start_8_burns">Uitstekend... Vergeet dat veiligheidscongres, Smithers. Dit brengt me op een briljant idee.</item>
-    <item suffix="2_3_dlg_end_1_burns">Ik heb het, Smithers! Als deze dwazen er zo op gebrand zijn om hun geld weg te gooien, kunnen ze het net zo goed rechtstreeks in MIJN zakken gooien!</item>
+    <item suffix="2_3_dlg_end_1_burns">Ik heb het, Smithers! Als deze dwazen er zo op gebrand zijn om hun geld weg te gooien, kunnen ze het net zo goed rechtstreeks in mijn zakken gooien!</item>
     <item suffix="2_3_dlg_end_2_smithers">Dat is sluw, meneer, al zouden de inwoners wel eens achterdochtig kunnen worden als U ineens een Black Friday-actie begint.</item>
-    <item suffix="2_3_dlg_end_3_burns">Wie zegt dat IK hem begin? Haal mijn nepsnor, Smithers. Het wordt tijd om Burgemeester Quimby een bezoekje te brengen.</item>
+    <item suffix="2_3_dlg_end_3_burns">Wie zegt dat ik hem begin? Haal mijn nepsnor, Smithers. Het wordt tijd om Burgemeester Quimby een bezoekje te brengen.</item>
     <item suffix="3_1_name">Black to the Future, deel 3</item>
     <item suffix="3_2_obj_1">Laat Burgemeester Quimby de burgers de schuld geven</item>
     <item suffix="3_2_obj_2">Laat Meneer Snrub Gouden munten aanprijzen</item>
@@ -113039,7 +113042,7 @@ dat- pesten- niet- mag-wereld!</item>
     <item suffix="3_3_dlg_start_4_quimby">Ha-ha! Ja, nou, eh, dat waren investeringen in de infrastructuur! Waar het om gaat is dat onze enige hoop is dat jullie idioten deze Black Friday shoppen tot je erbij neervalt en onze economie redden!</item>
     <item suffix="3_3_dlg_start_5_snrub">Hallo! Mijn naam is meneer Snrub, en ik kom... heel ver hier vandaan! Ja, dat klinkt goed.</item>
     <item suffix="3_3_dlg_start_6_homer">Oeh, een mysterieuze vreemdeling! Ik vertrouw hem nu al!</item>
-    <item suffix="3_3_dlg_start_7_snrub">In plaats van saai, vies contant geld te gebruiken voor jullie Black Friday-inkopen, stel ik voor dat jullie al jullie geld bij MIJ inruilen voor glimmende nieuwe Gouden munten! Daar kun je alles mee kopen wat je maar wilt!</item>
+    <item suffix="3_3_dlg_start_7_snrub">In plaats van saai, vies contant geld te gebruiken voor jullie Black Friday-inkopen, stel ik voor dat jullie al jullie geld bij mij inruilen voor glimmende nieuwe Gouden munten! Daar kun je alles mee kopen wat je maar wilt!</item>
     <item suffix="3_3_dlg_start_8_wiggum">Wacht — wij geven jou ons echte geld en jij geeft ons speelhalmuntjes? Schrijf mij maar in!</item>
     <item suffix="3_3_dlg_end_1_smithers">*Fluisterend* Meneer, ik kan niet geloven dat die snor echt gewerkt heeft. Ze plunderen hun bankrekeningen!</item>
     <item suffix="3_3_dlg_end_2_snrub">Natuurlijk werkte het, Smithers! Op Black Friday kun je deze sufferds een zak aarde verkopen zolang je er maar een glimmende sticker op plakt.</item>
@@ -113047,7 +113050,8 @@ dat- pesten- niet- mag-wereld!</item>
     <item suffix="4_1_name">Black to the Future, deel 4</item>
     <item suffix="4_2_obj_1">Laat Lisa proberen basis-economie uit te leggen</item>
     <item suffix="4_2_obj_2">Laat Meneer Snrub meer waardeloze munten drukken</item>
-    <item suffix="4_2_obj_3">Laat Homer in een munt bijten om te checken of het chocolade is</item>
+    <item suffix="4_2_obj_3">Laat Ralph in een munt bijten om te checken of het chocolade is</item>
+    <item suffix="4_2_obj_3_fallback">Laat Homer in een munt bijten om te checken of het chocolade is</item>
     <item suffix="4_3_dlg_start_1_lisa">Stop! Iedereen, stop! Ruilen jullie serieus echte Amerikaanse dollars in voor goedkope plastic muntjes?! Dit is overduidelijk oplichterij! En meneer Snrub is overduidelijk gewoon Meneer Burns met een snor!</item>
     <item suffix="4_3_dlg_start_2_snrub">Belachelijk! Mijn naam is Snrub! S-N-R-U-B! Kijk, klein meisje, jij snapt duidelijk niets van de ENORME voordelen van Gouden munten!</item>
     <item suffix="4_3_dlg_start_3_lisa">Noem er eens één.</item>
@@ -113069,12 +113073,12 @@ dat- pesten- niet- mag-wereld!</item>
     <item suffix="5_3_dlg_start_4_quimby">Eh-uh, beschouw het als een campagnebijdrage, meneer Snrub! Kalmeer deze gekken maar snel voordat ze het winkelcentrum in de fik steken!</item>
     <item suffix="5_3_dlg_start_5_snrub">Hmpf. Vooruit dan maar. Attentie, woedende menigte! Jullie hebben geen geld nodig om meer Gouden munten te krijgen!</item>
     <item suffix="5_3_dlg_start_6_lenny">Echt niet?</item>
-    <item suffix="5_3_dlg_start_7_snrub">Nee! Vanaf nu kunnen jullie ONBEPERKT Gouden munten verdienen door simpelweg een reeks volstrekt willekeurige, zinloze taken van vier uur door de hele stad uit te voeren!</item>
+    <item suffix="5_3_dlg_start_7_snrub">Nee! Vanaf nu kunnen jullie ONBEPERKT Gouden munten verdienen door simpelweg een reeks volstrekt willekeurige, zinloze taken door de hele stad uit te voeren!</item>
     <item suffix="5_3_dlg_start_8_homer">Wacht eens even... urenlang willekeurige, nutteloze taken uitvoeren om een nepmunt te verdienen die we kunnen uitgeven aan spullen die we niet nodig hebben?</item>
     <item suffix="5_3_dlg_start_9_lisa">Klinkt dat niet verdacht bekend?</item>
     <item suffix="5_3_dlg_start_10_homer">Nee hoor! Helemaal niet! Kom op, iedereen, aan de slag!</item>
     <item suffix="5_3_dlg_end_1_burns">Ha! Het heeft gewerkt! De stad is gekalmeerd, de federale autoriteiten zijn mijn veiligheidscongres vergeten en ik ben rijker dan ooit!</item>
     <item suffix="5_3_dlg_end_2_smithers">U bent een genie, meneer. Hoewel... wat gaan ze eigenlijk kopen met al die munten die ze verdienen?</item>
-    <item suffix="5_3_dlg_end_3_burns">Ach, weet ik veel. Oude rommel van mijn zolder, mysteriedozen, misschien een licht gebruikte monorail. Laat de Black Friday-gekte maar beginnen!</item>
+    <item suffix="5_3_dlg_end_3_burns">Ach, weet ik veel. Oude rommel van mijn zolder, mysteriedozen, misschien wel zonlicht zodra ik mijn zonneblokker weer aan de praat krijg. Laat de Black Friday-gekte maar beginnen!</item>
   </group>
 </sbtp>

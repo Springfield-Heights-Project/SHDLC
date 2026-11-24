@@ -112905,7 +112905,10 @@ onun beynini duvara yapıştıran Maggie oldu</item>
     <item suffix="1_3_dlg_start_4_smithers">Efendim, orası kaldırım. Ve üzerinde upuzun bir insan kuyruğu var.</item>
     <item suffix="1_3_dlg_start_5_burns">Arabam sığıyorsa orası yoldur! Hem bu aptallar dışarıda ne arıyor ki? İşte olmaları gerekmiyor mu?</item>
     <item suffix="1_3_dlg_start_6_smithers">Aslında efendim, o aptallar SİZİN çalışanlarınız. Kara Cuma indirimleri için kamp kurmuşlar. Ve... aman tanrım, kalabalığın başını Homer Simpson çekiyor.</item>
-    <item suffix="1_3_dlg_start_7_homer">İş yok! Sadece indirim! İş yok! Sadece indirim!</item>
+    <item suffix="1_3_dlg_start_7_homer">Ne istiyoruz?!</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">Ucuz televizyonlar!</item>
+    <item suffix="1_3_dlg_start_7c_homer">Ne zaman istiyoruz?!</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">ŞİMDİ!</item>
     <item suffix="1_3_dlg_start_8_burns">Simpson mı?! O işe yaramaz asalak bana bir servete mal oluyor! Kendim ezmeden önce bu köylüleri yolumdan çek, Smithers!</item>
     <item suffix="1_3_dlg_end_1_smithers">*Nefes nefese* Faydası yok efendim! Bir milim bile kıpırdamıyorlar!</item>
     <item suffix="1_3_dlg_end_2_burns">Ne?! Maaşlarından kesinti yapmakla tehdit ettin mi?</item>
@@ -112934,7 +112937,7 @@ onun beynini duvara yapıştıran Maggie oldu</item>
     <item suffix="3_3_dlg_start_4_quimby">Ha-ha! Evet, şey, ııı, onlar altyapı yatırımlarıydı! Asıl mesele şu ki, tek umudumuz sizin gibi aptalların bu Kara Cuma'da çatlayana kadar alışveriş yapıp ekonomimizi kurtarması!</item>
     <item suffix="3_3_dlg_start_5_snrub">Merhaba! Benim adım Bay Snrub ve... çok uzak bir yerden geliyorum! Evet, bu yeterli.</item>
     <item suffix="3_3_dlg_start_6_homer">Ooo, gizemli bir yabancı! Şimdiden ona güvendim bile!</item>
-    <item suffix="3_3_dlg_start_7_snrub">Kara Cuma alışverişinizde sıkıcı, kirli nakit para kullanmak yerine, tüm paranızı BANA verip yepyeni, pırıl pırıl Altın Jetonlarla değiştirmenizi öneriyorum! Bunlarla istediğiniz her şeyi alabilirsiniz!</item>
+    <item suffix="3_3_dlg_start_7_snrub">Kara Cuma alışverişinizde sıkıcı, kirli nakit para kullanmak yerine, tüm paranızı bana verip yepyeni, pırıl pırıl Altın Jetonlarla değiştirmenizi öneriyorum! Bunlarla istediğiniz her şeyi alabilirsiniz!</item>
     <item suffix="3_3_dlg_start_8_wiggum">Bir saniye—biz size gerçek paramızı veriyoruz, siz de bize atari jetonu mu veriyorsunuz? Beni hemen yazın!</item>
     <item suffix="3_3_dlg_end_1_smithers">*Fısıldayarak* Efendim, o bıyığın gerçekten işe yaradığına inanamıyorum. Banka hesaplarını boşaltıyorlar!</item>
     <item suffix="3_3_dlg_end_2_snrub">Elbette işe yaradı, Smithers! Kara Cuma'da üstüne parlak bir etiket yapıştırsan bu ahmaklara bir torba toprak bile satarsın.</item>
@@ -112942,7 +112945,8 @@ onun beynini duvara yapıştıran Maggie oldu</item>
     <item suffix="4_1_name">Kara Geleceğe Dönüş 4. Bl.</item>
     <item suffix="4_2_obj_1">Lisa'ya Temel Ekonomiyi Açıklatmaya Çalış</item>
     <item suffix="4_2_obj_2">Bay Snrub'a Daha Fazla Değersiz Jeton Bastır</item>
-    <item suffix="4_2_obj_3">Homer'a Çikolata Mı Diye Bakmak İçin Jeton Isırt</item>
+    <item suffix="4_2_obj_3">Ralph'a Çikolata Mı Diye Bakmak İçin Jeton Isırt</item>
+    <item suffix="4_2_obj_3_fallback">Homer'a Çikolata Mı Diye Bakmak İçin Jeton Isırt</item>
     <item suffix="4_3_dlg_start_1_lisa">Durun! Herkes dursun! Gerçek Amerikan dolarını gerçekten ucuz plastik jetonlarla mı takas ediyorsunuz?! Bu apaçık bir dolandırıcılık! Ve Bay Snrub da besbelli bıyık takmış Bay Burns!</item>
     <item suffix="4_3_dlg_start_2_snrub">Saçmalık! Benim adım Snrub! S-N-R-U-B! Bak küçük kız, belli ki Altın Jetonların DEVASA avantajlarını anlamıyorsun!</item>
     <item suffix="4_3_dlg_start_3_lisa">Bir tane söyle.</item>
@@ -112964,12 +112968,12 @@ onun beynini duvara yapıştıran Maggie oldu</item>
     <item suffix="5_3_dlg_start_4_quimby">Iı-şey, bunu bir seçim kampanyası bağışı sayalım, Bay Snrub! Yeter ki AVM'yi yakmadan önce şu delileri sakinleştir!</item>
     <item suffix="5_3_dlg_start_5_snrub">Hıh. Pekâlâ. Dikkat, öfkeli kalabalık! Daha fazla Altın Jeton kazanmak için paraya ihtiyacınız yok!</item>
     <item suffix="5_3_dlg_start_6_lenny">Yok mu?</item>
-    <item suffix="5_3_dlg_start_7_snrub">Yok! Şu andan itibaren, kasabanın dört bir yanında tamamen rastgele ve anlamsız dört saatlik bir dizi görevi yerine getirerek SINIRSIZ Altın Jeton kazanabilirsiniz!</item>
+    <item suffix="5_3_dlg_start_7_snrub">Yok! Şu andan itibaren, kasabanın dört bir yanında tamamen rastgele ve anlamsız bir dizi görevi yerine getirerek SINIRSIZ Altın Jeton kazanabilirsiniz!</item>
     <item suffix="5_3_dlg_start_8_homer">Bir dakika... hiç ihtiyacımız olmayan şeylere harcayacağımız sahte bir para birimi kazanmak için saatlerce rastgele, anlamsız görevler mi yapacağız?</item>
     <item suffix="5_3_dlg_start_9_lisa">Bu size de şüpheli derecede tanıdık gelmiyor mu?</item>
     <item suffix="5_3_dlg_start_10_homer">Yok canım! Hiç de bile! Hadi herkes iş başına!</item>
     <item suffix="5_3_dlg_end_1_burns">Ha! İşe yaradı! Kasaba yatıştı, federaller güvenlik kongremi unuttu ve ben her zamankinden daha zenginim!</item>
     <item suffix="5_3_dlg_end_2_smithers">Siz bir dahisiniz efendim. Yalnız, kazandıkları bunca jetonla tam olarak ne alacaklar?</item>
-    <item suffix="5_3_dlg_end_3_burns">Aman, ne bileyim. Tavan aramdaki eski hurdalar, gizem kutuları, belki az kullanılmış bir monoray. Kara Cuma çılgınlığı başlasın!</item>
+    <item suffix="5_3_dlg_end_3_burns">Aman, ne bileyim. Tavan aramdaki eski hurdalar, gizem kutuları, belki güneş engelleyicimi tekrar çalıştırınca güneş ışığı. Kara Cuma çılgınlığı başlasın!</item>
   </group>
 </sbtp>

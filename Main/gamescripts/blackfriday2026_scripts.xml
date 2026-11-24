@@ -7,7 +7,6 @@
 				<Then>
 					<Action type="setVariable" intVariable="BlackFriday2026_DCTaskCooldown" intValue="System::evaluate('Calendar::NextWDay::00:00')" />
 					<Action type="setVariable" intVariable="BlackFriday2026_DCTaskLevel" intValue="0" />
-					<Action type="setVariable" intVariable="BlackFriday2026_DCNextTaskTime" intValue="0" />
 				</Then>
 			</If>
 		</Action>
@@ -15,7 +14,6 @@
 
 	<!-- Called when any Black Friday 2026 daily task completes -->
 	<DailyTaskCompleted parallel="true">
-		<Action type="setVariable" intVariable="BlackFriday2026_DCNextTaskTime" intValue="serverTime(0) + 7200" asExpression="true" />
 		<Action type="setVariable" intVariable="BlackFriday2026_DCTaskLevel" intValue="BlackFriday2026_DCTaskLevel+1" />
 		<Action type="delay" time="1" />
 		<Action type="runScript" script="OpenDailyChallengeSystemUINonBlockingFromGameState" package="DailyTasks_HelperScripts" />

@@ -112955,7 +112955,10 @@ Mr. Correoso V</item>
     <item suffix="1_3_dlg_start_4_smithers">Señor, eso es una acera. Y hay una cola enorme de gente en ella.</item>
     <item suffix="1_3_dlg_start_5_burns">¡Si cabe mi coche, es una carretera! Además, ¿qué hacen todos estos idiotas aquí fuera? ¿No deberían estar trabajando?</item>
     <item suffix="1_3_dlg_start_6_smithers">En realidad, señor, esos idiotas SON sus empleados. Están acampados por las rebajas del Viernes negro. Y... oh, cielos, ese es Homer Simpson encabezando la multitud.</item>
-    <item suffix="1_3_dlg_start_7_homer">¡Nada de trabajo! ¡Solo ofertas! ¡Nada de trabajo! ¡Solo ofertas!</item>
+    <item suffix="1_3_dlg_start_7_homer">¡¿Qué queremos?!</item>
+    <item suffix="1_3_dlg_start_7b_lennyandcarl">¡Televisores baratos!</item>
+    <item suffix="1_3_dlg_start_7c_homer">¡¿Cuándo los queremos?!</item>
+    <item suffix="1_3_dlg_start_7d_lennyandcarl">¡AHORA!</item>
     <item suffix="1_3_dlg_start_8_burns">¡¿Simpson?! ¡Ese zángano inútil me está costando una fortuna! ¡Quite a estos plebeyos de mi camino, Smithers, antes de que los atropelle yo mismo!</item>
     <item suffix="1_3_dlg_end_1_smithers">*Sin aliento* ¡Es inútil, señor! ¡No se mueven ni un milímetro!</item>
     <item suffix="1_3_dlg_end_2_burns">¡¿Qué?! ¿Les amenazó con descontarles el sueldo?</item>
@@ -112971,9 +112974,9 @@ Mr. Correoso V</item>
     <item suffix="2_3_dlg_start_6_burns">Un momento... A ver si me queda claro. ¡¿Me está diciendo que hoy el público general es un 500 % más estúpido de lo habitual?!</item>
     <item suffix="2_3_dlg_start_7_smithers">Estadísticamente hablando, sí, señor.</item>
     <item suffix="2_3_dlg_start_8_burns">Excelente... Olvídese de la convención de seguridad, Smithers. Esto me ha dado una idea brillante.</item>
-    <item suffix="2_3_dlg_end_1_burns">¡Lo tengo, Smithers! Si estos necios están desesperados por tirar su dinero, ¡más vale que lo tiren directamente en MIS bolsillos!</item>
-    <item suffix="2_3_dlg_end_2_smithers">Es muy astuto, señor, aunque los vecinos podrían sospechar si USTED empieza de repente a organizar una promoción de Viernes negro.</item>
-    <item suffix="2_3_dlg_end_3_burns">¿Quién ha dicho que vaya a organizarla YO? Tráigame mi bigote postizo, Smithers. Es hora de hacerle una visita al Alcalde Quimby.</item>
+    <item suffix="2_3_dlg_end_1_burns">¡Lo tengo, Smithers! Si estos necios están desesperados por tirar su dinero, ¡más vale que lo tiren directamente en mis bolsillos!</item>
+    <item suffix="2_3_dlg_end_2_smithers">Es muy astuto, señor, aunque los vecinos podrían sospechar si usted empieza de repente a organizar una promoción de Viernes negro.</item>
+    <item suffix="2_3_dlg_end_3_burns">¿Quién ha dicho que vaya a organizarla yo? Tráigame mi bigote postizo, Smithers. Es hora de hacerle una visita al Alcalde Quimby.</item>
     <item suffix="3_1_name">Regreso al Viernes negro III</item>
     <item suffix="3_2_obj_1">Hacer que el Alcalde Quimby culpe a los ciudadanos</item>
     <item suffix="3_2_obj_2">Hacer que el Sr. Snrub promocione las Fichas de oro</item>
@@ -112984,7 +112987,7 @@ Mr. Correoso V</item>
     <item suffix="3_3_dlg_start_4_quimby">¡Ja, ja! Sí, bueno, eh, ¡eso eran inversiones en infraestructuras! ¡La cuestión es que nuestra única esperanza es que vosotros, idiotas, compréis hasta caer rendidos este Viernes negro y salvéis nuestra economía!</item>
     <item suffix="3_3_dlg_start_5_snrub">¡Hola! Me llamo Sr. Snrub y vengo de... ¡algún lugar muy lejano! Sí, eso servirá.</item>
     <item suffix="3_3_dlg_start_6_homer">¡Ooh, un extraño misterioso! ¡Ya confío plenamente en él!</item>
-    <item suffix="3_3_dlg_start_7_snrub">En lugar de usar aburrido y sucio dinero en efectivo para vuestras compras del Viernes negro, ¡os propongo que ME cambiéis todo vuestro dinero por relucientes Fichas de oro nuevas! ¡Podréis usarlas para comprar todo lo que queráis!</item>
+    <item suffix="3_3_dlg_start_7_snrub">En lugar de usar aburrido y sucio dinero en efectivo para vuestras compras del Viernes negro, ¡os propongo que me cambiéis todo vuestro dinero por relucientes Fichas de oro nuevas! ¡Podréis usarlas para comprar todo lo que queráis!</item>
     <item suffix="3_3_dlg_start_8_wiggum">A ver: ¿nosotros le damos dinero de verdad y usted nos da monedas de recreativa? ¡Apúnteme!</item>
     <item suffix="3_3_dlg_end_1_smithers">*Susurrando* Señor, no me puedo creer que ese bigote haya funcionado de verdad. ¡Están vaciando sus cuentas bancarias!</item>
     <item suffix="3_3_dlg_end_2_snrub">¡Pues claro que ha funcionado, Smithers! En Viernes negro podrías venderles a estos imbéciles una bolsa de tierra si le pegas una pegatina brillante.</item>
@@ -112992,7 +112995,8 @@ Mr. Correoso V</item>
     <item suffix="4_1_name">Regreso al Viernes negro IV</item>
     <item suffix="4_2_obj_1">Hacer que Lisa intente explicar economía básica</item>
     <item suffix="4_2_obj_2">Hacer que el Sr. Snrub fabrique más fichas sin valor</item>
-    <item suffix="4_2_obj_3">Hacer que Homer muerda una ficha para comprobar si es de chocolate</item>
+    <item suffix="4_2_obj_3">Hacer que Ralph muerda una ficha para comprobar si es de chocolate</item>
+    <item suffix="4_2_obj_3_fallback">Hacer que Homer muerda una ficha para comprobar si es de chocolate</item>
     <item suffix="4_3_dlg_start_1_lisa">¡Alto! ¡Todos quietos! ¡¿En serio estáis cambiando dinero estadounidense de verdad por monedas de plástico barato?! ¡Es una estafa evidente! ¡Y está clarísimo que el Sr. Snrub es simplemente el Sr. Burns con bigote!</item>
     <item suffix="4_3_dlg_start_2_snrub">¡Absurdo! ¡Me llamo Snrub! ¡S-N-R-U-B! Ahora bien, jovencita, ¡está claro que no comprendes las ENORMES ventajas de las Fichas de oro!</item>
     <item suffix="4_3_dlg_start_3_lisa">Di una.</item>
@@ -113014,12 +113018,12 @@ Mr. Correoso V</item>
     <item suffix="5_3_dlg_start_4_quimby">Eh, ejem, ¡considérelo una donación de campaña, Sr. Snrub! ¡Pero calme a estos lunáticos antes de que quemen el centro comercial!</item>
     <item suffix="5_3_dlg_start_5_snrub">Hum. Muy bien. ¡Atención, turba enfurecida! ¡No necesitáis dinero para conseguir más Fichas de oro!</item>
     <item suffix="5_3_dlg_start_6_lenny">¿No?</item>
-    <item suffix="5_3_dlg_start_7_snrub">¡No! ¡A partir de ahora mismo, podéis ganar Fichas de oro ILIMITADAS simplemente realizando una serie de tareas de cuatro horas completamente aleatorias y sin sentido por la ciudad!</item>
+    <item suffix="5_3_dlg_start_7_snrub">¡No! ¡A partir de ahora mismo, podéis ganar Fichas de oro ILIMITADAS simplemente realizando una serie de tareas completamente aleatorias y sin sentido por la ciudad!</item>
     <item suffix="5_3_dlg_start_8_homer">Espera un segundo... ¿hacer tareas aleatorias y sin sentido durante horas solo para ganar una moneda falsa que gastar en cosas que no necesitamos?</item>
     <item suffix="5_3_dlg_start_9_lisa">¿No te suena sospechosamente familiar?</item>
     <item suffix="5_3_dlg_start_10_homer">¡Qué va! ¡En absoluto! ¡Vamos todos, a trabajar!</item>
     <item suffix="5_3_dlg_end_1_burns">¡Ja! ¡Funcionó! ¡La ciudad está calmada, los federales se olvidaron de mi convención de seguridad y soy más rico que nunca!</item>
     <item suffix="5_3_dlg_end_2_smithers">Es usted un genio, señor. Aunque, ¿qué van a comprar exactamente con todas esas fichas que están ganando?</item>
-    <item suffix="5_3_dlg_end_3_burns">Oh, no sé. Trastos viejos de mi desván, cajas misteriosas, quizá un monorraíl seminuevo. ¡Que comience la locura del Viernes negro!</item>
+    <item suffix="5_3_dlg_end_3_burns">Oh, no sé. Trastos viejos de mi desván, cajas misteriosas, quizá luz solar en cuanto vuelva a poner en marcha mi bloqueador de sol. ¡Que comience la locura del Viernes negro!</item>
   </group>
 </sbtp>

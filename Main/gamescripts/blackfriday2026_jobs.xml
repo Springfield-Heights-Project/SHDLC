@@ -26,14 +26,15 @@
 		<DataID id="300021" name="BF2026_SecretlyBribeQuimby" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
 		<DataID id="300022" name="BF2026_CampOutForDeals" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
 		<DataID id="300023" name="BF2026_DepositBlackFridayMoney" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
+		<DataID id="300024" name="BF2026_BiteAToken_Homer" onDeprecated="delete" startDate="BlackFriday2026_Start" endDate="BlackFriday2026_End" />
 	</MasterList>
 	<JobDefaults>
 		<Subland value="Springfield" />
 	</JobDefaults>
 
 	<!-- ==================== DAILY TASK JOBS ==================== -->
-	<!-- Tier 1 Jobs (1h) -->
-	<Job id="300000" name="BF2026_BuyMilk" textpoolName="JOB_BuyMilk_name" time="1h" temp="true">
+	<!-- Tier 1 Jobs (30m) -->
+	<Job id="300000" name="BF2026_BuyMilk" textpoolName="JOB_BuyMilk_name" time="30m" temp="true">
 		<VisibilityRequirements>
 			<Requirement type="active quest" quest="BF2026_DC_T1_BuyMilk" />
 		</VisibilityRequirements>
@@ -42,60 +43,60 @@
 			<ExcludeCharacter name="Apu" />
 		</CharacterGroup>
 	</Job>
-	<Job id="300001" name="BF2026_BuyASquishee" textpoolName="JOB_BuyASquishee_name" time="1h" temp="true">
+	<Job id="300001" name="BF2026_BuyASquishee" textpoolName="JOB_BuyASquishee_name" time="30m" temp="true">
 		<VisibilityRequirements>
 			<Requirement type="active quest" quest="BF2026_DC_T1_BuySquishee" />
 		</VisibilityRequirements>
 		<Group name="KwikEMart" />
 		<CharacterGroup name="Youngster" good="true" skin="" />
 	</Job>
-	<!-- Tier 2 Jobs (2h) -->
-	<Job id="300002" name="BF2026_EatLaffyMeal" textpoolName="JOB_EatLaffyMeal_name" time="2h" temp="true">
+	<!-- Tier 2 Jobs (1h) -->
+	<Job id="300002" name="BF2026_EatLaffyMeal" textpoolName="JOB_EatLaffyMeal_name" time="1h" temp="true">
 		<VisibilityRequirements>
 			<Requirement type="active quest" quest="BF2026_DC_T2_EatLaffyMeal" />
 		</VisibilityRequirements>
 		<Group name="KrustyBurger" />
 		<CharacterGroup name="Youngster" good="true" skin="" />
 	</Job>
-	<Job id="300003" name="BF2026_OrderADoubleShake" textpoolName="JOB_OrderADoubleShake_name" time="2h" temp="true">
+	<Job id="300003" name="BF2026_OrderADoubleShake" textpoolName="JOB_OrderADoubleShake_name" time="1h" temp="true">
 		<VisibilityRequirements>
 			<Requirement type="active quest" quest="BF2026_DC_T2_OrderDoubleShake" />
 		</VisibilityRequirements>
 		<Group name="KrustyBurger" />
 		<CharacterGroup name="Glutton" good="true" skin="" />
 	</Job>
-	<!-- Tier 3 Jobs (4h) -->
-	<Job id="300004" name="BF2026_CheckOutLatestPromo" textpoolName="JOB_CheckOutLatestPromo_name" time="4h" temp="true">
+	<!-- Tier 3 Jobs (2h) -->
+	<Job id="300004" name="BF2026_CheckOutLatestPromo" textpoolName="JOB_CheckOutLatestPromo_name" time="2h" temp="true">
 		<VisibilityRequirements>
 			<Requirement type="active quest" quest="BF2026_DC_T3_CheckOutPromo" />
 		</VisibilityRequirements>
 		<Group name="KrustyBurger" />
 		<CharacterGroup name="NormalSpringfielders" good="true" skin="" />
 	</Job>
-	<Job id="300005" name="BF2026_ComplainAtCheckout" textpoolName="JOB_ComplainAtCheckout_name" time="4h" temp="true">
+	<Job id="300005" name="BF2026_ComplainAtCheckout" textpoolName="JOB_ComplainAtCheckout_name" time="2h" temp="true">
 		<VisibilityRequirements>
 			<Requirement type="active quest" quest="BF2026_DC_T3_ComplainCheckout" />
 		</VisibilityRequirements>
 		<Group name="KwikEMart" />
 		<CharacterGroup name="Pessimist" good="false" skin="" />
 	</Job>
-	<!-- Tier 4 Jobs (4h) -->
-	<Job id="300006" name="BF2026_ForgetWhyTheyWent" textpoolName="JOB_ForgetWhyTheyWent_name" time="4h" temp="true">
+	<!-- Tier 4 Jobs (2h) -->
+	<Job id="300006" name="BF2026_ForgetWhyTheyWent" textpoolName="JOB_ForgetWhyTheyWent_name" time="2h" temp="true">
 		<VisibilityRequirements>
 			<Requirement type="active quest" quest="BF2026_DC_T4_ForgetWhyWent" />
 		</VisibilityRequirements>
 		<Group name="KwikEMart" />
 		<CharacterGroup name="Dimwit" good="true" skin="" />
 	</Job>
-	<Job id="300007" name="BF2026_BrowseLatestReleases" textpoolName="JOB_BrowseLatestReleases_name" time="4h" temp="true">
+	<Job id="300007" name="BF2026_BrowseLatestReleases" textpoolName="JOB_BrowseLatestReleases_name" time="2h" temp="true">
 		<VisibilityRequirements>
 			<Requirement type="active quest" quest="BF2026_DC_T4_BrowseReleases" />
 		</VisibilityRequirements>
 		<Location name="AndroidsDungeon" />
 		<CharacterGroup name="Youngster" good="true" skin="" />
 	</Job>
-	<!-- Tier 5 Jobs (4h-8h) -->
-	<Job id="300008" name="BF2026_ShopForGifts" textpoolName="JOB_ShopForGifts_name" time="8h" temp="true">
+	<!-- Tier 5 Jobs (4h) -->
+	<Job id="300008" name="BF2026_ShopForGifts" textpoolName="JOB_ShopForGifts_name" time="4h" temp="true">
 		<VisibilityRequirements>
 			<Requirement type="active quest" quest="BF2026_DC_T5_ShopForGifts" />
 		</VisibilityRequirements>
@@ -238,8 +239,22 @@
 	<Job id="300019" name="BF2026_BiteAToken" textpoolName="JOB_BF2026_BiteAToken_name" time="4h" temp="true">
 		<VisibilityRequirements>
 			<Requirement type="active quest" quest="BlackToTheFuture_4" />
+			<Requirement type="characterunlocked" name="Ralph" />
 		</VisibilityRequirements>
 		<Location>
+			<Building name="SpringfieldMall" />
+			<Building name="WiggumHouse" />
+			<Group name="BrownHouse" />
+		</Location>
+		<Character name="Ralph" good="true" />
+	</Job>
+	<Job id="300024" name="BF2026_BiteAToken_Homer" textpoolName="JOB_BF2026_BiteAToken_name" time="4h" temp="true">
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="BlackToTheFuture_4" />
+			<Requirement type="characterunlocked" name="Ralph" not="true" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="SpringfieldMall" />
 			<Group name="SimpsonHouses" />
 			<Group name="BrownHouse" />
 		</Location>
