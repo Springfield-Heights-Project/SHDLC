@@ -490,8 +490,8 @@
 		<Action type="dialogue" character="happylittleelf_leopold" text="QST_ProjectAfterParty01_3_dlg_Start_8_Leopold" revealSpeed="medium" />
 		<Action type="dialogue" character="happylittleelf_bismuth" text="QST_ProjectAfterParty01_3_dlg_Start_9_Bismuth" revealSpeed="medium" />
 		<Action type="dialogue" character="Homer" text="QST_ProjectAfterParty01_3_dlg_Start_10_Homer" revealSpeed="medium" />
-		<Action type="reparseBuildMenu" />
 		<Action type="recommendation" recType="Event" eventName="SET_Winter2014_name" name="XMAS2014ScriptObject_Pt2" />
+		<Action type="reparseBuildMenu" />
 	</ProjectAfterParty01_Start>
 	<ProjectAfterParty01_End>
 		<Action type="dialogue" character="happylittleelf_bismuth" text="QST_ProjectAfterParty01_3_dlg_End_1_Bismuth" revealSpeed="medium" />
@@ -546,8 +546,8 @@
 		<Action type="checkRequirements">
 			<Requirement type="quest" quest="ProjectAfterParty01" />
 			<False>
-				<Action type="reparseBuildMenu" />
 				<Action type="recommendation" recType="Event" eventName="SET_Winter2014_name" name="XMAS2014ScriptObject_Pt2" />
+				<Action type="reparseBuildMenu" />
 			</False>
 		</Action>
 	</ProjectAfterParty02_End>

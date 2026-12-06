@@ -399,8 +399,8 @@
 		<Action type="notification" button="UI_OK" title="UI_OfflineReward_title" text="UI_Reward_Elves" icon="ICO_XMAS2014_Prize_4Elves_LG" />
 	</ElfRegulation_SpawnElves>
 	<RecomendationToyWorkshopDone>
-		<Action type="reparseBuildMenu" />
 		<Action type="recommendation" recType="Event" eventName="SET_Winter2014_name" name="XMAS2014ScriptObject" />
+		<Action type="reparseBuildMenu" />
 	</RecomendationToyWorkshopDone>
 	<JingleBellWreck02_Start>
 		<Action type="runScript" script="LaunchGuidePanel" package="XMAS2014_Scripts" />
