@@ -1,0 +1,321 @@
+<StoreMenuIncludes>
+  <AutoIncludes>
+    <ObjectSetXMAS2014_SantasVillage>
+      <ObjectSet name="XMAS2014_SantasVillage" />
+    </ObjectSetXMAS2014_SantasVillage>
+    <ObjectSetXMAS2014_SantasVillage_Limited>
+      <ObjectSet name="XMAS2014_SantasVillage_Limited" />
+    </ObjectSetXMAS2014_SantasVillage_Limited>
+    <ObjectSetXMAS2014_TheGrumple>
+      <ObjectSet name="XMAS2014_TheGrumple" />
+    </ObjectSetXMAS2014_TheGrumple>
+    <ObjectSetXMAS2014_EbenezerBurns>
+      <ObjectSet name="XMAS2014_EbenezerBurns" />
+    </ObjectSetXMAS2014_EbenezerBurns>
+    <ObjectSetXMAS2014_Costingtons>
+      <ObjectSet name="XMAS2014_Costingtons" />
+    </ObjectSetXMAS2014_Costingtons>
+    <ObjectSetXMAS2014_SantaSuit>
+      <ObjectSet name="XMAS2014_SantaSuit" />
+    </ObjectSetXMAS2014_SantaSuit>
+    <ObjectSetXMAS2014_SkiLift>
+      <ObjectSet name="XMAS2014_SkiLift" />
+    </ObjectSetXMAS2014_SkiLift>
+    <ObjectSetXMAS2014_SkiLift_Limited>
+      <ObjectSet name="XMAS2014_SkiLift_Limited" />
+    </ObjectSetXMAS2014_SkiLift_Limited>
+    <ObjectSetXMAS2014_KingWintersCave>
+      <ObjectSet name="XMAS2014_KingWintersCave" />
+    </ObjectSetXMAS2014_KingWintersCave>
+    <ObjectSetXMAS2014_KingWintersCave_Limited>
+      <ObjectSet name="XMAS2014_KingWintersCave_Limited" />
+    </ObjectSetXMAS2014_KingWintersCave_Limited>
+    <ObjectSetXMAS2014_SnowMonster>
+      <ObjectSet name="XMAS2014_SnowMonster" />
+    </ObjectSetXMAS2014_SnowMonster>
+    <ObjectSetXMAS2014_Zutroy>
+      <ObjectSet name="XMAS2014_Zutroy" />
+    </ObjectSetXMAS2014_Zutroy>
+    <ObjectSetXMAS2014_MrPlow>
+      <ObjectSet name="XMAS2014_MrPlow" />
+    </ObjectSetXMAS2014_MrPlow>
+    <ObjectSetXMAS2014_PlowKing>
+      <ObjectSet name="XMAS2014_PlowKing" />
+    </ObjectSetXMAS2014_PlowKing>
+    <ObjectSetXMAS2014_TheYesGuy>
+      <ObjectSet name="XMAS2014_TheYesGuy" />
+    </ObjectSetXMAS2014_TheYesGuy>
+    <ObjectSetXMAS2014_GiuseppesWorkshop>
+      <ObjectSet name="XMAS2014_GiuseppesWorkshop" />
+    </ObjectSetXMAS2014_GiuseppesWorkshop>
+    <ObjectSetXMAS2014_ToyWorkshop>
+      <ObjectSet name="XMAS2014_ToyWorkshop" />
+    </ObjectSetXMAS2014_ToyWorkshop>
+    <ObjectSetXMAS2014_Decorated_FrinksLab>
+      <ObjectSet name="XMAS2014_Decorated_FrinksLab" />
+    </ObjectSetXMAS2014_Decorated_FrinksLab>
+    <ObjectSetXMAS2014_Decorated_FrinksLab_Limited>
+      <ObjectSet name="XMAS2014_Decorated_FrinksLab_Limited" />
+    </ObjectSetXMAS2014_Decorated_FrinksLab_Limited>
+    <ObjectSetXMAS2014_Decorated_KrabappelApartment>
+      <ObjectSet name="XMAS2014_Decorated_KrabappelApartment" />
+    </ObjectSetXMAS2014_Decorated_KrabappelApartment>
+    <ObjectSetXMAS2014_Decorated_KrabappelApartment_Limited>
+      <ObjectSet name="XMAS2014_Decorated_KrabappelApartment_Limited" />
+    </ObjectSetXMAS2014_Decorated_KrabappelApartment_Limited>
+    <ObjectSetXMAS2014_Decorated_MuntzHouse>
+      <ObjectSet name="XMAS2014_Decorated_MuntzHouse" />
+    </ObjectSetXMAS2014_Decorated_MuntzHouse>
+    <ObjectSetXMAS2014_Decorated_MuntzHouse_Limited>
+      <ObjectSet name="XMAS2014_Decorated_MuntzHouse_Limited" />
+    </ObjectSetXMAS2014_Decorated_MuntzHouse_Limited>
+    <ObjectSetXMAS2014_Decorated_VolcanoLair>
+      <ObjectSet name="XMAS2014_Decorated_VolcanoLair" />
+    </ObjectSetXMAS2014_Decorated_VolcanoLair>
+    <ObjectSetXMAS2014_Decorated_VolcanoLair_Limited>
+      <ObjectSet name="XMAS2014_Decorated_VolcanoLair_Limited" />
+    </ObjectSetXMAS2014_Decorated_VolcanoLair_Limited>
+    <ObjectSetXMAS2014_ClausCo>
+      <ObjectSet name="XMAS2014_ClausCo" />
+    </ObjectSetXMAS2014_ClausCo>
+    <ObjectSetXMAS2014_ClausCo_Limited>
+      <ObjectSet name="XMAS2014_ClausCo_Limited" />
+    </ObjectSetXMAS2014_ClausCo_Limited>
+    <ObjectSetXMAS2014_EggNogBar>
+      <ObjectSet name="XMAS2014_EggNogBar" />
+    </ObjectSetXMAS2014_EggNogBar>
+    <ObjectSetXMAS2014_EggNogBar_Limited>
+      <ObjectSet name="XMAS2014_EggNogBar_Limited" />
+    </ObjectSetXMAS2014_EggNogBar_Limited>
+    <ObjectSetXMAS2014_SantasWorkshop>
+      <ObjectSet name="XMAS2014_SantasWorkshop" />
+    </ObjectSetXMAS2014_SantasWorkshop>
+    <ObjectSetXMAS2014_SantasWorkshop_Limited>
+      <ObjectSet name="XMAS2014_SantasWorkshop_Limited" />
+    </ObjectSetXMAS2014_SantasWorkshop_Limited>
+    <ObjectSetXMAS2014_HappyElvesRide>
+      <ObjectSet name="XMAS2014_HappyElvesRide" />
+    </ObjectSetXMAS2014_HappyElvesRide>
+    <ObjectSetXMAS2014_HappyElvesRide_Limited>
+      <ObjectSet name="XMAS2014_HappyElvesRide_Limited" />
+    </ObjectSetXMAS2014_HappyElvesRide_Limited>
+    <ObjectSetXMAS2014_HelterShelter>
+      <ObjectSet name="XMAS2014_HelterShelter" />
+    </ObjectSetXMAS2014_HelterShelter>
+    <ObjectSetXMAS2014_HelterShelter_Limited>
+      <ObjectSet name="XMAS2014_HelterShelter_Limited" />
+    </ObjectSetXMAS2014_HelterShelter_Limited>
+    <ObjectSetXMAS2014_SpringfieldSkatingRink>
+      <ObjectSet name="XMAS2014_SpringfieldSkatingRink" />
+    </ObjectSetXMAS2014_SpringfieldSkatingRink>
+    <ObjectSetXMAS2014_SpringfieldSkatingRink_Limited>
+      <ObjectSet name="XMAS2014_SpringfieldSkatingRink_Limited" />
+    </ObjectSetXMAS2014_SpringfieldSkatingRink_Limited>
+    <ObjectSetXMAS2014_SpringfieldMall>
+      <ObjectSet name="XMAS2014_SpringfieldMall" />
+    </ObjectSetXMAS2014_SpringfieldMall>
+    <ObjectSetXMAS2014_SpringfieldMall_Limited>
+      <ObjectSet name="XMAS2014_SpringfieldMall_Limited" />
+    </ObjectSetXMAS2014_SpringfieldMall_Limited>
+    <ObjectSetXMAS2014_IcePalace>
+      <ObjectSet name="XMAS2014_IcePalace" />
+    </ObjectSetXMAS2014_IcePalace>
+    <ObjectSetXMAS2014_Decorated_FestiveMansionOfSolidGold>
+      <ObjectSet name="XMAS2014_Decorated_FestiveMansionOfSolidGold" />
+    </ObjectSetXMAS2014_Decorated_FestiveMansionOfSolidGold>
+    <ObjectSetXMAS2014_FestiveLawnBell>
+      <ObjectSet name="XMAS2014_FestiveLawnBell" />
+    </ObjectSetXMAS2014_FestiveLawnBell>
+    <ObjectSetXMAS2014_FestiveFancyLawnBell>
+      <ObjectSet name="XMAS2014_FestiveFancyLawnBell" />
+    </ObjectSetXMAS2014_FestiveFancyLawnBell>
+    <ObjectSetXMAS2014_FestiveTrashcanFire>
+      <ObjectSet name="XMAS2014_FestiveTrashcanFire" />
+    </ObjectSetXMAS2014_FestiveTrashcanFire>
+    <ObjectSetXMAS2014_LampPostFestiveBell>
+      <ObjectSet name="XMAS2014_LampPostFestiveBell" />
+    </ObjectSetXMAS2014_LampPostFestiveBell>
+    <ObjectSetXMAS2014_LampPostFestiveBow>
+      <ObjectSet name="XMAS2014_LampPostFestiveBow" />
+    </ObjectSetXMAS2014_LampPostFestiveBow>
+    <ObjectSetXMAS2014_LampPostFestiveWreath>
+      <ObjectSet name="XMAS2014_LampPostFestiveWreath" />
+    </ObjectSetXMAS2014_LampPostFestiveWreath>
+    <ObjectSetXMAS2014_SantasLittleHelperSnowdog>
+      <ObjectSet name="XMAS2014_SantasLittleHelperSnowdog" />
+    </ObjectSetXMAS2014_SantasLittleHelperSnowdog>
+    <ObjectSetXMAS2014_SnowballIISnowcat>
+      <ObjectSet name="XMAS2014_SnowballIISnowcat" />
+    </ObjectSetXMAS2014_SnowballIISnowcat>
+    <ObjectSetXMAS2014_HomerSnowman>
+      <ObjectSet name="XMAS2014_HomerSnowman" />
+    </ObjectSetXMAS2014_HomerSnowman>
+    <ObjectSetXMAS2014_LisaSnowman>
+      <ObjectSet name="XMAS2014_LisaSnowman" />
+    </ObjectSetXMAS2014_LisaSnowman>
+    <ObjectSetXMAS2014_BartSnowman>
+      <ObjectSet name="XMAS2014_BartSnowman" />
+    </ObjectSetXMAS2014_BartSnowman>
+    <ObjectSetXMAS2014_MargeSnowman>
+      <ObjectSet name="XMAS2014_MargeSnowman" />
+    </ObjectSetXMAS2014_MargeSnowman>
+    <ObjectSetXMAS2014_MaggieSnowman>
+      <ObjectSet name="XMAS2014_MaggieSnowman" />
+    </ObjectSetXMAS2014_MaggieSnowman>
+    <ObjectSetXMAS2014_DuffBeerTree>
+      <ObjectSet name="XMAS2014_DuffBeerTree" />
+    </ObjectSetXMAS2014_DuffBeerTree>
+    <ObjectSetXMAS2014_IceGod>
+      <ObjectSet name="XMAS2014_IceGod" />
+    </ObjectSetXMAS2014_IceGod>
+    <ObjectSetXMAS2014_IceFence>
+      <ObjectSet name="XMAS2014_IceFence" />
+    </ObjectSetXMAS2014_IceFence>
+    <ObjectSetXMAS2014_PlowKingsPlow>
+      <ObjectSet name="XMAS2014_PlowKingsPlow" />
+    </ObjectSetXMAS2014_PlowKingsPlow>
+    <ObjectSetXMAS2014_FeverCabin>
+      <ObjectSet name="XMAS2014_FeverCabin" />
+    </ObjectSetXMAS2014_FeverCabin>
+    <ObjectSetXMAS2014_HomerFeverSnowman>
+      <ObjectSet name="XMAS2014_HomerFeverSnowman" />
+    </ObjectSetXMAS2014_HomerFeverSnowman>
+    <ObjectSetXMAS2014_BurnsFeverSnowman>
+      <ObjectSet name="XMAS2014_BurnsFeverSnowman" />
+    </ObjectSetXMAS2014_BurnsFeverSnowman>
+    <ObjectSetXMAS2014_HolidayTree>
+      <ObjectSet name="XMAS2014_HolidayTree" />
+    </ObjectSetXMAS2014_HolidayTree>
+    <ObjectSetXMAS2014_PresentDepot>
+      <ObjectSet name="XMAS2014_PresentDepot" />
+    </ObjectSetXMAS2014_PresentDepot>
+    <ObjectSetXMAS2014_ElfHome>
+      <ObjectSet name="XMAS2014_ElfHome" />
+    </ObjectSetXMAS2014_ElfHome>
+    <ObjectSetXMAS2014_HolidayTotemPole>
+      <ObjectSet name="XMAS2014_HolidayTotemPole" />
+    </ObjectSetXMAS2014_HolidayTotemPole>
+    <ObjectSetXMAS2014_SmallIsland1>
+      <ObjectSet name="XMAS2014_SmallIsland1" />
+    </ObjectSetXMAS2014_SmallIsland1>
+    <ObjectSetXMAS2014_SmallIsland2>
+      <ObjectSet name="XMAS2014_SmallIsland2" />
+    </ObjectSetXMAS2014_SmallIsland2>
+    <ObjectSetXMAS2014_SmallIsland3>
+      <ObjectSet name="XMAS2014_SmallIsland3" />
+    </ObjectSetXMAS2014_SmallIsland3>
+    <ObjectSetXMAS2014_CrateOfFireworks>
+      <ObjectSet name="XMAS2014_CrateOfFireworks" />
+    </ObjectSetXMAS2014_CrateOfFireworks>
+    <ObjectSetXMAS2014_PinwheelFirework>
+      <ObjectSet name="XMAS2014_PinwheelFirework" />
+    </ObjectSetXMAS2014_PinwheelFirework>
+    <ObjectSetXMAS2014_FireworksBarge>
+      <ObjectSet name="XMAS2014_FireworksBarge" />
+    </ObjectSetXMAS2014_FireworksBarge>
+  </AutoIncludes>
+  <Categories>
+    <Category name="XMAS2014" title="SET_Winter2014_name" icon="ICO_XMAS2014_Store" disabledIcon="ICO_STOR_SpecialEvent_Off" emptyText="UI_StoreEmpty" sortList="false" newestFirst="false" eventCategory="true">
+      <Requirements>
+        <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <ObjectSet name="XMAS2014_GearPacks" />
+      <ObjectSet name="XMAS2014_HolidayTotemPole" />
+      <ObjectSet name="XMAS2014_BartSnowman" />
+      <ObjectSet name="XMAS2014_HappyElvesRide" />
+      <ObjectSet name="XMAS2014_HappyElvesRide_Limited" />
+      <ObjectSet name="XMAS2014_BurnsFeverSnowman" />
+      <ObjectSet name="XMAS2014_PresentDepot" />
+      <ObjectSet name="XMAS2014_Costingtons" />
+      <ObjectSet name="XMAS2014_TheGrumple" />
+      <ObjectSet name="XMAS2014_TheYesGuy" />
+      <ObjectSet name="XMAS2014_SantasVillage" />
+      <ObjectSet name="XMAS2014_SantasVillage_Limited" />
+      <ObjectSet name="XMAS2014_DuffBeerTree" />
+      <ObjectSet name="XMAS2014_EbenezerBurns" />
+      <ObjectSet name="XMAS2014_FirstEverChristmasTree" />
+      <ObjectSet name="XMAS2014_EggNogBar" />
+      <ObjectSet name="XMAS2014_EggNogBar_Limited" />
+      <ObjectSet name="XMAS2014_ElfPortal" />
+      <ObjectSet name="XMAS2014_ElfHome" />
+      <ObjectSet name="XMAS2014_ElfCannon" />
+      <ObjectSet name="XMAS2014_FestiveLawnBell" />
+      <ObjectSet name="XMAS2014_Decorated_FestiveWolfcastlesMansion" />
+      <ObjectSet name="XMAS2014_FestiveTrashcanFire" />
+      <ObjectSet name="XMAS2014_FestiveLightPlunger" />
+      <ObjectSet name="XMAS2014_GiantSnowGlobe" />
+      <ObjectSet name="XMAS2014_Decorated_FestiveMansionOfSolidGold" />
+      <ObjectSet name="XMAS2014_KingWintersCave" />
+      <ObjectSet name="XMAS2014_KingWintersCave_Limited" />
+      <ObjectSet name="XMAS2014_HomerSnowman" />
+      <ObjectSet name="XMAS2014_HomerFeverSnowman" />
+      <ObjectSet name="XMAS2014_IceGod" />
+      <ObjectSet name="XMAS2014_IceFence" />
+      <ObjectSet name="XMAS2014_IcePalace" />
+      <ObjectSet name="XMAS2014_IceTileBundle" />
+      <ObjectSet name="XMAS2014_Decorated_FestiveCompound" />
+      <ObjectSet name="XMAS2014_Decorated_FestiveCrazyCatHouse" />
+      <ObjectSet name="XMAS2014_Decorated_FestiveHouseboat" />
+      <ObjectSet name="XMAS2014_Decorated_FestiveApusApartment" />
+      <ObjectSet name="XMAS2014_Decorated_KrabappelApartment" />
+      <ObjectSet name="XMAS2014_Decorated_KrabappelApartment_Limited" />
+      <ObjectSet name="XMAS2014_HolidayTree" />
+      <ObjectSet name="XMAS2014_Decorated_FestiveSanjaysHouse" />
+      <ObjectSet name="XMAS2014_Decorated_FrinksLab" />
+      <ObjectSet name="XMAS2014_Decorated_FrinksLab_Limited" />
+      <ObjectSet name="XMAS2014_Decorated_FestiveBurnsManor" />
+      <ObjectSet name="XMAS2014_ClausCo" />
+      <ObjectSet name="XMAS2014_ClausCo_Limited" />
+      <ObjectSet name="XMAS2014_SantaSuit" />
+      <ObjectSet name="XMAS2014_ChristmasFloat" />
+      <ObjectSet name="XMAS2014_NativityScene" />
+      <ObjectSet name="XMAS2014_Decorated_VolcanoLair" />
+      <ObjectSet name="XMAS2014_Decorated_VolcanoLair_Limited" />
+      <ObjectSet name="XMAS2014_SmallIsland1" />
+      <ObjectSet name="XMAS2014_SmallIsland2" />
+      <ObjectSet name="XMAS2014_SmallIsland3" />
+      <ObjectSet name="XMAS2014_FeverCabin" />
+      <ObjectSet name="XMAS2014_FestiveHotDrinkStand" />
+      <ObjectSet name="XMAS2014_LampPostFestiveBell" />
+      <ObjectSet name="XMAS2014_LampPostFestiveWreath" />
+      <ObjectSet name="XMAS2014_LampPostFestiveBow" />
+      <ObjectSet name="XMAS2014_LisaSnowman" />
+      <ObjectSet name="XMAS2014_LollipopFlowers" />
+      <ObjectSet name="XMAS2014_MaggieSnowman" />
+      <ObjectSet name="XMAS2014_MargeSnowman" />
+      <ObjectSet name="XMAS2014_MrPlow" />
+      <ObjectSet name="XMAS2014_PinwheelFirework" />
+      <ObjectSet name="XMAS2014_NorthPoleMonorailExtension" />
+      <ObjectSet name="XMAS2014_Decorated_MuntzHouse" />
+      <ObjectSet name="XMAS2014_Decorated_MuntzHouse_Limited" />
+      <ObjectSet name="XMAS2014_NorthPoleStationBundle" />
+      <ObjectSet name="XMAS2014_NorthPoleStation" />
+      <ObjectSet name="XMAS2014_HelterShelter" />
+      <ObjectSet name="XMAS2014_HelterShelter_Limited" />
+      <ObjectSet name="XMAS2014_NorthPoleMonorailExtension3" />
+      <ObjectSet name="XMAS2014_PlowKingsPlow" />
+      <ObjectSet name="XMAS2014_SantasLittleHelperSnowdog" />
+      <ObjectSet name="XMAS2014_SkiLift" />
+      <ObjectSet name="XMAS2014_SkiLift_Limited" />
+      <ObjectSet name="XMAS2014_SnowMonster" />
+      <ObjectSet name="XMAS2014_PlowKing" />
+      <ObjectSet name="XMAS2014_SnowballIISnowcat" />
+      <ObjectSet name="XMAS2014_ToyWorkshop" />
+      <ObjectSet name="XMAS2014_MarshmallowTree" />
+      <ObjectSet name="XMAS2014_SpringfieldMall" />
+      <ObjectSet name="XMAS2014_SpringfieldMall_Limited" />
+      <ObjectSet name="XMAS2014_SpringfieldSkatingRink" />
+      <ObjectSet name="XMAS2014_SpringfieldSkatingRink_Limited" />
+      <ObjectSet name="XMAS2014_NorthPoleMonorailExtension4" />
+      <ObjectSet name="XMAS2014_MurderedSnowman" />
+      <ObjectSet name="XMAS2014_FestiveFancyLawnBell" />
+      <ObjectSet name="XMAS2014_CrateOfFireworks" />
+      <ObjectSet name="XMAS2014_FireworksBarge" />
+      <ObjectSet name="XMAS2014_GiuseppesWorkshop" />
+      <ObjectSet name="XMAS2014_SantasWorkshop" />
+      <ObjectSet name="XMAS2014_SantasWorkshop_Limited" />
+      <ObjectSet name="XMAS2014_NorthPoleMonorailExtension2" />
+      <ObjectSet name="XMAS2014_Zutroy" />
+    </Category>
+  </Categories>
+</StoreMenuIncludes>

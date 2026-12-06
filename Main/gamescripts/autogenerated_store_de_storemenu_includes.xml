@@ -3,5 +3,8 @@
     <ObjectSetShatteredDreamsMysteryBox_StrangeCity>
       <ObjectSet name="ShatteredDreamsMysteryBox_StrangeCity" />
     </ObjectSetShatteredDreamsMysteryBox_StrangeCity>
+    <ObjectSetXMAS2014_ShatteredDreamsMysteryBox_Xmas>
+      <ObjectSet name="XMAS2014_ShatteredDreamsMysteryBox_Xmas" />
+    </ObjectSetXMAS2014_ShatteredDreamsMysteryBox_Xmas>
   </AutoIncludes>
 </StoreMenuIncludes>
