@@ -456,6 +456,15 @@ Ayak Sürüyen Zombi</item>
     <item suffix="blackfriday2021_title">Kara Cuma 2021</item>
     <item suffix="blackfriday2022_title">Kara Cuma 2022</item>
     <item suffix="blackfriday2023_title">Kara Cuma 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Kara Cuma Gizem Kutuları şimdi Mağaza'da! 31 Aralık'a kadar kutu başına 1 Altın Jeton harcayarak kutuları açabilirsin.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Kara Cuma Gizem Kutuları Geldi!</item>
+    <item suffix="blackfriday2026_boxeslocked">27 Kasım'da Açılır!</item>
+    <item suffix="blackfriday2026_boxespreview_body">Gizem Kutularını şimdi Mağaza'da incele ve 27 Kasım'dan itibaren Altın Jetonlarını harca!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Kara Cuma Gizem Kutuları</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Altın Jeton kazanmak için her gün 5 adede kadar özel Günlük Görev tamamla—sonraki görevler daha fazla ödül verir! Görevler her gece yarısı sıfırlanır.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Kara Cuma Etkinliği Açıldı!</item>
+    <item suffix="blackfriday2026_storeinfo">Günlük Görevlerden Altın Jeton kazan ve bunları Gizem Kutularında harca!</item>
+    <item suffix="blackfriday2026_storetitle">Kara Cuma 2026</item>
     <item suffix="blackfriday_shortcutinfo">Kara Cuma Promosyonu!</item>
     <item suffix="blackfridaydealin">Kara Cuma Teklifi:</item>
     <item suffix="blackhistory_24hourexpiry_text">Siyahi Tarihi {1}sa:{2}dk sonra sona eriyor! Elini çabuk tut! Bitirmek için hâlâ vaktin var!</item>
@@ -1574,11 +1583,13 @@ Satın Alma Tamamlandı!</item>
     <item suffix="feb2014_wheel_youwon">Eşya envanterine yerleştirildi:</item>
     <item suffix="feds_floatingtext">Güle Güle {0} Tarafından Çağrılan Federal Ajan</item>
     <item suffix="fedsbutton_systemmessage">Arkadaşının kasabasına bir Federal çağırmak için Fed düğmesini kullan! Federaller bonus para kazanır!</item>
+    <item suffix="fedsbutton_tip">Arkadaşının kasabasına bir Federal çağırmak için Fed düğmesini kullan!</item>
     <item suffix="fedscleared_systemmessage">Tüm Federaller kovuldu, şehrin güvende. Şimdilik…</item>
     <item suffix="fedsfull_body">Bu kasaba şu anda Federal kaynıyor! Daha sonra tekrar gel veya başkalarının şehirlerine Federalleri çağır.</item>
     <item suffix="fedsfull_title">Çok Fazla Federal!</item>
     <item suffix="fedsintown_systemmessage">Bir arkadaşın, Springfield'ini araştırmaları için federalleri gönderdi! Onları temizlemek için üstlerine dokun!</item>
     <item suffix="fedsinvestigating_systemmessage">Federaller yasa dışı göçmenliği araştırıyor.</item>
+    <item suffix="fedsinvestigating_label">Kalan Federaller:</item>
     <item suffix="fedsredirect_systemmessage">Onları başka birinin kasabasına yönlendirsen iyi olur</item>
     <item suffix="fertilizer_plural">Gübre</item>
     <item suffix="fertilizer_singular">Gübre</item>
@@ -5548,8 +5559,8 @@ Bu, GNU Kütüphanesi Genel Kamu Lisansı'nın Türkçe diline yapılmış gayri
     <item suffix="stateofdespair_title">Umutsuzluk Eyaleti</item>
     <item suffix="statues">Heykeller</item>
     <item suffix="statustitletext_name">Saldır</item>
-    <item suffix="statustitletext_pt2_ptone">Kış 2014 Bölüm 2 Ödülleri</item>
-    <item suffix="statustitletext_ptone">Kış 2014 Bölüm 1 Ödülleri</item>
+    <item suffix="statustitletext_pt2_ptone">Kış 2026 Bölüm 2 Ödülleri</item>
+    <item suffix="statustitletext_ptone">Kış 2026 Bölüm 1 Ödülleri</item>
     <item suffix="steaster_promopanel_gilbubble">İrlanda kavgası birleşmeyle alakalıdır. Ne kötü gidebilir ki?</item>
     <item suffix="stonecutters_friendaction">Casus Kameralar</item>
     <item suffix="stonecutters_friendtip">Arkadaşlarını gözetlemek ve Amblemler kazanmak için binalara dokun!</item>
@@ -8272,7 +8283,7 @@ ZİHİNSİZCE YÜKSELTMEYE DEVAM</item>
     <item suffix="xmas2014_prizes_pt2_countdown">Fırsatın varken al! Bitiş tarihi:</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Arkadaşlarından çan topla!</item>
     <item suffix="xmas2014_spawnselves">Elf Üretir</item>
-    <item suffix="xmas2014_title">Kış 2014</item>
+    <item suffix="xmas2014_title">Kış 2026</item>
     <item suffix="xmas2014calender_datelocked">Daha sonraki bir gün tekrar bak</item>
     <item suffix="xmas2014calender_dec03">Aralık 3'te Açılır</item>
     <item suffix="xmas2014calender_dec04">Aralık 4'te Açılır</item>
@@ -8295,13 +8306,13 @@ ZİHİNSİZCE YÜKSELTMEYE DEVAM</item>
     <item suffix="xmas2014guidepanel2_panelone">Elfleri yakalamak için üstlerine dokun ve topla "sınır dışı" et!</item>
     <item suffix="xmas2014guidepanel2_panelthree">İnanılmaz ödüller kazanmak için Elf Çanlarını topla!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Daha fazla ateşleme gücü amacıyla topunu yükseltmek için Dişli Çark topla!</item>
-    <item suffix="xmas2014guidepanel2_tip">Etkinlik 14 Ocak 2014'te sona eriyor. O zamana kadar yeterli Elf Çanı toplayabilir misin?</item>
-    <item suffix="xmas2014guidepanel2_title">Kış 2014 Bölüm 2 Kılavuz</item>
+    <item suffix="xmas2014guidepanel2_tip">Etkinlik 18 Ocak 2027'de sona eriyor. O zamana kadar yeterli Elf Çanı toplayabilir misin?</item>
+    <item suffix="xmas2014guidepanel2_title">Kış 2026 Bölüm 2 Kılavuz</item>
     <item suffix="xmas2014guidepanel_panelone">Oyuncak Atölyesi'nde Noel Baba için Hediye Yap.</item>
     <item suffix="xmas2014guidepanel_panelthree">Ödüller! Noel Baba'nın çocuklara Yılbaşına kadar unutacakları oyuncaklar vermesine yardım et.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Ödül ve daha çok hediye için Noel Baba'nın görevlerini tamamla.</item>
-    <item suffix="xmas2014guidepanel_tip">Bölüm 1, 24 Aralık 2014'te sona eriyor. Tüm hediyeleri zamanında yapabilir misin?</item>
-    <item suffix="xmas2014guidepanel_title">Kış 2014 Bölüm 1 Kılavuz</item>
+    <item suffix="xmas2014guidepanel_tip">Bölüm 1, 24 Aralık 2026'da sona eriyor. Tüm hediyeleri zamanında yapabilir misin?</item>
+    <item suffix="xmas2014guidepanel_title">Kış 2026 Bölüm 1 Kılavuz</item>
     <item suffix="xmas2014prestige_pt1_footer">Toplanan her 2000 Hediye için ücretsiz Donut'lar!</item>
     <item suffix="xmas2014prestige_pt1_title">Noel geldi!</item>
     <item suffix="xmas2014prestige_pt1_topstart">Bir, iki veya üç donut açmak için dokun!</item>
@@ -8853,14 +8864,5 @@ ZİHİNSİZCE YÜKSELTMEYE DEVAM</item>
     <item suffix="zombiecurrency_singular">Beyin</item>
     <item suffix="zombies">Zombiler</item>
     <item suffix="zombiesandwich_excitingtext">325 CAS Puanı Verir</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Kara Cuma Etkinliği Açıldı!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Altın Jeton kazanmak için her gün 5 adede kadar özel Günlük Görev tamamla—sonraki görevler daha fazla ödül verir! Görevler her gece yarısı sıfırlanır.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Kara Cuma Gizem Kutuları</item>
-    <item suffix="blackfriday2026_boxespreview_body">Gizem Kutularını şimdi Mağaza'da incele ve 27 Kasım'dan itibaren Altın Jetonlarını harca!</item>
-    <item suffix="blackfriday2026_storetitle">Kara Cuma 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Günlük Görevlerden Altın Jeton kazan ve bunları Gizem Kutularında harca!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">Kara Cuma Gizem Kutuları Geldi!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">Kara Cuma Gizem Kutuları şimdi Mağaza'da! 31 Aralık'a kadar kutu başına 1 Altın Jeton harcayarak kutuları açabilirsin.</item>
-    <item suffix="blackfriday2026_boxeslocked">27 Kasım'da Açılır!</item>
   </group>
 </sbtp>

@@ -456,6 +456,15 @@ Che soddisfazione!</item>
     <item suffix="blackfriday2021_title">Black Friday 2021</item>
     <item suffix="blackfriday2022_title">Black Friday 2022</item>
     <item suffix="blackfriday2023_title">Black Friday 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Le Scatole misteriose del Black Friday sono ora disponibili nel Negozio! Spendi i tuoi Gettoni d'oro al costo di 1 Gettone per scatola fino al 31 dicembre.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Le Scatole misteriose del Black Friday sono arrivate!</item>
+    <item suffix="blackfriday2026_boxeslocked">Si sblocca il 27 novembre!</item>
+    <item suffix="blackfriday2026_boxespreview_body">Guarda in anteprima le Scatole misteriose nel Negozio ora e spendi i tuoi Gettoni d'oro dal 27 novembre!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Scatole misteriose del Black Friday</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Completa fino a 5 Incarichi giornalieri esclusivi al giorno per guadagnare Gettoni d'oro: gli ultimi danno ancora di più! Si azzerano ogni giorno a mezzanotte.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Evento del Black Friday sbloccato!</item>
+    <item suffix="blackfriday2026_storeinfo">Guadagna Gettoni d'oro con gli Incarichi giornalieri e spendili in Scatole misteriose!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday_shortcutinfo">Promozione del Black Friday!</item>
     <item suffix="blackfridaydealin">Offerta Black Friday tra:</item>
     <item suffix="blackhistory_24hourexpiry_text">Storia dei neri finirà tra {1}h {2}m! Fai in fretta! Hai ancora tempo per terminarlo!</item>
@@ -1576,11 +1585,13 @@ Registrati ora o premi la freccia Indietro per continuare.</item>
     <item suffix="feb2014_wheel_youwon">Oggetto messo nell'inventario:</item>
     <item suffix="feds_floatingtext">Ciao ciao agente federale chiamato da {0}</item>
     <item suffix="fedsbutton_systemmessage">Manda un federale nella città di un amico con il tasto Fed e ricevi valuta bonus!</item>
+    <item suffix="fedsbutton_tip">Manda un federale nella città di un amico con il tasto Fed!</item>
     <item suffix="fedscleared_systemmessage">Tutti i federali sono stati cacciati, la città è salva. Per ora…</item>
     <item suffix="fedsfull_body">Questa città è stracolma di federali! Torna più tardi o piazzane nella città di qualcun altro.</item>
     <item suffix="fedsfull_title">Troppi federali!</item>
     <item suffix="fedsintown_systemmessage">Un amico ha mandato federali alla tua Springfield! Toccali e rimuovili!</item>
     <item suffix="fedsinvestigating_systemmessage">I federali stanno indagando sull'immigrazione illegale.</item>
+    <item suffix="fedsinvestigating_label">Federali rimasti:</item>
     <item suffix="fedsredirect_systemmessage">Meglio deviarli sulla città di qualcun altro.</item>
     <item suffix="fertilizer_plural">Fertilizzanti</item>
     <item suffix="fertilizer_singular">Fertilizzanti</item>
@@ -5513,8 +5524,8 @@ Questa è una traduzione non ufficiale in italiano della GNU Library General Pub
     <item suffix="stateofdespair_title">Stato confusionale</item>
     <item suffix="statues">Statue</item>
     <item suffix="statustitletext_name">Attacca</item>
-    <item suffix="statustitletext_pt2_ptone">Premi parte 2 inverno 2014</item>
-    <item suffix="statustitletext_ptone">Premi parte 1 inverno 2014</item>
+    <item suffix="statustitletext_pt2_ptone">Premi parte 2 inverno 2026</item>
+    <item suffix="statustitletext_ptone">Premi parte 1 inverno 2026</item>
     <item suffix="steaster_promopanel_gilbubble">Questo irlandese attaccabrighe è favorevole all'unificazione. Che cosa potrebbe andare storto?</item>
     <item suffix="stonecutters_friendaction">Telecamere spia</item>
     <item suffix="stonecutters_friendtip">Tocca gli edifici per guadagnare emblemi spiando i tuoi amici!</item>
@@ -8198,7 +8209,7 @@ CONTINUA A LIVELLARE PER SEMPRE</item>
     <item suffix="xmas2014_prizes_pt2_countdown">Arraffa finché puoi! Termina tra</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Ricevi campane elfiche dai tuoi amici!</item>
     <item suffix="xmas2014_spawnselves">Fa apparire elfi</item>
-    <item suffix="xmas2014_title">Inverno 2014</item>
+    <item suffix="xmas2014_title">Inverno 2026</item>
     <item suffix="xmas2014calender_datelocked">Torna a controllare un altro giorno</item>
     <item suffix="xmas2014calender_dec03">Si sblocca il 3 dicembre</item>
     <item suffix="xmas2014calender_dec04">Si sblocca il 4 dicembre</item>
@@ -8221,13 +8232,13 @@ CONTINUA A LIVELLARE PER SEMPRE</item>
     <item suffix="xmas2014guidepanel2_panelone">Tocca gli elfi festanti per metterli in bottiglia, poi "deportali" con il cannone!</item>
     <item suffix="xmas2014guidepanel2_panelthree">Accumula campane elfiche per vincere incredibili premi!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Raccogli ingranaggi e aumenta la potenza del cannone!</item>
-    <item suffix="xmas2014guidepanel2_tip">L'evento finisce il 14/01/2014. Otterrai abbastanza campane elfiche?</item>
-    <item suffix="xmas2014guidepanel2_title">Guida alla parte 2 inverno 2014</item>
+    <item suffix="xmas2014guidepanel2_tip">L'evento finisce il 18/01/2027. Otterrai abbastanza campane elfiche?</item>
+    <item suffix="xmas2014guidepanel2_title">Guida alla parte 2 inverno 2026</item>
     <item suffix="xmas2014guidepanel_panelone">Crea giocattoli per Babbo Natale nel laboratorio dei giocattoli.</item>
     <item suffix="xmas2014guidepanel_panelthree">Vinci premi aiutando Babbo Natale a dare ai bimbi giochi che avranno scordato già a Capodanno.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Completa compiti sulla lista di Babbo Natale per premi e regali.</item>
-    <item suffix="xmas2014guidepanel_tip">La parte 1 finisce il 24 dicembre 2014. Creerai tutti i regali in tempo?</item>
-    <item suffix="xmas2014guidepanel_title">Guida alla parte 1 inverno 2014</item>
+    <item suffix="xmas2014guidepanel_tip">La parte 1 finisce il 24 dicembre 2026. Creerai tutti i regali in tempo?</item>
+    <item suffix="xmas2014guidepanel_title">Guida alla parte 1 inverno 2026</item>
     <item suffix="xmas2014prestige_pt1_footer">Ciambelle gratis per ogni 2000 regali raccolti!</item>
     <item suffix="xmas2014prestige_pt1_title">È Natale!</item>
     <item suffix="xmas2014prestige_pt1_topstart">Tocca per scoprire una, due o tre ciambelle!</item>
@@ -8779,14 +8790,5 @@ CONTINUA A LIVELLARE PER SEMPRE</item>
     <item suffix="zombiecurrency_singular">Cervello</item>
     <item suffix="zombies">Zombie</item>
     <item suffix="zombiesandwich_excitingtext">Assegna 325 punti AsMA</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Evento del Black Friday sbloccato!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Completa fino a 5 Incarichi giornalieri esclusivi al giorno per guadagnare Gettoni d'oro: gli ultimi danno ancora di più! Si azzerano ogni giorno a mezzanotte.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Scatole misteriose del Black Friday</item>
-    <item suffix="blackfriday2026_boxespreview_body">Guarda in anteprima le Scatole misteriose nel Negozio ora e spendi i tuoi Gettoni d'oro dal 27 novembre!</item>
-    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Guadagna Gettoni d'oro con gli Incarichi giornalieri e spendili in Scatole misteriose!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">Le Scatole misteriose del Black Friday sono arrivate!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">Le Scatole misteriose del Black Friday sono ora disponibili nel Negozio! Spendi i tuoi Gettoni d'oro al costo di 1 Gettone per scatola fino al 31 dicembre.</item>
-    <item suffix="blackfriday2026_boxeslocked">Si sblocca il 27 novembre!</item>
   </group>
 </sbtp>

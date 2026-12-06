@@ -457,6 +457,15 @@
     <item suffix="blackfriday2021_title">2021 年的黑色星期五</item>
     <item suffix="blackfriday2022_title">《2022 黑色星期五》</item>
     <item suffix="blackfriday2023_title">2023年黑色星期五</item>
+    <item suffix="blackfriday2026_boxesavailable_body">黑色星期五神秘盒现已在商店上架！截至12月31日，每枚黄金代币即可兑换1个神秘盒。</item>
+    <item suffix="blackfriday2026_boxesavailable_title">黑色星期五神秘盒现已上架！</item>
+    <item suffix="blackfriday2026_boxeslocked">11月27日解锁！</item>
+    <item suffix="blackfriday2026_boxespreview_body">立即在商店抢先预览神秘盒，并于11月27日起使用黄金代币购买！</item>
+    <item suffix="blackfriday2026_boxespreview_title">黑色星期五神秘盒</item>
+    <item suffix="blackfriday2026_eventunlocked_body">每天完成最多5个专属每日任务即可赚取黄金代币，越靠后的奖励越丰厚！任务于每日午夜刷新。</item>
+    <item suffix="blackfriday2026_eventunlocked_title">黑色星期五活动已解锁！</item>
+    <item suffix="blackfriday2026_storeinfo">完成每日任务赚取黄金代币，并用它们兑换神秘盒！</item>
+    <item suffix="blackfriday2026_storetitle">2026黑色星期五</item>
     <item suffix="blackfriday_shortcutinfo">黑色星期五促销！</item>
     <item suffix="blackfridaydealin">黑色星期五交易解锁时间：</item>
     <item suffix="blackhistory_24hourexpiry_text">“黑人历史”活动即将结束于 {1}:{2}！赶快迎头赶上，您还有足够的时间来完成！</item>
@@ -1581,11 +1590,13 @@
     <item suffix="feb2014_wheel_youwon">道具栏中放置的物品：</item>
     <item suffix="feds_floatingtext">再见了{0}派来的联邦探员</item>
     <item suffix="fedsbutton_systemmessage">使用联邦探员按钮让联邦探员到你朋友的镇上！联邦探员可获得奖励货币！</item>
+    <item suffix="fedsbutton_tip">使用联邦探员按钮让联邦探员到你朋友的镇上！</item>
     <item suffix="fedscleared_systemmessage">所有联邦探员都被赶走了，您的镇子安全了，暂时安全了……</item>
     <item suffix="fedsfull_body">这座城镇现在挤满了联邦探员！稍后回来，或让探员去别人的镇子上！</item>
     <item suffix="fedsfull_title">好多联邦探员！</item>
     <item suffix="fedsintown_systemmessage">一位朋友派联邦探员到你的Springfield进行调查！点击他们，将他们移除。</item>
     <item suffix="fedsinvestigating_systemmessage">联邦探员正在调查非法移民。</item>
+    <item suffix="fedsinvestigating_label">剩余探员：</item>
     <item suffix="fedsredirect_systemmessage">最好将他们支开，让他们去其他人的镇上。</item>
     <item suffix="fertilizer_plural">化肥</item>
     <item suffix="fertilizer_singular">化肥</item>
@@ -5544,8 +5555,8 @@ Springfield。</item>
     <item suffix="stateofdespair_title">绝望之州</item>
     <item suffix="statues">雕像</item>
     <item suffix="statustitletext_name">攻击</item>
-    <item suffix="statustitletext_pt2_ptone">2014冬季活动第2波奖品</item>
-    <item suffix="statustitletext_ptone">2014冬季活动第1波奖品</item>
+    <item suffix="statustitletext_pt2_ptone">2026冬季活动第2波奖品</item>
+    <item suffix="statustitletext_ptone">2026冬季活动第1波奖品</item>
     <item suffix="steaster_promopanel_gilbubble">这个爱尔兰狂欢会的主题是关于联合统一。这怎么会出问题呢？</item>
     <item suffix="stonecutters_friendaction">间谍相机</item>
     <item suffix="stonecutters_friendtip">点击建筑物窥探您的好友并获得徽章！</item>
@@ -8265,7 +8276,7 @@ Krusty说话玩偶</item>
     <item suffix="xmas2014_prizes_pt2_countdown">时间有限哦！倒计时</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">从好友那收集铃铛</item>
     <item suffix="xmas2014_spawnselves">产生精灵</item>
-    <item suffix="xmas2014_title">2014年冬季</item>
+    <item suffix="xmas2014_title">2026年冬季</item>
     <item suffix="xmas2014calender_datelocked">过几天再来看看</item>
     <item suffix="xmas2014calender_dec03">解锁12月3日</item>
     <item suffix="xmas2014calender_dec04">解锁12月4日</item>
@@ -8288,13 +8299,13 @@ Krusty说话玩偶</item>
     <item suffix="xmas2014guidepanel2_panelone">点击派对精灵，捕捉他们，放到瓶子里，然后用大炮将他们“驱逐”出去！</item>
     <item suffix="xmas2014guidepanel2_panelthree">积攒精灵铃铛赢取惊喜奖品！</item>
     <item suffix="xmas2014guidepanel2_paneltwo">收集齿轮升级您的大炮，增强火力！</item>
-    <item suffix="xmas2014guidepanel2_tip">活动将于2014年1月14日结束，您是否能及时收集到足够多的精灵铃铛？</item>
-    <item suffix="xmas2014guidepanel2_title">2014冬季活动第2波指南</item>
+    <item suffix="xmas2014guidepanel2_tip">活动将于2027年1月18日结束，您是否能及时收集到足够多的精灵铃铛？</item>
+    <item suffix="xmas2014guidepanel2_title">2026冬季活动第2波指南</item>
     <item suffix="xmas2014guidepanel_panelone">在玩具工坊中为圣诞老人制作礼物</item>
     <item suffix="xmas2014guidepanel_panelthree">帮圣诞老人给孩子们分发一堆到元旦就会被他们扔到一边的玩具，并赢取惊喜奖品。</item>
     <item suffix="xmas2014guidepanel_paneltwo">完成圣诞老人奖品和更多礼物清单上的任务</item>
-    <item suffix="xmas2014guidepanel_tip">第1波将于2014年12月24日结束，您是否能及时制作完所有礼物？</item>
-    <item suffix="xmas2014guidepanel_title">2014冬季活动第1波指南</item>
+    <item suffix="xmas2014guidepanel_tip">第1波将于2026年12月24日结束，您是否能及时制作完所有礼物？</item>
+    <item suffix="xmas2014guidepanel_title">2026冬季活动第1波指南</item>
     <item suffix="xmas2014prestige_pt1_footer">每收集2000个礼物就能获得免费甜甜圈！</item>
     <item suffix="xmas2014prestige_pt1_title">圣诞节到了！</item>
     <item suffix="xmas2014prestige_pt1_topstart">点击以找出一个、两个或三个甜甜圈！</item>
@@ -8846,14 +8857,5 @@ Krusty说话玩偶</item>
     <item suffix="zombiecurrency_singular">脑子</item>
     <item suffix="zombies">僵尸</item>
     <item suffix="zombiesandwich_excitingtext">奖励325点MAG积分</item>
-    <item suffix="blackfriday2026_eventunlocked_title">黑色星期五活动已解锁！</item>
-    <item suffix="blackfriday2026_eventunlocked_body">每天完成最多5个专属每日任务即可赚取黄金代币，越靠后的奖励越丰厚！任务于每日午夜刷新。</item>
-    <item suffix="blackfriday2026_boxespreview_title">黑色星期五神秘盒</item>
-    <item suffix="blackfriday2026_boxespreview_body">立即在商店抢先预览神秘盒，并于11月27日起使用黄金代币购买！</item>
-    <item suffix="blackfriday2026_storetitle">2026黑色星期五</item>
-    <item suffix="blackfriday2026_storeinfo">完成每日任务赚取黄金代币，并用它们兑换神秘盒！</item>
-    <item suffix="blackfriday2026_boxesavailable_title">黑色星期五神秘盒现已上架！</item>
-    <item suffix="blackfriday2026_boxesavailable_body">黑色星期五神秘盒现已在商店上架！截至12月31日，每枚黄金代币即可兑换1个神秘盒。</item>
-    <item suffix="blackfriday2026_boxeslocked">11月27日解锁！</item>
   </group>
 </sbtp>

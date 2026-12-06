@@ -456,6 +456,15 @@ Zombi tambaleándose.</item>
     <item suffix="blackfriday2021_title">Viernes Negro 2021</item>
     <item suffix="blackfriday2022_title">Viernes Negro 2022</item>
     <item suffix="blackfriday2023_title">Viernes Negro 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">¡Las Cajas misteriosas del Viernes negro ya están disponibles en la Tienda! Gasta tus Fichas de oro a 1 Ficha por caja hasta el 31 de diciembre.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">¡Ya están aquí las Cajas misteriosas del Viernes negro!</item>
+    <item suffix="blackfriday2026_boxeslocked">¡Se desbloquea el 27 de noviembre!</item>
+    <item suffix="blackfriday2026_boxespreview_body">¡Echa un vistazo a las Cajas misteriosas en la Tienda ahora y gasta tus Fichas de oro a partir del 27 de noviembre!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Cajas misteriosas del Viernes negro</item>
+    <item suffix="blackfriday2026_eventunlocked_body">¡Completa hasta 5 Tareas diarias exclusivas al día para ganar Fichas de oro; las últimas dan aún más! Se reinician cada día a medianoche.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">¡Evento de Viernes negro desbloqueado!</item>
+    <item suffix="blackfriday2026_storeinfo">¡Gana Fichas de oro en las Tareas diarias y gástalas en Cajas misteriosas!</item>
+    <item suffix="blackfriday2026_storetitle">Viernes negro 2026</item>
     <item suffix="blackfriday_shortcutinfo">¡Promoción de viernes negro!</item>
     <item suffix="blackfridaydealin">Oferta de viernes negro en:</item>
     <item suffix="blackhistory_24hourexpiry_text">¡Historia Negra acaba en {1} h {2} min! ¡Corre! ¡Aún tienes tiempo de terminar!</item>
@@ -1573,11 +1582,13 @@ Regístrate ahora o pulsa la flecha atrás para continuar.</item>
     <item suffix="feb2014_wheel_youwon">Artículo colocado en el inventario:</item>
     <item suffix="feds_floatingtext">Adiós agente federal al que llamó {0}</item>
     <item suffix="fedsbutton_systemmessage">¡Envía a un fed. a la ciudad de un amigo con el botón fed.! Ganarás más monedas.</item>
+    <item suffix="fedsbutton_tip">¡Envía a un fed. a la ciudad de un amigo con el botón fed.!</item>
     <item suffix="fedscleared_systemmessage">Echaste a los federales y tu ciudad está a salvo. Por ahora…</item>
     <item suffix="fedsfull_body">¡Esta ciudad está plagada de federales! Vuelve más tarde o llama a federales a otra ciudad.</item>
     <item suffix="fedsfull_title">¡Demasiados federales!</item>
     <item suffix="fedsintown_systemmessage">¡Un amigo envió federales a investigar tu Springfield! Tócalos para eliminarlos.</item>
     <item suffix="fedsinvestigating_systemmessage">Los federales están investigando a inmigrantes ilegales.</item>
+    <item suffix="fedsinvestigating_label">Federales restantes:</item>
     <item suffix="fedsredirect_systemmessage">Es mejor que los redirijas a la ciudad de otro.</item>
     <item suffix="fertilizer_plural">Fertilizantes</item>
     <item suffix="fertilizer_singular">Fertilizante</item>
@@ -5521,8 +5532,8 @@ Esta es una traducción no oficial al español de la Licencia Pública General d
     <item suffix="stateofdespair_title">Estado de desesperación</item>
     <item suffix="statues">Estatuas</item>
     <item suffix="statustitletext_name">Atacar</item>
-    <item suffix="statustitletext_pt2_ptone">Premios de Invierno de 2014 Parte 2</item>
-    <item suffix="statustitletext_ptone">Premios de Invierno de 2014 Parte 1</item>
+    <item suffix="statustitletext_pt2_ptone">Premios de Invierno de 2026 Parte 2</item>
+    <item suffix="statustitletext_ptone">Premios de Invierno de 2026 Parte 1</item>
     <item suffix="steaster_promopanel_gilbubble">Este irlandés conflictivo es favorable a la unificación. ¿Qué es lo que podría salir mal?</item>
     <item suffix="stonecutters_friendaction">Cámaras espía</item>
     <item suffix="stonecutters_friendtip">¡Toca en los edificios para espiar a tus amigos y conseguir emblemas!</item>
@@ -8252,7 +8263,7 @@ SIGUE MEJORANDO SIN PENSAR</item>
     <item suffix="xmas2014_prizes_pt2_countdown">¡Consíguelas mientras puedas! Termina en</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">¡Recoge campanillas de tus amigos!</item>
     <item suffix="xmas2014_spawnselves">Genera elfos</item>
-    <item suffix="xmas2014_title">Invierno de 2014</item>
+    <item suffix="xmas2014_title">Invierno de 2026</item>
     <item suffix="xmas2014calender_datelocked">Vuelve otro día</item>
     <item suffix="xmas2014calender_dec03">Se desbloquea el 3 de diciembre</item>
     <item suffix="xmas2014calender_dec04">Se desbloquea el 4 de diciembre</item>
@@ -8275,13 +8286,13 @@ SIGUE MEJORANDO SIN PENSAR</item>
     <item suffix="xmas2014guidepanel2_panelone">¡Toca en elfos fiesteros, captúralos en botellas y "depórtalos" con el cañón!</item>
     <item suffix="xmas2014guidepanel2_panelthree">¡Acumula campanillas élficas para ganar premios increíbles!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">¡Recoge engranajes y dale más potencia de fuego a tu cañón!</item>
-    <item suffix="xmas2014guidepanel2_tip">El evento termina el 14/11/15. ¿Recogerás campanillas élficas suficientes?</item>
-    <item suffix="xmas2014guidepanel2_title">Guía de invierno de 2014 parte 2</item>
+    <item suffix="xmas2014guidepanel2_tip">El evento termina el 18/01/27. ¿Recogerás campanillas élficas suficientes?</item>
+    <item suffix="xmas2014guidepanel2_title">Guía de invierno de 2026 parte 2</item>
     <item suffix="xmas2014guidepanel_panelone">Fabrica regalos para Santa Claus en el taller de juguetes.</item>
     <item suffix="xmas2014guidepanel_panelthree">Gana premios por ayudar a Santa Claus a dar a los niños muchos juguetes que olvidarán en año nuevo.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Gana premios y regalos completando las tareas de Santa Claus.</item>
-    <item suffix="xmas2014guidepanel_tip">La primera parte acaba el 24/12/14. ¿Fabricarás los regalos a tiempo?</item>
-    <item suffix="xmas2014guidepanel_title">Guía de invierno de 2014 parte 1</item>
+    <item suffix="xmas2014guidepanel_tip">La primera parte acaba el 24/12/26. ¿Fabricarás los regalos a tiempo?</item>
+    <item suffix="xmas2014guidepanel_title">Guía de invierno de 2026 parte 1</item>
     <item suffix="xmas2014prestige_pt1_footer">¡Rosquillas gratis por cada 2000 regalos que recojas!</item>
     <item suffix="xmas2014prestige_pt1_title">¡Es Navidad!</item>
     <item suffix="xmas2014prestige_pt1_topstart">¡Toca para revelar una, dos o tres rosquillas!</item>
@@ -8833,14 +8844,5 @@ SIGUE MEJORANDO SIN PENSAR</item>
     <item suffix="zombiecurrency_singular">Cerebro</item>
     <item suffix="zombies">Zombis</item>
     <item suffix="zombiesandwich_excitingtext">Te da 325 puntos del SMA</item>
-    <item suffix="blackfriday2026_eventunlocked_title">¡Evento de Viernes negro desbloqueado!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">¡Completa hasta 5 Tareas diarias exclusivas al día para ganar Fichas de oro; las últimas dan aún más! Se reinician cada día a medianoche.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Cajas misteriosas del Viernes negro</item>
-    <item suffix="blackfriday2026_boxespreview_body">¡Echa un vistazo a las Cajas misteriosas en la Tienda ahora y gasta tus Fichas de oro a partir del 27 de noviembre!</item>
-    <item suffix="blackfriday2026_storetitle">Viernes negro 2026</item>
-    <item suffix="blackfriday2026_storeinfo">¡Gana Fichas de oro en las Tareas diarias y gástalas en Cajas misteriosas!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">¡Ya están aquí las Cajas misteriosas del Viernes negro!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">¡Las Cajas misteriosas del Viernes negro ya están disponibles en la Tienda! Gasta tus Fichas de oro a 1 Ficha por caja hasta el 31 de diciembre.</item>
-    <item suffix="blackfriday2026_boxeslocked">¡Se desbloquea el 27 de noviembre!</item>
   </group>
 </sbtp>

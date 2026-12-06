@@ -456,6 +456,15 @@ Det här är framsteg!</item>
     <item suffix="blackfriday2021_title">Black Friday 2021</item>
     <item suffix="blackfriday2022_title">Black Friday 2022</item>
     <item suffix="blackfriday2023_title">Black Friday 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Black Fridays Mystiska lådor finns nu i Butiken! Använd dina Guldpolletter för 1 Guldpollett per låda fram till den 31 december.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Fridays Mystiska lådor är här!</item>
+    <item suffix="blackfriday2026_boxeslocked">Låses upp 27 november!</item>
+    <item suffix="blackfriday2026_boxespreview_body">Förhandsvisa de Mystiska lådorna i Butiken nu och använd dina Guldpolletter från den 27 november!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black Fridays Mystiska lådor</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Slutför upp till 5 exklusiva Dagliga uppgifter om dagen för att tjäna Guldpolletter – senare uppgifter ger ännu fler! Uppgifterna återställs varje natt vid midnatt.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-evenemang upplåst!</item>
+    <item suffix="blackfriday2026_storeinfo">Tjäna Guldpolletter från Dagliga uppgifter och använd dem på Mystiska lådor!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday_shortcutinfo">Black Friday-erbjudande!</item>
     <item suffix="blackfridaydealin">Black Friday-bud om: </item>
     <item suffix="blackhistory_24hourexpiry_text">Svart historia slutar om {1}t:{2}m! Sätt lite fart så hinner du säkert bli klar!</item>
@@ -1588,11 +1597,13 @@ Registrera dig nu eller tryck på bakåtpilen för att fortsätta.</item>
     <item suffix="feb2014_wheel_youwon">Föremål som placerats i förrådet:</item>
     <item suffix="feds_floatingtext">Hej då federala agent hitkallad av {0}</item>
     <item suffix="fedsbutton_systemmessage">Använd FBI-knappen till att skicka agenter till dina vänners städer! Agenter ger dig bonusvaluta.</item>
+    <item suffix="fedsbutton_tip">Använd FBI-knappen till att skicka agenter till dina vänners städer!</item>
     <item suffix="fedscleared_systemmessage">Alla agenter är bortkörda. Din stad är säker. För tillfället …</item>
     <item suffix="fedsfull_body">Staden svämmar över av agenter! Kom tillbaka senare eller kalla in agenter till någon annans stad.</item>
     <item suffix="fedsfull_title">För många agenter!</item>
     <item suffix="fedsintown_systemmessage">En kompis har skickat agenter till ditt Springfield! Peka på dem för att få bort dem.</item>
     <item suffix="fedsinvestigating_systemmessage">Agenter undersöker illegal arbetskraftsinvandring.</item>
+    <item suffix="fedsinvestigating_label">Agenter kvar:</item>
     <item suffix="fedsredirect_systemmessage">Bäst att du skickar dem till någon annans stad.</item>
     <item suffix="fertilizer_plural">Gödsel</item>
     <item suffix="fertilizer_singular">Gödsel</item>
@@ -5515,8 +5526,8 @@ Detta är en inofficiell översättning av GNU-bibliotekets allmänna licens (GN
     <item suffix="stateofdespair_title">Desperat stat</item>
     <item suffix="statues">Statyer</item>
     <item suffix="statustitletext_name">Anfall</item>
-    <item suffix="statustitletext_pt2_ptone">Priser till del 2 av vintern 2014</item>
-    <item suffix="statustitletext_ptone">Priser till del 1 av vintern 2014</item>
+    <item suffix="statustitletext_pt2_ptone">Priser till del 2 av vintern 2026</item>
+    <item suffix="statustitletext_ptone">Priser till del 1 av vintern 2026</item>
     <item suffix="steaster_promopanel_gilbubble">Den irländska festen handlar om sammanhållning. Det här kan ju bara inte gå fel!</item>
     <item suffix="stonecutters_friendaction">Spionkameror</item>
     <item suffix="stonecutters_friendtip">Peka på ett hus för att spionera på dina vänner och få emblem!</item>
@@ -8237,7 +8248,7 @@ FORTSÄTT ATT UPPGRADERA TILLS DU STUPAR</item>
     <item suffix="xmas2014_prizes_pt2_countdown">Skaffa dem medan du kan! Gäller i</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Samla in småtomtebjällror från dina kompisar!</item>
     <item suffix="xmas2014_spawnselves">Frammanar småtomtar</item>
-    <item suffix="xmas2014_title">Vinter 2014</item>
+    <item suffix="xmas2014_title">Vinter 2026</item>
     <item suffix="xmas2014calender_datelocked">Kolla igen en annan dag</item>
     <item suffix="xmas2014calender_dec03">Låses upp den 3 december</item>
     <item suffix="xmas2014calender_dec04">Låses upp den 4 december</item>
@@ -8260,13 +8271,13 @@ FORTSÄTT ATT UPPGRADERA TILLS DU STUPAR</item>
     <item suffix="xmas2014guidepanel2_panelone">Peka på festande småtomtar för att fånga dem i flaskor och sedan skjuta iväg dem med kanonen!</item>
     <item suffix="xmas2014guidepanel2_panelthree">Samla på dig småtomteklockor för att få fantastiska priser!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Samla kugghjul för att uppgradera kanonen!</item>
-    <item suffix="xmas2014guidepanel2_tip">Aktivitet slutar den 14 januari 2014. Får du ihop tillräckligt med småtomteklockor i tid?</item>
-    <item suffix="xmas2014guidepanel2_title">Guide till del 2 av vintern 2014</item>
+    <item suffix="xmas2014guidepanel2_tip">Aktivitet slutar den 18 januari 2027. Får du ihop tillräckligt med småtomteklockor i tid?</item>
+    <item suffix="xmas2014guidepanel2_title">Guide till del 2 av vintern 2026</item>
     <item suffix="xmas2014guidepanel_panelone">Gör klappar åt tomten i leksaksverkstaden</item>
     <item suffix="xmas2014guidepanel_panelthree">Få fantastiska priser genom att hjälpa tomten ge barn högar med leksaker som de har glömt vid nyår.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Slutför uppdrag på tomtens lista så får du priser och fler julklappar.</item>
-    <item suffix="xmas2014guidepanel_tip">Del 1 är över den 24 december 2014. Lyckas du göra alla julklappar i tid?</item>
-    <item suffix="xmas2014guidepanel_title">Guide till del 1 av vintern 2014</item>
+    <item suffix="xmas2014guidepanel_tip">Del 1 är över den 24 december 2026. Lyckas du göra alla julklappar i tid?</item>
+    <item suffix="xmas2014guidepanel_title">Guide till del 1 av vintern 2026</item>
     <item suffix="xmas2014prestige_pt1_footer">Gratis munkar för varje 2000 julklappar som du samlar in!</item>
     <item suffix="xmas2014prestige_pt1_title">Det är jul!</item>
     <item suffix="xmas2014prestige_pt1_topstart">Peka för att hitta en, två eller tre munkar!</item>
@@ -8818,14 +8829,5 @@ FORTSÄTT ATT UPPGRADERA TILLS DU STUPAR</item>
     <item suffix="zombiecurrency_singular">Hjärna</item>
     <item suffix="zombies">Zombier</item>
     <item suffix="zombiesandwich_excitingtext">Ger 325 MAG-poäng</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-evenemang upplåst!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Slutför upp till 5 exklusiva Dagliga uppgifter om dagen för att tjäna Guldpolletter – senare uppgifter ger ännu fler! Uppgifterna återställs varje natt vid midnatt.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Black Fridays Mystiska lådor</item>
-    <item suffix="blackfriday2026_boxespreview_body">Förhandsvisa de Mystiska lådorna i Butiken nu och använd dina Guldpolletter från den 27 november!</item>
-    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Tjäna Guldpolletter från Dagliga uppgifter och använd dem på Mystiska lådor!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">Black Fridays Mystiska lådor är här!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">Black Fridays Mystiska lådor finns nu i Butiken! Använd dina Guldpolletter för 1 Guldpollett per låda fram till den 31 december.</item>
-    <item suffix="blackfriday2026_boxeslocked">Låses upp 27 november!</item>
   </group>
 </sbtp>

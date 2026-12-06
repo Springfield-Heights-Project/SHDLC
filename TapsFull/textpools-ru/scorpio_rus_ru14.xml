@@ -458,6 +458,15 @@
     <item suffix="blackfriday2021_title">Чёрная пятница 2021</item>
     <item suffix="blackfriday2022_title">Чёрная пятница 2022</item>
     <item suffix="blackfriday2023_title">Чёрная пятница 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Загадочные ящики Чёрной пятницы уже доступны в Магазине! Тратьте Золотые жетоны по курсу 1 жетон за ящик до 31 декабря.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Загадочные ящики Чёрной пятницы уже здесь!</item>
+    <item suffix="blackfriday2026_boxeslocked">Откроется 27 ноября!</item>
+    <item suffix="blackfriday2026_boxespreview_body">Осмотрите Загадочные ящики в Магазине уже сейчас и тратьте Золотые жетоны начиная с 27 ноября!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Загадочные ящики Чёрной пятницы</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Выполняйте до 5 особых Ежедневных заданий в день за Золотые жетоны — за последние награда ещё выше! Задания обновляются ежедневно в полночь.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Событие «Чёрная пятница» открыто!</item>
+    <item suffix="blackfriday2026_storeinfo">Зарабатывайте Золотые жетоны в Ежедневных заданиях и тратьте их на Загадочные ящики!</item>
+    <item suffix="blackfriday2026_storetitle">Чёрная пятница 2026</item>
     <item suffix="blackfriday_shortcutinfo">Предложения Чёрной пятницы!</item>
     <item suffix="blackfridaydealin">Распродажа через:</item>
     <item suffix="blackhistory_24hourexpiry_text">Событие "Афроамериканская история" завершается через {1} мин. {2} сек. Скорее! Ещё есть время всё закончить!</item>
@@ -1581,11 +1590,13 @@
     <item suffix="feb2014_wheel_youwon">В инвентарь помещен предмет:</item>
     <item suffix="feds_floatingtext">Прощай-прощай, федеральный агент по имени {0}</item>
     <item suffix="fedsbutton_systemmessage">Используй кнопку вызова федералов, и отправь агента к другу! </item>
+    <item suffix="fedsbutton_tip">Используй кнопку вызова федералов, и отправь агента к другу!</item>
     <item suffix="fedscleared_systemmessage">Всех агентов прогнали, город спасён. Пока…</item>
     <item suffix="fedsfull_body">В городе полно агентов! В другой раз отправь их в другой город.</item>
     <item suffix="fedsfull_title">Слишком много федералов!</item>
     <item suffix="fedsintown_systemmessage">Друг отправил агентов в твой Спрингфилд! Скорее прогони их!</item>
     <item suffix="fedsinvestigating_systemmessage">Федералы расследуют дело о нелегальных иммигрантах.</item>
+    <item suffix="fedsinvestigating_label">Осталось федералов:</item>
     <item suffix="fedsredirect_systemmessage">Лучше отправь их в какой-нибудь другой город.</item>
     <item suffix="fertilizer_plural">Удобрение</item>
     <item suffix="fertilizer_singular">Удобрение</item>
@@ -5611,8 +5622,8 @@
     <item suffix="stateofdespair_title">Штат безнадёги</item>
     <item suffix="statues">Статуи</item>
     <item suffix="statustitletext_name">Атаковать</item>
-    <item suffix="statustitletext_pt2_ptone">Зимние награды 2014 года, Ч. 2</item>
-    <item suffix="statustitletext_ptone">Зимние награды 2014 года, Ч. 1</item>
+    <item suffix="statustitletext_pt2_ptone">Зимние награды 2026 года, Ч. 2</item>
+    <item suffix="statustitletext_ptone">Зимние награды 2026 года, Ч. 1</item>
     <item suffix="steaster_promopanel_gilbubble">Ирландские забияки едины. Но что тогда пошло не так?</item>
     <item suffix="stonecutters_friendaction">Скрытые камеры</item>
     <item suffix="stonecutters_friendtip">Нажимай на здания, шпионь за друзьями и зарабатывай эмблемы!</item>
@@ -8343,7 +8354,7 @@
     <item suffix="xmas2014_prizes_pt2_countdown">Получи их, пока можешь! Завершится через</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Собери колокольцы с друзей!</item>
     <item suffix="xmas2014_spawnselves">Плодит эльфов</item>
-    <item suffix="xmas2014_title">Зима 2014 года</item>
+    <item suffix="xmas2014_title">Зима 2026 года</item>
     <item suffix="xmas2014calender_datelocked">Загляни попозже</item>
     <item suffix="xmas2014calender_dec03">Разблокируется 3 декабря</item>
     <item suffix="xmas2014calender_dec04">Разблокируется 4 декабря</item>
@@ -8366,13 +8377,13 @@
     <item suffix="xmas2014guidepanel2_panelone">Нажимай на эльфов, лови их в бутылки и стреляй ими из пушки!</item>
     <item suffix="xmas2014guidepanel2_panelthree">Собирай колокольцы и получай чудесные награды!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Собирай шестерёнки и повышай мощность своей пушки!</item>
-    <item suffix="xmas2014guidepanel2_tip">Событие завершается 14.01.2015. Успеешь собрать все колокольцы?</item>
-    <item suffix="xmas2014guidepanel2_title">Зима 2014 года, Часть 2. Руководство</item>
+    <item suffix="xmas2014guidepanel2_tip">Событие завершается 18.01.2027. Успеешь собрать все колокольцы?</item>
+    <item suffix="xmas2014guidepanel2_title">Зима 2026 года, Часть 2. Руководство</item>
     <item suffix="xmas2014guidepanel_panelone">Делай подарочки для Санты на фабрике игрушек.</item>
     <item suffix="xmas2014guidepanel_panelthree">Получи чудесные награды за помощь Санте с игрушками для детей.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Выполни задания из списка Санты и получи новые подарочки.</item>
-    <item suffix="xmas2014guidepanel_tip">Часть 1 завершается 24.12.2014. Успеешь с подарками вовремя?</item>
-    <item suffix="xmas2014guidepanel_title">Зима 2014 года, Часть 1. Руководство</item>
+    <item suffix="xmas2014guidepanel_tip">Часть 1 завершается 24.12.2026. Успеешь с подарками вовремя?</item>
+    <item suffix="xmas2014guidepanel_title">Зима 2026 года, Часть 1. Руководство</item>
     <item suffix="xmas2014prestige_pt1_footer">Бесплатные пончики за каждые 2000 собранных подарочков!</item>
     <item suffix="xmas2014prestige_pt1_title">Это Рождество!</item>
     <item suffix="xmas2014prestige_pt1_topstart">Нажми, и получи один, два или три пончика!</item>
@@ -8924,14 +8935,5 @@
     <item suffix="zombiecurrency_singular">Мозг</item>
     <item suffix="zombies">Зомби</item>
     <item suffix="zombiesandwich_excitingtext">Награда: 325 баллов ГМА</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Событие «Чёрная пятница» открыто!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Выполняйте до 5 особых Ежедневных заданий в день за Золотые жетоны — за последние награда ещё выше! Задания обновляются ежедневно в полночь.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Загадочные ящики Чёрной пятницы</item>
-    <item suffix="blackfriday2026_boxespreview_body">Осмотрите Загадочные ящики в Магазине уже сейчас и тратьте Золотые жетоны начиная с 27 ноября!</item>
-    <item suffix="blackfriday2026_storetitle">Чёрная пятница 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Зарабатывайте Золотые жетоны в Ежедневных заданиях и тратьте их на Загадочные ящики!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">Загадочные ящики Чёрной пятницы уже здесь!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">Загадочные ящики Чёрной пятницы уже доступны в Магазине! Тратьте Золотые жетоны по курсу 1 жетон за ящик до 31 декабря.</item>
-    <item suffix="blackfriday2026_boxeslocked">Откроется 27 ноября!</item>
   </group>
 </sbtp>

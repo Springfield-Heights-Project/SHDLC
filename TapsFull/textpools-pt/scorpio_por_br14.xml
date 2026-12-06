@@ -456,6 +456,15 @@ Que conquista!</item>
     <item suffix="blackfriday2021_title">Black Friday 2021</item>
     <item suffix="blackfriday2022_title">Black Friday 2022</item>
     <item suffix="blackfriday2023_title">Black Friday 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">As Caixas de Mistérios da Black Friday já estão disponíveis na Loja! Gaste seus Tokens de Ouro por 1 Token por caixa até 31 de dezembro.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">As Caixas de Mistérios da Black Friday chegaram!</item>
+    <item suffix="blackfriday2026_boxeslocked">Desbloqueia em 27 de novembro!</item>
+    <item suffix="blackfriday2026_boxespreview_body">Confira as Caixas de Mistérios na Loja agora mesmo e gaste seus Tokens de Ouro a partir de 27 de novembro!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Caixas de Mistérios da Black Friday</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Conclua até 5 Tarefas Diárias exclusivas por dia para ganhar Tokens de Ouro — as últimas dão ainda mais! Elas reiniciam todo dia à meia-noite.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Evento Black Friday desbloqueado!</item>
+    <item suffix="blackfriday2026_storeinfo">Ganhe Tokens de Ouro nas Tarefas Diárias e gaste-os em Caixas de Mistérios!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday_shortcutinfo">Promoção da Black Friday!</item>
     <item suffix="blackfridaydealin">Oferta Black Friday em:</item>
     <item suffix="blackhistory_24hourexpiry_text">História Negra termina em {1}:{2}! Corra! Você ainda tem tempo para concluir!</item>
@@ -1573,11 +1582,13 @@ Entre agora ou pressione a seta de voltar para continuar.</item>
     <item suffix="feb2014_wheel_youwon">Item colocado no Inventário:</item>
     <item suffix="feds_floatingtext">Adeus, Agente Federal chamado por {0}</item>
     <item suffix="fedsbutton_systemmessage">Use o botão de Federal para chamar um Agente Federal na cidade do seu amigo! Os federais dão bônus de dinheiro!</item>
+    <item suffix="fedsbutton_tip">Use o botão de Federal para chamar um Agente Federal na cidade do seu amigo!</item>
     <item suffix="fedscleared_systemmessage">Todos os federais foram afugentados, a sua cidade está a salvo. Por enquanto…</item>
     <item suffix="fedsfull_body">Esta cidade está lotada de federais! Volte depois ou chame os federais na cidade de outra pessoa.</item>
     <item suffix="fedsfull_title">Federais Demais!</item>
     <item suffix="fedsintown_systemmessage">Um amigo enviou agentes federais para investigar a sua Springfield! Toque neles para removê-los!</item>
     <item suffix="fedsinvestigating_systemmessage">Os federais estão investigando a imigração ilegal.</item>
+    <item suffix="fedsinvestigating_label">Federais restantes:</item>
     <item suffix="fedsredirect_systemmessage">Melhor redirecioná-los para a cidade de outra pessoa.</item>
     <item suffix="fertilizer_plural">Fertilizantes</item>
     <item suffix="fertilizer_singular">Fertilizante</item>
@@ -5533,8 +5544,8 @@ para desbloquear prêmios!</item>
     <item suffix="stateofdespair_title">Estado de Desespero</item>
     <item suffix="statues">Estátuas</item>
     <item suffix="statustitletext_name">Atacar</item>
-    <item suffix="statustitletext_pt2_ptone">Prêmios do Inverno de 2014 Parte 2</item>
-    <item suffix="statustitletext_ptone">Prêmios do Inverno de 2014 Parte 1</item>
+    <item suffix="statustitletext_pt2_ptone">Prêmios do Inverno de 2026 Parte 2</item>
+    <item suffix="statustitletext_ptone">Prêmios do Inverno de 2026 Parte 1</item>
     <item suffix="steaster_promopanel_gilbubble">Este irlandês briguento só pensa em unificação. O que poderia dar errado?</item>
     <item suffix="stonecutters_friendaction">Câmeras Espiãs</item>
     <item suffix="stonecutters_friendtip">Toque nos edifícios para espiar seus amigos e ganhar Emblemas!</item>
@@ -8253,7 +8264,7 @@ CONTINUE MELHORANDO PARA SEMPRE</item>
     <item suffix="xmas2014_prizes_pt2_countdown">Pegue-os enquanto ainda pode! Termina em</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Colete sinos dos seus amigos!</item>
     <item suffix="xmas2014_spawnselves">Gera elfos</item>
-    <item suffix="xmas2014_title">Inverno de 2014</item>
+    <item suffix="xmas2014_title">Inverno de 2026</item>
     <item suffix="xmas2014calender_datelocked">Confira de novo outro dia.</item>
     <item suffix="xmas2014calender_dec03">Desbloqueia em 3 de dezembro</item>
     <item suffix="xmas2014calender_dec04">Desbloqueia em 4 de dezembro</item>
@@ -8276,13 +8287,13 @@ CONTINUE MELHORANDO PARA SEMPRE</item>
     <item suffix="xmas2014guidepanel2_panelone">Toque nos elfos festeiros para engarrafá-los, depois, ‘deporte-os’ com o canhão!</item>
     <item suffix="xmas2014guidepanel2_panelthree">Acumule Sinos dos Elfos para ganhar prêmios incríveis!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Colete Engrenagens para melhorar seu canhão com mais potência!</item>
-    <item suffix="xmas2014guidepanel2_tip">O evento acaba em 14 de janeiro, 2014. Você pode coletar Sinos dos Elfos a tempo?</item>
-    <item suffix="xmas2014guidepanel2_title">Guia do Inverno de 2014 Parte 2</item>
+    <item suffix="xmas2014guidepanel2_tip">O evento acaba em 18 de janeiro, 2027. Você pode coletar Sinos dos Elfos a tempo?</item>
+    <item suffix="xmas2014guidepanel2_title">Guia do Inverno de 2026 Parte 2</item>
     <item suffix="xmas2014guidepanel_panelone">Faça Presentes para o Papai Noel na Oficina de Brinquedos.</item>
     <item suffix="xmas2014guidepanel_panelthree">Ganhe prêmios por ajudar o Papai Noel a dar presentes que todos esquecerão antes do Ano-Novo.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Termine as tarefas na lista do Noel por prêmios e presentes.</item>
-    <item suffix="xmas2014guidepanel_tip">A Parte 1 acaba em 24 de dezembro, 2014. Você pode fazer todos os presentes a tempo?</item>
-    <item suffix="xmas2014guidepanel_title">Guia do Inverno de 2014 Parte 1</item>
+    <item suffix="xmas2014guidepanel_tip">A Parte 1 acaba em 24 de dezembro, 2026. Você pode fazer todos os presentes a tempo?</item>
+    <item suffix="xmas2014guidepanel_title">Guia do Inverno de 2026 Parte 1</item>
     <item suffix="xmas2014prestige_pt1_footer">Rosquinhas Grátis a cada 2.000 Presentes coletados!</item>
     <item suffix="xmas2014prestige_pt1_title">É o Natal!</item>
     <item suffix="xmas2014prestige_pt1_topstart">Toque para revelar uma, duas ou três rosquinhas!</item>
@@ -8834,14 +8845,5 @@ CONTINUE MELHORANDO PARA SEMPRE</item>
     <item suffix="zombiecurrency_singular">Cérebro</item>
     <item suffix="zombies">Zumbis</item>
     <item suffix="zombiesandwich_excitingtext">Premia 325 Pontos SAM</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Evento Black Friday desbloqueado!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Conclua até 5 Tarefas Diárias exclusivas por dia para ganhar Tokens de Ouro — as últimas dão ainda mais! Elas reiniciam todo dia à meia-noite.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Caixas de Mistérios da Black Friday</item>
-    <item suffix="blackfriday2026_boxespreview_body">Confira as Caixas de Mistérios na Loja agora mesmo e gaste seus Tokens de Ouro a partir de 27 de novembro!</item>
-    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Ganhe Tokens de Ouro nas Tarefas Diárias e gaste-os em Caixas de Mistérios!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">As Caixas de Mistérios da Black Friday chegaram!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">As Caixas de Mistérios da Black Friday já estão disponíveis na Loja! Gaste seus Tokens de Ouro por 1 Token por caixa até 31 de dezembro.</item>
-    <item suffix="blackfriday2026_boxeslocked">Desbloqueia em 27 de novembro!</item>
   </group>
 </sbtp>

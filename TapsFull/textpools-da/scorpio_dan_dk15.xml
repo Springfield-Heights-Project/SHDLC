@@ -2579,7 +2579,7 @@
     <item suffix="dyn_undermaintenance_name">Under vedligeholdelse</item>
     <item suffix="err_invalidtoken_body">Der er logget ind på denne konto på en anden enhed.</item>
     <item suffix="err_invalidtoken_name">Kunne ikke gemme</item>
-    <item suffix="event_newyears2014_name">Nytår 2015</item>
+    <item suffix="event_newyears2014_name">Nytår 2027</item>
     <item suffix="evt_shootingdownufo02_3_dlg_start_1_kang">Stop! Vores skib kan kun klare to træffere til af den slags!</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_1_kang">Av. Av. AV! Jeg tror, jeg forvred en tentakel.</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_2_frink">Pletskud! Jeg har fået en ny strålekanon på lager.</item>
@@ -3221,7 +3221,7 @@ kræver 50 MB lagerplads.</item>
     <item suffix="set_werewolves_name">Varulve</item>
     <item suffix="set_whackingday_name">Whacking Day</item>
     <item suffix="set_whentheboughbreaks_name">Mens legen er god</item>
-    <item suffix="set_winter2014_name">Vinter 2014</item>
+    <item suffix="set_winter2014_name">Vinter 2026</item>
     <item suffix="set_winter2015_name">Vinter 2015</item>
     <item suffix="set_winter2016_name">Vinter 2016</item>
     <item suffix="set_winter2017_name">Vinter 2017</item>

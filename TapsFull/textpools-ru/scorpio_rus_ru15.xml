@@ -2581,7 +2581,7 @@
     <item suffix="dyn_undermaintenance_name">Ведутся тех. работы</item>
     <item suffix="err_invalidtoken_body">Данная учетная запись используется на другом устройстве.</item>
     <item suffix="err_invalidtoken_name">Не удается сохранить игру</item>
-    <item suffix="event_newyears2014_name">Новый 2015-й год</item>
+    <item suffix="event_newyears2014_name">Новый 2027-й год</item>
     <item suffix="evt_shootingdownufo02_3_dlg_start_1_kang">Хватит! Наш корабль сможет выдержать еще не более двух таких ударов!</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_1_kang">Ой. Ой. ОЙ! Кажется, я вывихнул щупальце.</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_2_frink">Прямо в яблочко! Я поместил новую Лучевую пушку в хранилище.</item>
@@ -3224,7 +3224,7 @@
     <item suffix="set_werewolves_name">Оборотни</item>
     <item suffix="set_whackingday_name">День Изгнания</item>
     <item suffix="set_whentheboughbreaks_name">Когда сломается ветка</item>
-    <item suffix="set_winter2014_name">Зима 2014 года</item>
+    <item suffix="set_winter2014_name">Зима 2026 года</item>
     <item suffix="set_winter2015_name">Зима 2015 года</item>
     <item suffix="set_winter2016_name">Зима 2016 года</item>
     <item suffix="set_winter2017_name">Зима 2017 года</item>
