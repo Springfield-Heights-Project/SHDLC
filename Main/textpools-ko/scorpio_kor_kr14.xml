@@ -455,6 +455,15 @@
     <item suffix="blackfriday2021_title">블랙 프라이데이 2021</item>
     <item suffix="blackfriday2022_title">블랙 프라이데이 2022</item>
     <item suffix="blackfriday2023_title">블랙 프라이데이 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">지금 상점에서 블랙 프라이데이 수수께끼 상자를 만나보세요! 12월 31일까지 상자당 골드 토큰 1개로 구매할 수 있습니다.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">블랙 프라이데이 수수께끼 상자 출시!</item>
+    <item suffix="blackfriday2026_boxeslocked">11월 27일에 잠금 해제!</item>
+    <item suffix="blackfriday2026_boxespreview_body">지금 상점에서 수수께끼 상자를 미리 살펴보고, 11월 27일부터 골드 토큰으로 구매해 보세요!</item>
+    <item suffix="blackfriday2026_boxespreview_title">블랙 프라이데이 수수께끼 상자</item>
+    <item suffix="blackfriday2026_eventunlocked_body">매일 최대 5개의 특별 일일 과제를 완료하고 골드 토큰을 얻으세요. 후반 과제일수록 보상이 커집니다! 과제는 매일 자정에 초기화됩니다.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">블랙 프라이데이 이벤트 잠금 해제!</item>
+    <item suffix="blackfriday2026_storeinfo">일일 과제로 골드 토큰을 획득하고 수수께끼 상자에 사용하세요!</item>
+    <item suffix="blackfriday2026_storetitle">블랙 프라이데이 2026</item>
     <item suffix="blackfriday_shortcutinfo">블랙 프라이데이 행사!</item>
     <item suffix="blackfridaydealin">블랙 프라이데이 행사까지:</item>
     <item suffix="blackhistory_24hourexpiry_text">흑인의 역사가 {1}:{2} 후에 끝납니다! 속도를 높이세요! 아직 완료할 시간이 있습니다!</item>
@@ -1575,11 +1584,13 @@
     <item suffix="feb2014_wheel_youwon">상자에 들어간 아이템:</item>
     <item suffix="feds_floatingtext">{0} 님이 보낸 연방 요원 잘가!</item>
     <item suffix="fedsbutton_systemmessage">연방 요원 버튼을 눌러 친구의 마을에 연방 요원을 보내세요! 연방 요원들은 보너스 통화를 벌어들입니다.</item>
+    <item suffix="fedsbutton_tip">연방 요원 버튼을 눌러 친구의 마을에 연방 요원을 보내세요!</item>
     <item suffix="fedscleared_systemmessage">모든 연방 요원을 몰아냈습니다. 당분간 마을은 안전합니다.</item>
     <item suffix="fedsfull_body">이 마을에는 연방 요원들이 득실거립니다! 나중에 다시 오거나 다른 마을에 연방 요원을 보내세요!</item>
     <item suffix="fedsfull_title">너무 많은 연방 요원!</item>
     <item suffix="fedsintown_systemmessage">한 친구가 당신의 스프링필드를 조사하라고 연방 요원을 보냈습니다! 그들을 눌러서 제거하세요!</item>
     <item suffix="fedsinvestigating_systemmessage">연방 요원들이 불법 이민자를 조사하고 있습니다.</item>
+    <item suffix="fedsinvestigating_label">남은 연방 요원:</item>
     <item suffix="fedsredirect_systemmessage">그들을 다른 마을로 보내는 것이 좋을 겁니다.</item>
     <item suffix="fertilizer_plural">비료</item>
     <item suffix="fertilizer_singular">비료</item>
@@ -5493,8 +5504,8 @@ Copyright (C) 1999-2007 by authors.
     <item suffix="stateofdespair_title">절망의 주</item>
     <item suffix="statues">조각상</item>
     <item suffix="statustitletext_name">습격</item>
-    <item suffix="statustitletext_pt2_ptone">2014년 겨울 파트 2 보상</item>
-    <item suffix="statustitletext_ptone">2014년 겨울 파트 1 보상</item>
+    <item suffix="statustitletext_pt2_ptone">2026년 겨울 파트 2 보상</item>
+    <item suffix="statustitletext_ptone">2026년 겨울 파트 1 보상</item>
     <item suffix="steaster_promopanel_gilbubble">이 아일랜드 주정뱅이는 통합의 상징입니다. 별일이야 있겠습니까?</item>
     <item suffix="stonecutters_friendaction">감시 카메라</item>
     <item suffix="stonecutters_friendtip">건물을 눌러서 친구를 몰래 감시하고 로고를 모으세요!</item>
@@ -8166,7 +8177,7 @@ DNA {1}개</item>
     <item suffix="xmas2014_prizes_pt2_countdown">늦기 전에 차지하세요! 종료까지:</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">친구들에게 방울을 수집하세요!</item>
     <item suffix="xmas2014_spawnselves">엘프 새로 생성</item>
-    <item suffix="xmas2014_title">2014년 겨울</item>
+    <item suffix="xmas2014_title">2026년 겨울</item>
     <item suffix="xmas2014calender_datelocked">다음에 다시 확인하기</item>
     <item suffix="xmas2014calender_dec03">12월 3일에 해제</item>
     <item suffix="xmas2014calender_dec04">12월 4일에 해제</item>
@@ -8189,13 +8200,13 @@ DNA {1}개</item>
     <item suffix="xmas2014guidepanel2_panelone">파티광 엘프들을 눌러 병 속에 가두고 대포를 사용해 추방하세요!</item>
     <item suffix="xmas2014guidepanel2_panelthree">엘프 방울을 모으고 멋진 보상을 받으세요!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">톱니바퀴를 수집해서 대포를 업그레이드하여 더 큰 화력을 얻으세요!</item>
-    <item suffix="xmas2014guidepanel2_tip">이벤트는 2014년 1월 14일에 끝납니다. 그때까지 엘프 방울을 수집할 수 있을까요?</item>
-    <item suffix="xmas2014guidepanel2_title">2014년 겨울 파트 2 가이드</item>
+    <item suffix="xmas2014guidepanel2_tip">이벤트는 2027년 1월 18일에 끝납니다. 그때까지 엘프 방울을 수집할 수 있을까요?</item>
+    <item suffix="xmas2014guidepanel2_title">2026년 겨울 파트 2 가이드</item>
     <item suffix="xmas2014guidepanel_panelone">장난감 작업장에서 산타를 위해 선물 만들기</item>
     <item suffix="xmas2014guidepanel_panelthree">산타의 선물 배달을 도와주고 놀라운 보상을 받으세요.</item>
     <item suffix="xmas2014guidepanel_paneltwo">산타의 리스트에서 과제를 완료하여 보상과 더 많은 선물 받기</item>
-    <item suffix="xmas2014guidepanel_tip">파트 1은 2014년 12월 24일에 끝납니다. 시간 내에 모든 선물을 만들 수 있을까요?</item>
-    <item suffix="xmas2014guidepanel_title">2014년 겨울 파트 1 가이드</item>
+    <item suffix="xmas2014guidepanel_tip">파트 1은 2026년 12월 24일에 끝납니다. 시간 내에 모든 선물을 만들 수 있을까요?</item>
+    <item suffix="xmas2014guidepanel_title">2026년 겨울 파트 1 가이드</item>
     <item suffix="xmas2014prestige_pt1_footer">선물 2000개를 모을 때마다 무료 도넛!</item>
     <item suffix="xmas2014prestige_pt1_title">메리 크리스마스!</item>
     <item suffix="xmas2014prestige_pt1_topstart">눌러서 도넛 1개나 2개나 3개를 받으세요!</item>
@@ -8747,14 +8758,5 @@ DNA {1}개</item>
     <item suffix="zombiecurrency_singular">뇌</item>
     <item suffix="zombies">좀비</item>
     <item suffix="zombiesandwich_excitingtext">325 몬배협 포인트를 제공합니다.</item>
-    <item suffix="blackfriday2026_eventunlocked_title">블랙 프라이데이 이벤트 잠금 해제!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">매일 최대 5개의 특별 일일 과제를 완료하고 골드 토큰을 얻으세요. 후반 과제일수록 보상이 커집니다! 과제는 매일 자정에 초기화됩니다.</item>
-    <item suffix="blackfriday2026_boxespreview_title">블랙 프라이데이 수수께끼 상자</item>
-    <item suffix="blackfriday2026_boxespreview_body">지금 상점에서 수수께끼 상자를 미리 살펴보고, 11월 27일부터 골드 토큰으로 구매해 보세요!</item>
-    <item suffix="blackfriday2026_storetitle">블랙 프라이데이 2026</item>
-    <item suffix="blackfriday2026_storeinfo">일일 과제로 골드 토큰을 획득하고 수수께끼 상자에 사용하세요!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">블랙 프라이데이 수수께끼 상자 출시!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">지금 상점에서 블랙 프라이데이 수수께끼 상자를 만나보세요! 12월 31일까지 상자당 골드 토큰 1개로 구매할 수 있습니다.</item>
-    <item suffix="blackfriday2026_boxeslocked">11월 27일에 잠금 해제!</item>
   </group>
 </sbtp>

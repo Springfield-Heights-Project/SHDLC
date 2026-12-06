@@ -2,6 +2,9 @@
 	<ExitScript>
 		<Action type="gotoFrontend" />
 	</ExitScript>
+	<SetPartTwoActive parallel="true"><!-- LandVisited during Part 2 -->
+		<Action type="setVariable" boolVariable="XMAS2014_Pt2" boolValue="true" />
+	</SetPartTwoActive>
 	<KillSanta ignoreHUD="true">
 		<Action type="deletecharacter" character="Xmas2014_Santa" />
 	</KillSanta>
@@ -78,14 +81,11 @@
 		</Action>
 	</FireElfCannon>
 	<ActualFireElfCannon parallel="true" cached="true">
-		<Action type="checkRequirements">
+		<Action type="checkRequirements"><!-- the ElfCannonLaunch minigame never re-armed (its "Playing" state does not exist), so firing and the cooldown are scripted here -->
 			<Requirements>
-				<Requirement type="formula" formula="ignoreFire==1" />
+				<Requirement type="formula" formula="lessThan(timesToFire,3)" />
 			</Requirements>
 			<True>
-				<Action type="setMiniGameState" name="ElfCannonLaunch" state="Playing" />
-			</True>
-			<False>
 				<Action type="setVariable" intVariable="cannonShots" intValue="1" />
 				<Action type="checkRequirements">
 					<Requirements>
@@ -122,7 +122,7 @@
 								<Requirement type="formula" formula="lessThan(timesToFire,3)" />
 							</Requirements>
 							<False>
-								<Action type="setMiniGameState" name="ElfCannonLaunch" state="Ready" />
+								<Action type="setVariable" dateVariable="CannonCooldownStart" />
 							</False>
 						</Action>
 					</True>
@@ -158,13 +158,58 @@
 				</Action>
 				<Action type="setVariable" intVariable="totalTimesFired" intValue="totalTimesFired+1" />
 				<Action type="setVariable" intVariable="currentTimesFired" intValue="currentTimesFired+1" />
+			</True>
+		</Action>
+	</ActualFireElfCannon>
+	<CheckElfCannonCooldown parallel="true" ignoreHUD="true"><!-- after 3 shots: re-arm once the cooldown (minus the cannon upgrades' bonus) has passed -->
+		<Action type="setVariable" dateVariable="CannonNow" />
+		<Action type="checkRequirements">
+			<Requirements>
+				<Requirement type="formula" formula="timesToFire==3" />
+				<Requirement type="formula" formula="(CannonNow - CannonCooldownStart) &gt;= (toDouble(System::getConfigValue('__XMAS2014_GameConfig:ElfCannon:CooldownSeconds__')) - System::evaluate('Selector::XMAS2014_CanonTimeBonus'))" />
+			</Requirements>
+			<True>
+				<Action type="runScript" package="XMAS2014_Scripts_Pt2" script="ResetElfCannon" />
+			</True>
+		</Action>
+	</CheckElfCannonCooldown>
+	<ElfCannonTapped ignoreHUD="true"><!-- tapping the cannon fires; the HUD cannon button only pans to it -->
+		<Action type="setVariable" dateVariable="CannonNow" />
+		<Action type="checkRequirements">
+			<Requirements>
+				<Requirement type="formula" formula="timesToFire==3" />
+				<Requirement type="formula" formula="(CannonNow - CannonCooldownStart) &gt;= (toDouble(System::getConfigValue('__XMAS2014_GameConfig:ElfCannon:CooldownSeconds__')) - System::evaluate('Selector::XMAS2014_CanonTimeBonus'))" />
+			</Requirements>
+			<True>
+				<Action type="setVariable" intVariable="timesToFire" intValue="0" />
+			</True>
+		</Action>
+		<Action type="checkRequirements">
+			<Requirements>
+				<Requirement type="formula" formula="lessThan(timesToFire,3)" />
+			</Requirements>
+			<True>
+				<Action type="runScript" package="XMAS2014_Scripts_Pt2" script="FireElfCannon" />
+			</True>
+			<False>
+				<Action type="floatText">
+					<Attribute name="config">
+						<AttributeSet name="text">
+							<Attribute name="text" program="Locale::secondsToTimeString(max(0, (toDouble(System::getConfigValue('__XMAS2014_GameConfig:ElfCannon:CooldownSeconds__')) - System::evaluate('Selector::XMAS2014_CanonTimeBonus')) - (CannonNow - CannonCooldownStart)));" />
+							<Attribute name="font" value="eFont_XLBold" />
+							<Attribute name="color" value="FFFFFFFF" />
+							<Attribute name="name" value="cannonCooldown" />
+							<Attribute name="duration" value="2s" />
+							<Attribute name="speed" value="1.2" />
+							<Attribute name="resetTime" value="true" />
+						</AttributeSet>
+					</Attribute>
+				</Action>
 			</False>
 		</Action>
-		<Action type="setVariable" intVariable="ignoreFire" intValue="0" />
-	</ActualFireElfCannon>
+	</ElfCannonTapped>
 	<ResetElfCannon parallel="true" ignoreHud="true">
 		<Action type="setVariable" intVariable="timesToFire" intValue="0" />
-		<Action type="setVariable" intVariable="ignoreFire" intValue="1" />
 		<Action type="checkRequirements">
 			<Requirement type="formula" formula="greaterThan(FullBottles,0)" />
 			<True>
@@ -242,7 +287,7 @@
 				<Action type="setVariable" boolVariable="OpenLeaderboard" boolValue="false" />
 				<Action type="gotoState" state="WorldState_Leaderboard">
 					<Extras>
-						<Attribute name="MenuConfig" value="XMAS2014_LeaderboardMenuConfig_Pt2:LeaderboardMenu" />
+						<Attribute name="MenuConfig0" value="XMAS2014_LeaderboardMenuConfig_Pt2:LeaderboardMenu" />
 					</Extras>
 				</Action>
 			</True>
@@ -263,15 +308,23 @@
 		<Action type="setVariable" boolVariable="OpenLeaderboard" boolValue="true" />
 	</OnFriendButtonPressed>
 	<CannonButtonPressed ignoreHUD="true">
-		<Action type="pantoobject" building="ElfCannon" fakeTouch="false" />
+		<Action type="pantoobject" building="ElfCannon" fakeTouch="false" /><!-- only pans: the firing animation doesn't play when fired from the HUD; tapping the cannon fires -->
 	</CannonButtonPressed>
-	<ElfZapperButtonPressed>
-		<Action type="notification" title="UI_ElflectricSwatter_name" text="UI_ElfSwatter_SystemMessage" button="UI_OK" icon="ICO_MHUD_XMAS14_Teleporter_SE" />
+	<ElfZapperButtonPressed><!-- the hold-to-use vacuum doesn't work in the current game build: like THOH2013's vacuum, the button bottles every bad elf at once -->
+		<Action type="checkRequirements"><!-- the cooldown only starts if there was an elf to catch -->
+			<Requirements>
+				<Requirement type="character count" name="Xmas014_BadElf" quantity="1" />
+			</Requirements>
+			<True>
+				<Action type="setVariable" intVariable="ElfBottlerCooldown" intValue="serverTime(0) + int(System::getConfigValue('__XMAS2014_GameConfig:ElfBottler:CooldownHours__')) * 3600" />
+				<Action type="runScriptOnAll" character="Xmas014_BadElf" script="StunBadElf" package="XMAS2014_Scripts_Pt2" />
+			</True>
+		</Action>
 	</ElfZapperButtonPressed>
 	<SpecialEventButtonInFriendMapPressed>
 		<Action type="gotoState" state="WorldState_Leaderboard">
 			<Extras>
-				<Attribute name="MenuConfig" value="XMAS2014_LeaderboardMenuConfig_Pt2:LeaderboardMenu" />
+				<Attribute name="MenuConfig0" value="XMAS2014_LeaderboardMenuConfig_Pt2:LeaderboardMenu" />
 			</Extras>
 		</Action>
 	</SpecialEventButtonInFriendMapPressed>
@@ -437,6 +490,7 @@
 		<Action type="dialogue" character="happylittleelf_leopold" text="QST_ProjectAfterParty01_3_dlg_Start_8_Leopold" revealSpeed="medium" />
 		<Action type="dialogue" character="happylittleelf_bismuth" text="QST_ProjectAfterParty01_3_dlg_Start_9_Bismuth" revealSpeed="medium" />
 		<Action type="dialogue" character="Homer" text="QST_ProjectAfterParty01_3_dlg_Start_10_Homer" revealSpeed="medium" />
+		<Action type="reparseBuildMenu" />
 		<Action type="recommendation" recType="Event" eventName="SET_Winter2014_name" name="XMAS2014ScriptObject_Pt2" />
 	</ProjectAfterParty01_Start>
 	<ProjectAfterParty01_End>
@@ -492,6 +546,7 @@
 		<Action type="checkRequirements">
 			<Requirement type="quest" quest="ProjectAfterParty01" />
 			<False>
+				<Action type="reparseBuildMenu" />
 				<Action type="recommendation" recType="Event" eventName="SET_Winter2014_name" name="XMAS2014ScriptObject_Pt2" />
 			</False>
 		</Action>
@@ -523,6 +578,7 @@
 		<Action type="dialogue" character="HappyLittleElf01_Drunk" text="QST_ProjectAfterParty03_3_dlg_End_3_DrunkElf" revealSpeed="medium" />
 	</ProjectAfterParty03_End>
 	<OCannonbaum01_Start>
+		<Action type="reparseBuildMenu" />
 		<Action type="runScript" script="LaunchGuidePanel" package="XMAS2014_Scripts" />
 		<Action type="dialogue" character="Homer" text="QST_OCannonbaum01_3_dlg_Start_1_Homer" revealSpeed="medium" />
 		<Action type="dialogue" character="Frink" text="QST_OCannonbaum01_3_dlg_Start_2_Frink" revealSpeed="medium" />
@@ -592,6 +648,10 @@
 	</ProjectAfterParty09_Start>
 	<ProjectAfterParty10_Start>
 		<Action type="setVariable" intVariable="currentTimesFired" intValue="0" />
+		<Action type="setVariable" boolVariable="ProjectAfterParty10Complete" boolValue="false" /><!-- these are stored in the save: reset any left from an earlier run -->
+		<Action type="setVariable" boolVariable="ProjectAfterParty11Active" boolValue="false" />
+		<Action type="setVariable" boolVariable="ProjectAfterParty12Active" boolValue="false" />
+		<Action type="setVariable" boolVariable="ProjectAfterParty13Started" boolValue="false" />
 		<Action type="dialogue" character="Lisa" text="QST_ProjectAfterParty10_3_dlg_Start_1_Lisa" revealSpeed="medium" />
 		<Action type="dialogue" character="Lisa" text="QST_ProjectAfterParty10_3_dlg_Start_2_Lisa" revealSpeed="medium" />
 		<Action type="dialogue" character="Lisa" text="QST_ProjectAfterParty10_3_dlg_Start_3_Lisa" revealSpeed="medium" />
@@ -628,6 +688,13 @@
 		<Action type="dialogue" character="Skinner" text="QST_ProjectAfterParty13_3_dlg_Start_1_Skinner" revealSpeed="medium" />
 		<Action type="dialogue" character="Bart" text="QST_ProjectAfterParty13_3_dlg_Start_2_Bart" revealSpeed="medium" />
 	</ProjectAfterParty13_Start>
+	<ProjectAfterParty13_End><!-- 6 Shattered Dreams tokens and the Xmas box, like Thanksgiving 2015's last quest -->
+		<Action type="notificationLarge" title="CON_ShatteredDreamsMysteryBox_name" button="UI_OK" text="UI_ShatteredDreams_notif" icon="ICO_STOR_Single_ShatteredDreams_MysteryBox" />
+		<Action type="reward" save="true" ShatteredToken="6" />
+		<Action type="recommendation" recType="Promoted" name="ShatteredDreamsMysteryBox_Xmas" limitedTime="true" limitedTimeEndDate="XMAS2014_ShatteredDreamsEnd" />
+		<Action type="reparseBuildMenu" />
+		<Action type="consumable" consumable="ShatteredDreamsMysteryBox_Xmas" fromInventory="false" />
+	</ProjectAfterParty13_End>
 	<BetterOnesElf01_Start>
 		<Action type="dialogue" character="Frink" text="QST_BetterOnesElf01_3_dlg_Start_1_Frink" revealSpeed="medium" />
 		<Action type="dialogue" character="Frink" text="QST_BetterOnesElf01_3_dlg_Start_2_Frink" revealSpeed="medium" />
@@ -648,7 +715,7 @@
 		<Action type="runScript" script="ElfZapperButtonPressed" package="XMAS2014_Scripts_Pt2" />
 	</ElfBottler_Start>
 	<OCannonBaum01_Obj_1_Complete>
-		<Action type="gotoState" state="GameState_PrizeTrack" />
+		<Action type="runScript" package="XMAS2014_Scripts" script="GoToHubPrizeTrack" />
 		<Action type="setVariable" boolVariable="ShowLeaderboard" boolValue="true" />
 	</OCannonBaum01_Obj_1_Complete>
 	<AVeryBreweryChristmasPt1_Start>

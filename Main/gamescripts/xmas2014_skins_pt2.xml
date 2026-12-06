@@ -1,4 +1,12 @@
 ﻿<Skins>
+	<MasterList>
+		<DataID id="44600" name="BadLittleElf01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="44601" name="BadLittleElf02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="44602" name="BadLittleElf03" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="44603" name="BadLittleElf04" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="44604" name="ElfCannon02" />
+		<DataID id="44605" name="ElfCannon03" />
+	</MasterList>
 	<Skin id="44600" name="BadLittleElf01" character="Xmas014_BadElf" userSelectable="false" animNamesAsCharacter="true" avatar="HappyLittleElf01" needsUnlock="false">
 		<Subland value="Springfield" />
 		<Animations character="HappyLittleElf01">

@@ -2579,7 +2579,7 @@
     <item suffix="dyn_undermaintenance_name">Manutenzione in corso</item>
     <item suffix="err_invalidtoken_body">Accesso all'account avvenuto da un altro dispositivo.</item>
     <item suffix="err_invalidtoken_name">Salvataggio fallito</item>
-    <item suffix="event_newyears2014_name">Anno nuovo 2015</item>
+    <item suffix="event_newyears2014_name">Anno nuovo 2027</item>
     <item suffix="evt_shootingdownufo02_3_dlg_start_1_kang">Basta così! La nostra nave può reggere solo altri due colpi di questa potenza!</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_1_kang">Ahia. Ahia. AHIA! Mi sono storto un tentacolo.</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_2_frink">Centro perfetto! Ho una nuova Pistola a raggi a disposizione.</item>
@@ -3219,7 +3219,7 @@ di spazio libero.</item>
     <item suffix="set_werewolves_name">Lupi mannari</item>
     <item suffix="set_whackingday_name">Festa delle Mazzate</item>
     <item suffix="set_whentheboughbreaks_name">Quando si spezza il ramo</item>
-    <item suffix="set_winter2014_name">Inverno 2014</item>
+    <item suffix="set_winter2014_name">Inverno 2026</item>
     <item suffix="set_winter2015_name">Inverno 2015</item>
     <item suffix="set_winter2016_name">Inverno 2016</item>
     <item suffix="set_winter2017_name">Inverno 2017</item>

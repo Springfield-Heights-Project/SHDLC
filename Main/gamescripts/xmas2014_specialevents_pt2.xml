@@ -1,12 +1,17 @@
 ﻿<SpecialEvents>
+	<MasterList>
+		<DataID id="4197" name="XMAS2014_Pt2" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="4198" name="XMAS2014_Pt2_BadElvesSpawning" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+	</MasterList>
 	<SpecialEvent id="4197" name="XMAS2014_Pt2">
 		<LoopScript package="XMAS2014_Scripts_Pt2" script="WobbleCannonButton" interval="60s" interval_variance="5s" loop="true" playThenWait="false" />
 		<GuideData title="UI_XMAS2014GUIDEPANEL2_title" tip="UI_XMAS2014GUIDEPANEL2_tip" step1="UI_XMAS2014GUIDEPANEL2_panelone" step2="UI_XMAS2014GUIDEPANEL2_paneltwo" step3="UI_XMAS2014GUIDEPANEL2_panelthree" img1="ICO_XMAS2014P2_Step1Image" img2="ICO_XMAS2014P2_Step2Image" img3="ICO_XMAS2014P2_Step3Image" countdownText="UI_XMAS2014Pt2Guide_countdown" endDate="XMASTwentyFourteenPtTwoPrizeTrackEnd"></GuideData>
-		<PrizeListButton icon="ICO_XMAS2014_BellTrophy">
+		<PrizeListButton icon="ico_xmas2014_trophy">
 			<Requirements>
 				<Requirement type="land" land="Springfield" />
 				<Requirement type="building" building="ElfCannon" />
 			</Requirements>
+			<Script package="XMAS2014_Scripts" name="GoToHubPrizeTrack" />
 		</PrizeListButton>
 		<HUDCurrencies buttonType="guide">
 			<Requirements>
@@ -52,11 +57,17 @@
 		<OnEvent event="BuildingTouched" ignoreTypeCheck="true">
 			<Script package="XMAS2014_Scripts_Pt2" name="UpdateGunPowderBalance" />
 		</OnEvent>
-		<OnEvent event="MinigameReady" onObject="ElfCannon" user="local">
-			<Script package="XMAS2014_Scripts_Pt2" name="ResetElfCannon" />
+		<OnEvent event="BuildingTouched" onObject="ElfCannon" user="local">
+			<Script package="XMAS2014_Scripts_Pt2" name="ElfCannonTapped" />
+		</OnEvent>
+		<OnEvent event="LandVisited" user="local" ignoreTypeCheck="true">
+			<Script package="XMAS2014_Scripts_Pt2" name="CheckElfCannonCooldown" />
 		</OnEvent>
 		<OnEvent event="LandVisited" user="local" ignoreTypeCheck="true">
 			<Script package="XMAS2014_Scripts_Pt2" name="ResetSOTElfSessionStartTime" />
+		</OnEvent>
+		<OnEvent event="LandVisited" user="local" ignoreTypeCheck="true"><!-- saves that already hold XMAS2014_Pt2=false (it used to be a GlobalVariables default) never take this event's true -->
+			<Script package="XMAS2014_Scripts_Pt2" name="SetPartTwoActive" />
 		</OnEvent>
 		<SpecialButtons>
 			<Button mode="game" icon="ICO_MHUD_XMAS14_Teleporter_SE">
@@ -64,6 +75,7 @@
 					<Requirement type="land" land="Springfield" />
 					<Requirement type="variable" variable="XMAS2014_Pt2" />
 					<Requirement type="variable" variable="XMAS2014ToolStunner" />
+					<Requirement type="formula" formula="lessThan(User::getVariable('ElfBottlerCooldown'), serverTime(0))" />
 				</Requirements>
 				<RunScript>
 					<Script name="ElfZapperButtonPressed" package="XMAS2014_Scripts_Pt2" />
@@ -377,11 +389,14 @@
 		</Buildings>
 		<Variable name="XMAS2014ToolStunner" value="false" />
 		<Variable name="XMAS2014StunnedBadElves" value="0" />
+		<Variable name="ElfBottlerCooldown" value="0" />
 		<Variable name="bankedElves" value="0" />
 		<Variable name="XMAS2014_Pt2" value="true" />
 		<Variable name="elvesToBeFired" value="0" />
 		<Variable name="timesToFire" value="0" />
 		<Variable name="ignoreFire" value="0" />
+		<Variable name="CannonCooldownStart" value="0" />
+		<Variable name="CannonNow" value="0" owner="0" />
 		<Variable name="cannonShots" value="0" />
 		<Variable name="currentTimesFired" value="0" />
 		<Variable name="totalTimesFired" value="0" />

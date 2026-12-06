@@ -1,4 +1,48 @@
 ﻿<QuestPackage>
+	<MasterList>
+		<DataID id="53813" name="BetterOnesElf01" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53814" name="BetterOnesElf02" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53815" name="BetterOnesElf03" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53816" name="BetterOnesElf04" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53817" name="DeleteSanta" />
+		<DataID id="53818" name="BellBonus" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53820" name="AnnualGiftMan" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53821" name="ElfBottler" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53822" name="AVeryBreweryChristmasPt1" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53823" name="AVeryBreweryChristmasPt2" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53829" name="TheNorthPole" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53830" name="AllSequelsArentEqual" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53831" name="CabooseontheLoose" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53832" name="TropicalIslandNofari" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53833" name="BestNewYearsDayEver01" onDeprecated="delete" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
+		<DataID id="53834" name="BestNewYearsDayEver02" onDeprecated="delete" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
+		<DataID id="53835" name="BestNewYearsDayEver03" onDeprecated="delete" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
+		<DataID id="53836" name="BestNewYearsDayEver04" onDeprecated="delete" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
+		<DataID id="53837" name="DrNoEl" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53838" name="BestNewYearsDayEver05" onDeprecated="delete" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
+		<DataID id="53849" name="AVeryBreweryChristmasPt1Reward" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53900" name="ProjectAfterParty01" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53901" name="ProjectAfterParty01_Alt" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53902" name="ChristmasWasHere" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53903" name="ProjectAfterParty02" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53905" name="ProjectAfterParty03" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53906" name="OCannonbaum01" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53907" name="OCannonbaum02" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53908" name="OCannonbaum03" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53909" name="OCannonbaum04" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53910" name="ProjectAfterParty04" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53911" name="ProjectAfterParty05" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53912" name="ProjectAfterParty06" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53913" name="ProjectAfterParty07" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53914" name="ProjectAfterParty08" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53915" name="ProjectAfterParty09" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53916" name="ProjectAfterParty10" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53917" name="ProjectAfterParty11" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" /><!-- 11, 12 and their EndDummies had no dates, so a save kept them complete from an earlier run -->
+		<DataID id="53918" name="ProjectAfterParty12" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53919" name="ProjectAfterParty13" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53920" name="ProjectAfterParty11EndDummy" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53921" name="ProjectAfterParty12EndDummy" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+	</MasterList>
 	<Quest id="53817" name="DeleteSanta" tags="eventquest" repeatable="true">
 		<Requirements>
 			<Requirement type="character" name="Xmas2014_Santa" />
@@ -9,9 +53,11 @@
 		<Objectives>
 			<Objective type="none" />
 		</Objectives>
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53818" name="BellBonus" repeatable="true" icon="ElfBells" reqType="any">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem8__" />
 		</Requirements>
@@ -27,7 +73,8 @@
 		</BranchCondition>
 		<True>
 			<Quest id="53900" name="ProjectAfterParty01" tags="eventquest" icon="Santa">
-				<Priority types="LimitedTime|FeatureUnlock" />
+				<Priority custom="101" />
+				<SidebarBadge type="LimitedTime" />
 				<Requirements>
 					<Requirement type="level" level="6" />
 					<Requirement type="quest" quest="MyPad" />
@@ -43,7 +90,8 @@
 		</True>
 		<False>
 			<Quest id="53901" name="ProjectAfterParty01_Alt" tags="eventquest" icon="Santa">
-				<Priority types="LimitedTime|FeatureUnlock" />
+				<Priority custom="101" />
+				<SidebarBadge type="LimitedTime" />
 				<Requirements>
 					<Requirement type="quest" quest="ChristmasWasHere" />
 				</Requirements>
@@ -56,7 +104,8 @@
 		</False>
 	</QuestBranch>
 	<Quest id="53902" name="ChristmasWasHere" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="variable" variable="XMAS2014_Pt2" />
 			<Requirement type="level" level="6" />
@@ -72,7 +121,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53903" name="ProjectAfterParty02" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime|FeatureUnlock" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="conditional" logic="OR">
 				<Requirement type="quest" quest="ProjectAfterParty01" />
@@ -87,7 +137,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53905" name="ProjectAfterParty03" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime|FeatureUnlock" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="ProjectAfterParty02" />
 		</Requirements>
@@ -99,7 +150,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53906" name="OCannonbaum01" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime|FeatureUnlock" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="ProjectAfterParty03" />
 		</Requirements>
@@ -112,7 +164,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53907" name="OCannonbaum02" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="OCannonbaum01" />
 		</Requirements>
@@ -123,7 +176,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53908" name="OCannonbaum03" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="OCannonbaum02" />
 		</Requirements>
@@ -134,7 +188,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53909" name="OCannonbaum04" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="OCannonbaum03" />
 		</Requirements>
@@ -143,9 +198,11 @@
 			<Objective type="collect custom expression" expression="TotalElvesFired" amount="700" progress="lifetime" showProgress="true" showProgressAsQuantity="true" GoToEnabled="true" GoToBehaviour="script" GoToScript="XMAS2014_Scripts_Pt2:GoToElfCannon" />
 		</Objectives>
 		<Reward ElfBerries="200" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53910" name="ProjectAfterParty04" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="OCannonbaum01" />
 		</Requirements>
@@ -157,7 +214,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53911" name="ProjectAfterParty05" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="ProjectAfterParty04" />
 		</Requirements>
@@ -168,7 +226,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53912" name="ProjectAfterParty06" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="ProjectAfterParty05" />
 		</Requirements>
@@ -180,7 +239,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53913" name="ProjectAfterParty07" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="ProjectAfterParty06" />
 		</Requirements>
@@ -193,7 +253,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53914" name="ProjectAfterParty08" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="ProjectAfterParty07" />
 		</Requirements>
@@ -204,7 +265,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53915" name="ProjectAfterParty09" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="ProjectAfterParty08" />
 		</Requirements>
@@ -217,7 +279,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53916" name="ProjectAfterParty10" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="ProjectAfterParty09" />
 		</Requirements>
@@ -229,10 +292,12 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53917" name="ProjectAfterParty11" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="time" start="XMASTwentyFourteenPtTwoStart" end="XMASTwentyFourteenPtTwoEnd" />
 			<Requirement type="variable" variable="ProjectAfterParty10Complete" />
+			<Requirement type="quest" quest="ProjectAfterParty10" /><!-- the variable is stored in the save; quest 10 is dated, so it only counts this run -->
 		</Requirements>
 		<AntiReqs behaviour="complete" logic="OR">
 			<AntiReq type="time" start="XMASTwentyFourteenPtTwoEnd" />
@@ -252,7 +317,8 @@
 		</Objectives>
 	</Quest>
 	<Quest id="53918" name="ProjectAfterParty12" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="time" start="XMASTwentyFourteenPtTwoStart" end="XMASTwentyFourteenPtTwoEnd" />
 			<Requirement type="quest" quest="ProjectAfterParty11" />
@@ -274,20 +340,25 @@
 		</Objectives>
 	</Quest>
 	<Quest id="53919" name="ProjectAfterParty13" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="ProjectAfterParty12" />
+			<Requirement type="quest" quest="ProjectAfterParty10" /><!-- 12 may be complete from an earlier run: require this run's chain -->
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts_Pt2" name="ProjectAfterParty13_Start" triggerType="character" character="Bart" />
+		<EndScript package="XMAS2014_Scripts_Pt2" name="ProjectAfterParty13_End" />
 		<Objectives>
 			<Objective type="complete job" character="Skinner" job="DressUpBartAsAnElf" quantity="1" progress="quest" />
 			<Objective type="complete job" character="Bart" job="EatCafeteriaPudding" quantity="1" progress="quest" />
 			<Objective type="complete job" character="Bart" job="DressUpBartAsAnElf" quantity="1" progress="quest" hide="true" />
 		</Objectives>
 		<Reward ElfBerries="200" xp="10" />
+		<EndOfQuestline /><!-- last quest of the main line -->
 	</Quest>
 	<Quest id="53813" name="BetterOnesElf01" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="building" building="ElfCannonControl" />
 		</Requirements>
@@ -302,7 +373,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53814" name="BetterOnesElf02" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="BetterOnesElf01" />
 		</Requirements>
@@ -316,7 +388,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53815" name="BetterOnesElf03" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="BetterOnesElf02" />
 		</Requirements>
@@ -330,7 +403,8 @@
 		<Reward ElfBerries="200" xp="10" />
 	</Quest>
 	<Quest id="53816" name="BetterOnesElf04" tags="eventquest" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="BetterOnesElf03" />
 		</Requirements>
@@ -342,9 +416,11 @@
 			</Objective>
 		</Objectives>
 		<Reward ElfBerries="200" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53820" name="AnnualGiftMan" tags="eventquest" icon="ElfBells">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="characterunlocked" name="AnnualGiftMan" />
@@ -354,9 +430,11 @@
 			<Objective type="tap character" character="AnnualGiftMan" quantity="1" progress="quest" />
 		</Objectives>
 		<Reward ElfBerries="100" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53821" name="ElfBottler" icon="HappyLittleElf01">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem3__" />
@@ -368,7 +446,8 @@
 		<Reward ElfBerries="100" xp="10" />
 	</Quest>
 	<Quest id="53829" name="TheNorthPole" icon="ElfBells">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem1__" />
@@ -381,7 +460,8 @@
 		<Reward ElfBerries="100" xp="10" />
 	</Quest>
 	<Quest id="53830" name="AllSequelsArentEqual" icon="ElfBells">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem4__" />
@@ -397,7 +477,8 @@
 		<Reward ElfBerries="100" xp="10" />
 	</Quest>
 	<Quest id="53831" name="CabooseontheLoose" icon="ElfBells">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem7__" />
@@ -411,7 +492,8 @@
 		<Reward ElfBerries="100" xp="10" />
 	</Quest>
 	<Quest id="53832" name="TropicalIslandNofari" icon="ElfBells">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem8__" />
@@ -428,7 +510,8 @@
 		<Reward ElfBerries="100" xp="10" />
 	</Quest>
 	<Quest id="53822" name="AVeryBreweryChristmasPt1" icon="Duffman">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="5" />
 			<Requirement type="quest" quest="MyPad" />
@@ -458,7 +541,8 @@
 		</Objectives>
 	</Quest>
 	<Quest id="53823" name="AVeryBreweryChristmasPt2" icon="DuffBeerTree">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="quest" quest="AVeryBreweryChristmasPt1Reward" />
 		</Requirements>
@@ -469,7 +553,8 @@
 		<StartScript package="XMAS2014_Scripts_Pt2" name="AVeryBreweryChristmasPt2_Start" />
 	</Quest>
 	<Quest id="53837" name="DrNoEl" icon="HankScorpio" tags="eventquest">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="5" />
 			<Requirement type="quest" quest="MyPad" />
@@ -482,9 +567,11 @@
 		<Reward money="100" xp="10" />
 		<StartScript name="DrNoEl_Start" package="XMAS2014_Scripts_Pt2" />
 		<EndScript name="DrNoEl_End" package="XMAS2014_Scripts_Pt2" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53833" name="BestNewYearsDayEver01" tags="eventquest" icon="Homer">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="5" />
 		</Requirements>
@@ -495,7 +582,8 @@
 		<Reward donuts="2" xp="10" />
 	</Quest>
 	<Quest id="53834" name="BestNewYearsDayEver02" tags="eventquest" icon="Homer">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="5" />
 			<Requirement type="quest" quest="BestNewYearsDayEver01" />
@@ -507,7 +595,8 @@
 		<Reward donuts="2" xp="10" />
 	</Quest>
 	<Quest id="53835" name="BestNewYearsDayEver03" tags="eventquest" icon="Homer">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="5" />
 			<Requirement type="quest" quest="BestNewYearsDayEver02" />
@@ -519,7 +608,8 @@
 		<Reward donuts="6" xp="10" />
 	</Quest>
 	<Quest id="53836" name="BestNewYearsDayEver04" tags="eventquest" icon="Homer">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="5" />
 			<Requirement type="quest" quest="BestNewYearsDayEver03" />
@@ -531,7 +621,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53838" name="BestNewYearsDayEver05" tags="eventquest" icon="Homer">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="5" />
 			<Requirement type="quest" quest="BestNewYearsDayEver04" />
@@ -541,5 +632,6 @@
 			<Objective type="complete job" character="Homer" job="PlayTheSimpsonsTappedOutOnHisMyPad" quantity="1" progress="quest" />
 		</Objectives>
 		<Reward money="100" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 </QuestPackage>

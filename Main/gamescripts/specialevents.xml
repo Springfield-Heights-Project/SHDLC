@@ -5710,7 +5710,7 @@
 		<Variable name="ProjectAfterParty11Active" value="false" />
 		<Variable name="ProjectAfterParty12Active" value="false" />
 		<Variable name="ProjectAfterParty13Started" value="false" />
-		<Variable name="XMAS2014_Pt2" value="false" />
+		<!-- XMAS2014_Pt2 is declared by the XMAS2014_Pt2 event only (like XMAS2014_Pt1): a global false kept it false while Part 2 ran -->
 		<Variable name="ElfCannonLevel" value="1" />
 		<Variable name="PostEventCannonLevel" value="0" />
 		<Variable name="AwardFreeMysteryBox" value="false" />

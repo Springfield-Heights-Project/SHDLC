@@ -2579,7 +2579,7 @@
     <item suffix="dyn_undermaintenance_name">Undergoing Maintenance</item>
     <item suffix="err_invalidtoken_body">This account has been signed into another device.</item>
     <item suffix="err_invalidtoken_name">Failed to Save</item>
-    <item suffix="event_newyears2014_name">New Year 2015</item>
+    <item suffix="event_newyears2014_name">New Year 2027</item>
     <item suffix="evt_shootingdownufo02_3_dlg_start_1_kang">Stop it! Our craft can only take two more hits like that!</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_1_kang">Ouch. Ouch. OUCH! I think I twisted a tentacle.</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_2_frink">Bullseye! I've put a new Ray Gun in storage.</item>
@@ -3221,7 +3221,7 @@ storage to run.</item>
     <item suffix="set_werewolves_name">Werewolves</item>
     <item suffix="set_whackingday_name">Whacking Day</item>
     <item suffix="set_whentheboughbreaks_name">When the Bough Breaks</item>
-    <item suffix="set_winter2014_name">Winter 2014</item>
+    <item suffix="set_winter2014_name">Winter 2026</item>
     <item suffix="set_winter2015_name">Winter 2015</item>
     <item suffix="set_winter2016_name">Winter 2016</item>
     <item suffix="set_winter2017_name">Winter 2017</item>

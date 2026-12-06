@@ -2579,7 +2579,7 @@
     <item suffix="dyn_undermaintenance_name">Underhåll pågår</item>
     <item suffix="err_invalidtoken_body">Det här kontot har loggat in på en annan enhet.</item>
     <item suffix="err_invalidtoken_name">Kunde inte spara</item>
-    <item suffix="event_newyears2014_name">Nyår 2015</item>
+    <item suffix="event_newyears2014_name">Nyår 2027</item>
     <item suffix="evt_shootingdownufo02_3_dlg_start_1_kang">Sluta! Vårt skepp klarar bara två till såna där träffar!</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_1_kang">Aj, aj aj! Jag stukade en tentakel.</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_2_frink">Fullträff! Jag har lagt in ett nytt laservapen i förrådet.</item>
@@ -3221,7 +3221,7 @@ utrymme för att köras.</item>
     <item suffix="set_werewolves_name">Varulvar</item>
     <item suffix="set_whackingday_name">Smälldagen</item>
     <item suffix="set_whentheboughbreaks_name">En barnlek</item>
-    <item suffix="set_winter2014_name">Vinter 2014</item>
+    <item suffix="set_winter2014_name">Vinter 2026</item>
     <item suffix="set_winter2015_name">Vintern 2015</item>
     <item suffix="set_winter2016_name">Vintern 2016</item>
     <item suffix="set_winter2017_name">Vintern 2017</item>

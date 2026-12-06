@@ -544,14 +544,14 @@
 			<DataID id="362" name="BreakInForMilkAndCookies" />
 			<DataID id="363" name="FlySantasSleigh" />
 			<DataID id="364" name="DoTheRounds" />
-			<DataID id="365" name="PretendToSkiTEMP" enabled="FLAG_XMAS2014" />
-			<DataID id="366" name="MakeSnowAngelsTEMP" enabled="FLAG_XMAS2014" />
+			<DataID id="365" name="PretendToSkiTEMP" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="366" name="MakeSnowAngelsTEMP" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
 			<DataID id="367" name="BrowseTheMappleStore" />
 			<DataID id="368" name="GoBowling" />
-			<DataID id="369" name="MakeASnowmanTEMP" enabled="FLAG_XMAS2014" />
+			<DataID id="369" name="MakeASnowmanTEMP" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
 			<DataID id="370" name="TakeTheBoysSnowmobilingTEMP" onDeprecated="delete" />
 			<DataID id="371" name="BeANutcrackerTEMP" />
-			<DataID id="372" name="PrepareChristmasTreatsTEMP" enabled="FLAG_XMAS2014" />
+			<DataID id="372" name="PrepareChristmasTreatsTEMP" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
 			<DataID id="373" name="AttendAAMeeting" />
 			<DataID id="374" name="SimpsonHomeSantaCoins" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
 			<DataID id="375" name="BrownHouseSantaCoins" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
@@ -2233,171 +2233,13 @@
 			<DataID id="44001" name="HateGilEvenMore" onDeprecated="delete" endDate="CMStartDate" />
 		</Package>
 		<Package name="XMAS2014_Jobs" rangeFrom="45000" rangeTo="45299">
-			<DataID id="45000" name="Siesta" />
-			<DataID id="45004" name="EarnAShinyPenny" />
-			<DataID id="45005" name="GoOnADateKingWinter" />
-			<DataID id="45006" name="GetDatingTips" />
-			<DataID id="45007" name="LurePreyWithAHotChocolate" />
-			<DataID id="45008" name="SearchForDinner" />
-			<DataID id="45009" name="GnawOnBabyBackRibs" />
-			<DataID id="45010" name="ExploreKingWintersCave" />
-			<DataID id="45011" name="SingHisCaresAway" />
-			<DataID id="45015" name="JamTheAssemblyLine" />
-			<DataID id="45016" name="LickTheNorthPole" />
-			<DataID id="45017" name="EatYellowSnow" />
-			<DataID id="45018" name="EatGlitter" />
-			<DataID id="45019" name="GetWrappedUp" />
-			<DataID id="45020" name="HugSanta" />
-			<DataID id="45021" name="GetTested" />
-			<DataID id="45042" name="MakeApuHideFromHisFamily" />
-			<DataID id="45043" name="MakeApuSearchForAChristmasTree" />
-			<DataID id="45061" name="ChangeATire" />
-			<DataID id="45062" name="WiggleIntoHisSkiSuit" />
-			<DataID id="45063" name="LookInTheMirror" />
-			<DataID id="45064" name="RelaxWithAVirginGrog" />
-			<DataID id="45099" name="LoosenUpHomer" />
-			<DataID id="45126" name="SearchForABible" />
-			<DataID id="45127" name="LoosenUp" />
-			<DataID id="45128" name="CatchTheSkiLift" />
-			<DataID id="45146" name="AnnoyFlanders" />
-			<DataID id="45147" name="InvadeHomersDreams" />
-			<DataID id="45148" name="OggleStupidSexyFlanders" />
-			<DataID id="45183" name="AttemptBellSabotage" onDeprecated="delete" />
-			<DataID id="45186" name="BeJoseph" />
-			<DataID id="45187" name="BeMary" />
-			<DataID id="45188" name="BeAnAngel" />
-			<DataID id="45189" name="BeBabyJesus" />
-			<DataID id="45190" name="ArgueAboutSequels" />
-			<DataID id="45191" name="TryToScoreAFreeSequel" />
-			<DataID id="45192" name="AttendAHolidayDinnerAtTheSpruceGoose" enabled="FLAG_XMAS2014" />
-			<DataID id="45193" name="ApplySunblock" enabled="FLAG_XMAS2014" />
-			<DataID id="45194" name="SendHomerAHolidayGiftXmas2014" />
-			<DataID id="45199" name="ComplainAboutImmigrants" />
-			<DataID id="45203" name="PayTooMuchForAComicBook" />
-			<DataID id="45204" name="SendMoneyToNigerianPrince" />
-			<DataID id="45205" name="SignPapers" />
-			<DataID id="45206" name="SellThePlantToZutroy" />
-			<DataID id="45207" name="BeInChargeZutroy" />
-			<DataID id="45208" name="ShipTheNuclearPlantTohisOldCountry" />
-			<DataID id="45209" name="GiveAllHisMoneyToCharity" />
-			<DataID id="45210" name="PrepareATraditionalEthnicDinnerMadeOfCat" />
-			<DataID id="45211" name="HideFromUnsympatheticSpringfielders" />
-			<DataID id="45212" name="TakeABreakZutroy" />
-			<DataID id="45213" name="TakeEnglishClassesZutroy" />
-			<DataID id="45215" name="WorshipBillionaires" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45216" name="TakeTheBoysSnowmobilingNoBoys" />
-			<DataID id="45221" name="MakeCocoa" />
-			<DataID id="45222" name="PlayVideoGamesInKingWintersCave" />
-			<DataID id="45223" name="GoOnADateKingWinter2" />
-			<DataID id="45251" name="SellingOverpricedVideoGames" enabled="FLAG_XMAS2014" />
-			<DataID id="45252" name="CausingConversationsToDerail" enabled="FLAG_XMAS2014" />
-			<DataID id="45254" name="MakingToysForUngratefulKids" />
-			<DataID id="45255" name="MakingQuestsShorter" />
-			<DataID id="45256" name="ShowOfftheSparklesonHisDress" />
-			<DataID id="45257" name="ShowLisaHisPalace" />
-			<DataID id="45258" name="OstracizeIcePrincessMartin" />
-			<DataID id="45259" name="HostAnIcePalacePlayDate" />
-			<DataID id="45260" name="PlayInTheIcePalace" />
-			<DataID id="45261" name="DefendThePalaceFromIceSculptors" />
-			<DataID id="45262" name="PlayInTheIcePalace_Lisa" />
-			<DataID id="45263" name="SingHisCaresAway_BartMilhouse" />
-			<DataID id="45264" name="BeCool_IcePrincessMartin" />
-			<DataID id="45265" name="MakeNewFriends" />
-			<DataID id="45266" name="AllowingItToGoAway" />
-			<DataID id="45270" name="ConstructFireworks" />
-			<DataID id="45271" name="AdmireTheGiftBombsCraftsmanship" />
-			<DataID id="45272" name="WowTheTownWithAHugeFireworkDisplay" />
+			<Include path="XMAS2014_Jobs.xml:Jobs:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Jobs_Pt1" rangeFrom="45300" rangeTo="45599">
-			<DataID id="45302" name="CheckOutTheToyWorkshop" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45303" name="TakeInventory" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45304" name="TryToConvertElvesToTheChurch" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45314" name="StareAtElves" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45315" name="EatAnElfBerryKrustyBurger" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45316" name="TradePresents" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45317" name="DrinkAnElfBerrySquishee" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45318" name="PetAnElf" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45319" name="BingeOnCandyCanes" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45320" name="ResearchElves" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45321" name="HaveAToyParty" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45322" name="RideTheToyConveyorBelt" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45323" name="GuzzleElfBerryJuiceInTheCanteen" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45325" name="StockUpOnCandy" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45326" name="ComplainAboutImmigrantLodgingsBeingInsalubrious" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45327" name="HarassElves" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45328" name="SlackOff" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45329" name="LobbyAgainstChildLabour" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45331" name="PrayForFasterToyManufacturing" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45333" name="HaveAFestiveSingSongWithTheElves" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45335" name="PullToysApartWithHisBareHands" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45336" name="LearnElvish" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45337" name="PrepareIllegalImmigrantLodgings" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45339" name="PlayWithTheToyHeStole" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45340" name="GetALaughyMealToyXMAS" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45341" name="FurnishHisShackWithToys" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45342" name="HoardToysInTheBasement" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45343" name="SweepTheToyWorkshopsFloor" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45344" name="ComplainAboutElves" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45345" name="CelebrateTheWinterSolstice" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45346" name="ComplainToHisParents" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45347" name="FeedTheOctupletsElfBerryJuice" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45348" name="StockSantasSleigh" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45349" name="SquishHappyLittleElvesOnHisMyPad" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45351" name="PayEmployeesInCandyCanes" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45356" name="RegretHisSelfishness" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45357" name="EatASanterrificLunch" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45358" name="GetBossedAroundByElves" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45359" name="GoOnStrikeXMAS" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45360" name="CompileListsOfNaughtyAndNiceKids" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45361" name="CallHomelandSecurity" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45362" name="GetDrunkAMoes" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45363" name="DressAsSanta" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45364" name="TryToFlyTheSleigh" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45365" name="DeliverPresentsSanta" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45366" name="GetBossedAroundByElvesPlant" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45367" name="ComplainAboutElvesWorkshop" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45400" name="TakingDeliveryOfPresents" status="deprecated" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45401" name="SearchingForPresents" status="deprecated" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45500" name="MakeToys" status="deprecated" onDeprecated="delete" />
-			<DataID id="45501" name="MakeToothpasteSqueezers" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45502" name="MakeRadioControlledDrones" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45503" name="MakeVirtualRealityHelmets" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45504" name="MakePiggyBanks" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45505" name="MakeMusicalInstruments" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45506" name="MakeSlippers" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45507" name="MakeMyFirstBongGiftSets" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45508" name="MakeDrinkingBoardGames" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45509" name="MakeExecutiveStressToys" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45510" name="MakeCheeryChristmasSweaters" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45511" name="MakeDolls" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45512" name="MakeMiniWheelbarrows" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45513" name="MakeHoverBoards" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45514" name="MakeTrainSets" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="45515" name="MakeKaraokeSystems" endDate="XMASTwentyFourteenPtOneEnd" />
+			<Include path="XMAS2014_Jobs_Pt1.xml:Jobs:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Jobs_Pt2" rangeFrom="45600" rangeTo="45949">
-			<DataID id="45600" name="BegElvesToStay" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45601" name="EnjoyChristmasFruitCake" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45602" name="StandOnTheElfCaveHatch" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45603" name="CheckOutTheToyWorkshopPtTwo" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45604" name="HighFiveSomeElves" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45605" name="AgonizeOverMoralChoice" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45606" name="PerformInWetTShirtContest" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45607" name="EatYumbas" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45608" name="RepelElfPartygoers" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45609" name="FeedTheElves" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45610" name="ResearchElvesPtTwo" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45611" name="LookAtSelfHelpBooks" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45612" name="SpawningBadElves" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45613" name="DressUpBartAsAnElf" />
-			<DataID id="45614" name="EatCafeteriaPudding" />
-			<DataID id="45700" name="SendAnAppreciationHolidayGiftToHomer" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="45701" name="ShutUpAndDoStuffAtHome" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
-			<DataID id="45702" name="AcceptTheFrozenBeerBucketChallenge" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
-			<DataID id="45703" name="PlayAVeryLucrativeDressUpGameOnHisMyPad" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
-			<DataID id="45704" name="PlayTheSimpsonsTappedOutOnHisMyPad" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
-			<DataID id="45705" name="CannonCoolingDown" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="45706" name="CannonCoolingDownControl" />
+			<Include path="XMAS2014_Jobs_Pt2.xml:Jobs:MasterList" />
 		</Package>
 		<Package name="MoneyMountain_Jobs" rangeFrom="45950" rangeTo="45999">
 			<DataID id="45950" name="ThrowPocketfulsOfMoney" />

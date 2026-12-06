@@ -456,6 +456,15 @@ Sikke et klimaks!</item>
     <item suffix="blackfriday2021_title">Black Friday 2021</item>
     <item suffix="blackfriday2022_title">Black Friday 2022</item>
     <item suffix="blackfriday2023_title">Black Friday 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Black Friday-mysteriekasserne er nu tilgængelige i Butikken! Brug dine Guldpoletter for 1 Guldpolet pr. kasse indtil den 31. december.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysteriekasserne er her!</item>
+    <item suffix="blackfriday2026_boxeslocked">Låses op 27. november!</item>
+    <item suffix="blackfriday2026_boxespreview_body">Se en forhåndsvisning af mysteriekasserne i Butikken nu, og brug dine Guldpoletter fra den 27. november!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black Friday-mysteriekasser</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Fuldfør op til 5 eksklusive Daglige opgaver hver dag for at optjene Guldpoletter – senere opgaver giver endnu flere! Opgaverne nulstilles dagligt ved midnat.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-begivenhed låst op!</item>
+    <item suffix="blackfriday2026_storeinfo">Optjen Guldpoletter fra Daglige opgaver, og brug dem på Mysteriekasser!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday_shortcutinfo">Black Friday-tilbud!</item>
     <item suffix="blackfridaydealin">Black Friday-tilbud om:</item>
     <item suffix="blackhistory_24hourexpiry_text">Sort historie ender om {1}:{2}! Få lidt fart på! Du kan stadig nå at blive færdig!</item>
@@ -1578,11 +1587,13 @@ Opret en konto nu, eller tryk på pil tilbage for at fortsætte.</item>
     <item suffix="feb2014_wheel_youwon">Denne genstand blev føjet til inventaret:</item>
     <item suffix="feds_floatingtext">Farvel farvel, FBI-agent tilkaldt af {0}</item>
     <item suffix="fedsbutton_systemmessage">Brug FBI-knappen til at kalde FBI til din vens by! FBI-agenter giver bonusvaluta!</item>
+    <item suffix="fedsbutton_tip">Brug FBI-knappen til at kalde FBI til din vens by!</item>
     <item suffix="fedscleared_systemmessage">Alle FBI-agenter er drevet ud, din by er reddet. Indtil videre …</item>
     <item suffix="fedsfull_body">Denne by vrimler med FBI-agenter! Kom tilbage senere, eller kald FBI til en andens by.</item>
     <item suffix="fedsfull_title">For mange FBI-agenter!</item>
     <item suffix="fedsintown_systemmessage">En ven har sendt FBI til din Springfield! Tryk på dem for at fjerne dem!</item>
     <item suffix="fedsinvestigating_systemmessage">FBI undersøger illegal indvandring.</item>
+    <item suffix="fedsinvestigating_label">FBI tilbage:</item>
     <item suffix="fedsredirect_systemmessage">Du må hellere sende dem videre til andens by.</item>
     <item suffix="fertilizer_plural">Gødning</item>
     <item suffix="fertilizer_singular">Gødning</item>
@@ -5579,8 +5590,8 @@ aktuelle mission og få belønningen.</item>
     <item suffix="stateofdespair_title">Statisk uheld</item>
     <item suffix="statues">Statuer</item>
     <item suffix="statustitletext_name">Angrib</item>
-    <item suffix="statustitletext_pt2_ptone">Vinter 2014: Del 2 – Præmier</item>
-    <item suffix="statustitletext_ptone">Vinter 2014: Del 1 – Præmier</item>
+    <item suffix="statustitletext_pt2_ptone">Vinter 2026: Del 2 – Præmier</item>
+    <item suffix="statustitletext_ptone">Vinter 2026: Del 1 – Præmier</item>
     <item suffix="steaster_promopanel_gilbubble">Denne irske slagsbror går helt ind for genforening. Det kan da ikke gå galt?</item>
     <item suffix="stonecutters_friendaction">Spionkameraer</item>
     <item suffix="stonecutters_friendtip">Tryk på bygninger for at udspionere dine venner og optjene emblemer!</item>
@@ -8319,7 +8330,7 @@ OPGRADER I DET UENDELIGE</item>
     <item suffix="xmas2014_prizes_pt2_countdown">Få dem, mens du kan! Slutter om</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Saml klokker fra dine venner!</item>
     <item suffix="xmas2014_spawnselves">Udsender nisser</item>
-    <item suffix="xmas2014_title">Vinter 2014</item>
+    <item suffix="xmas2014_title">Vinter 2026</item>
     <item suffix="xmas2014calender_datelocked">Kom tilbage en anden dag</item>
     <item suffix="xmas2014calender_dec03">Låses op 3. december</item>
     <item suffix="xmas2014calender_dec04">Låses op 4. december</item>
@@ -8342,13 +8353,13 @@ OPGRADER I DET UENDELIGE</item>
     <item suffix="xmas2014guidepanel2_panelone">Tryk på festende nisser for at fange dem på flaske, og "udvis" dem med kanonen!</item>
     <item suffix="xmas2014guidepanel2_panelthree">Akkumuler nisseklokker for at vinde utrolige præmier!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Saml tandhjul for at opgradere din kanon og få større ildkraft!</item>
-    <item suffix="xmas2014guidepanel2_tip">Begivenheden slutter 14. januar 2015. Kan du samle nok nisseklokker i tide?</item>
-    <item suffix="xmas2014guidepanel2_title">Guide til Vinter 2014 – Del 2</item>
+    <item suffix="xmas2014guidepanel2_tip">Begivenheden slutter 18. januar 2027. Kan du samle nok nisseklokker i tide?</item>
+    <item suffix="xmas2014guidepanel2_title">Guide til Vinter 2026 – Del 2</item>
     <item suffix="xmas2014guidepanel_panelone">Lav gaver for julemanden på legetøjsværkstedet.</item>
     <item suffix="xmas2014guidepanel_panelthree">Vind flotte præmier for at hjælpe julemanden med at give børn bunker af legetøj, som de hurtigt glemmer.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Gennemfør opgaver på julemandens liste for præmier og gaver.</item>
-    <item suffix="xmas2014guidepanel_tip">Del 1 ender 24. december 2014. Kan du lave alle gaverne i tide?</item>
-    <item suffix="xmas2014guidepanel_title">Guide til Vinter 2014 – Del 1</item>
+    <item suffix="xmas2014guidepanel_tip">Del 1 ender 24. december 2026. Kan du lave alle gaverne i tide?</item>
+    <item suffix="xmas2014guidepanel_title">Guide til Vinter 2026 – Del 1</item>
     <item suffix="xmas2014prestige_pt1_footer">Gratis donuts for hver 2.000 indsamlede gaver!</item>
     <item suffix="xmas2014prestige_pt1_title">Det er jul!</item>
     <item suffix="xmas2014prestige_pt1_topstart">Tryk for at afsløre en, to eller tre donuts!</item>
@@ -8900,14 +8911,5 @@ OPGRADER I DET UENDELIGE</item>
     <item suffix="zombiecurrency_singular">Hjerne</item>
     <item suffix="zombies">Zombier</item>
     <item suffix="zombiesandwich_excitingtext">Giver 325 MSF-point i belønning</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-begivenhed låst op!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Fuldfør op til 5 eksklusive Daglige opgaver hver dag for at optjene Guldpoletter – senere opgaver giver endnu flere! Opgaverne nulstilles dagligt ved midnat.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Black Friday-mysteriekasser</item>
-    <item suffix="blackfriday2026_boxespreview_body">Se en forhåndsvisning af mysteriekasserne i Butikken nu, og brug dine Guldpoletter fra den 27. november!</item>
-    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Optjen Guldpoletter fra Daglige opgaver, og brug dem på Mysteriekasser!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysteriekasserne er her!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">Black Friday-mysteriekasserne er nu tilgængelige i Butikken! Brug dine Guldpoletter for 1 Guldpolet pr. kasse indtil den 31. december.</item>
-    <item suffix="blackfriday2026_boxeslocked">Låses op 27. november!</item>
   </group>
 </sbtp>

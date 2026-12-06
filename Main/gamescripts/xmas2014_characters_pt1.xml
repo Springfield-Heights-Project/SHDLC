@@ -1,17 +1,20 @@
 ﻿<Characters>
+	<MasterList>
+		<DataID id="44100" name="Xmas014_Elf" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="44101" name="FederalAgent" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="44102" name="Xmas014_DummyElf" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+	</MasterList>
 	<CharacterDefaults>
 		<NoNewTagIfNoHistory value="true" />
 	</CharacterDefaults>
-	<Character id="44100" name="Xmas014_Elf" unique="false" randomSkin="true" avatar="HappyLittleElf01" storable="false" selectInRearrange="false" ignoredByCensus="true" hideFromIdle="true">
-		<WalkSpeed speed="50" />
+	<Character id="44100" name="Xmas014_Elf" unique="false" randomSkin="true" avatar="HappyLittleElf01" storable="false" selectInRearrange="false" ignoredByCensus="true">
+		<WalkSpeed speed="45" /><!-- also their flying speed on the Make Toys job: 50 too fast, 25 too slow -->
 		<Animations character="HappyLittleElf01"></Animations>
-		<AnimationRemap Idle="HappyLittleElf01_Idle" Idle_blink="HappyLittleElf01_Idle" Front_Walk="HappyLittleElf01_Front_walk" Back_Walk="HappyLittleElf01_Back_walk" Spawn_Active_In="HappyLittleElf01_Spawn_Active_In" Spawn_Active_Out="HappyLittleElf01_Spawn_Active_Out" Victory_Animation_Left="HappyLittleElf01_Victory_Pose" Victory_Pose_Left="HappyLittleElf01_Victory_Pose" Victory_Pose="HappyLittleElf01_Victory_Pose" Victory_Animations="HappyLittleElf01_Victory_Pose" Victory_Animation="HappyLittleElf01_Victory_Pose" />
-		<MovementBehavior mode="RandomRush" startState="AtLocation" orbitBuildingName="ToyWorkshop" orbitMaxDistance="20">
-			<RandomSpeed minSpeed="50" maxSpeed="50" />
-			<PreferredGridType type="grass|road" />
-		</MovementBehavior>
-		<DefaultController name="Elf2014noIdle" />
-		<AutomaticJob name="MakeToys" />
+		<AnimationRemap Idle="HappyLittleElf01_Front_walk" Idle_blink="HappyLittleElf01_Front_walk" Front_Walk="HappyLittleElf01_Front_walk" Back_Walk="HappyLittleElf01_Back_walk" Spawn_Active_In="HappyLittleElf01_Spawn_Active_In" Spawn_Active_Out="HappyLittleElf01_Spawn_Active_Out" Victory_Animation_Left="HappyLittleElf01_Victory_Pose" Victory_Pose_Left="HappyLittleElf01_Victory_Pose" Victory_Pose_Right="HappyLittleElf01_Victory_Pose" Victory_Animation_Right="HappyLittleElf01_Victory_Pose" Victory_Pose="HappyLittleElf01_Victory_Pose" Victory_Animations="HappyLittleElf01_Victory_Pose" Victory_Animation="HappyLittleElf01_Victory_Pose" />
+		<SpeechBubbleOffset x="40" y="-70" />
+		<Group name="XMAS2014_Elves" /><!-- the Elves HUD button pans to a random member -->
+		<IndicatorOffset x="0" y="20" /><!-- positive y moves the done icon down; 70 covered the flying elf -->
+		<!--AutomaticJob name="MakeToysXmas2014" /--><!-- off: it restarted the job at once and cut the victory pose; the job's OnJobCompleteScript restarts it 2s later --><!-- regular character: the animated MakeToysXmas2014 job flies the elf around and pays presents when done -->
 	</Character>
 	<Character id="44101" name="FederalAgent" unique="false" randomSkin="true" avatar="FederalAgent" storable="false" selectInRearrange="false" ignoredByCensus="true">
 		<WalkSpeed speed="50" />

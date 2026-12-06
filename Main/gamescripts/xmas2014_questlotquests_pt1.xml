@@ -1,4 +1,63 @@
 ﻿<QuestPackage>
+	<MasterList>
+		<DataID id="53700" name="SantaTask00a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53701" name="SantaTask00b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53702" name="SantaTask00c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53703" name="SantaTask01a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53704" name="SantaTask01b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53705" name="SantaTask01c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53706" name="SantaTask02a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53707" name="SantaTask02b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53708" name="SantaTask02c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53709" name="SantaTask03a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53710" name="SantaTask03b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53711" name="SantaTask03c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53712" name="SantaTask04a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53713" name="SantaTask04b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53714" name="SantaTask04c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53715" name="SantaTask05a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53716" name="SantaTask05b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53717" name="SantaTask05c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53718" name="SantaTask06a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53719" name="SantaTask06b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53720" name="SantaTask06c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53721" name="SantaTask07a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53722" name="SantaTask07b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53723" name="SantaTask07c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53724" name="SantaTask08a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53725" name="SantaTask08b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53726" name="SantaTask08c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53727" name="SantaTask09a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53728" name="SantaTask09b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53729" name="SantaTask09c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53730" name="SantaTask10a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53731" name="SantaTask10b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53732" name="SantaTask10c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53733" name="SantaTask11a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53734" name="SantaTask11b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53735" name="SantaTask11c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53736" name="SantaTask12a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53737" name="SantaTask12b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53738" name="SantaTask12c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53739" name="SantaTask13a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53740" name="SantaTask13b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53741" name="SantaTask13c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53742" name="SantaTask14a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53743" name="SantaTask14b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53744" name="SantaTask14c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53745" name="SantaTask15a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53746" name="SantaTask15b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53747" name="SantaTask15c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53748" name="SantaTask16a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53749" name="SantaTask16b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53750" name="SantaTask16c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53751" name="SantaTask17a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53752" name="SantaTask17b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53753" name="SantaTask17c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53754" name="SantaTask18a" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53755" name="SantaTask18b" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53756" name="SantaTask18c" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+	</MasterList>
 	<Quest id="53700" name="SantaTask00a" tags="eventquest" autostatechange="false" start_waits_idle="false" end_waits_idle="false" forceObjectiveHighlight="true">
 		<Requirements>
 			<Requirement type="character" name="Homer" />

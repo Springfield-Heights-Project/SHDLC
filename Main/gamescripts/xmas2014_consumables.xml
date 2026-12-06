@@ -1,4 +1,21 @@
 ﻿<Consumables>
+	<MasterList>
+		<DataID id="46000" name="PrinceMartin" onDeprecated="delete" />
+		<DataID id="46001" name="LittleHelperRalph" onDeprecated="delete" />
+		<DataID id="46002" name="StupidSexyFlanders" onDeprecated="delete" />
+		<DataID id="46004" name="SponsoredChurch" onDeprecated="delete" />
+		<DataID id="46005" name="Decorated_FestiveBurnsManor" onDeprecated="delete" />
+		<DataID id="46006" name="Decorated_FestiveCompound" onDeprecated="delete" />
+		<DataID id="46007" name="Decorated_FestiveWolfcastlesMansion" onDeprecated="delete" />
+		<DataID id="46008" name="Decorated_FestiveSanjaysHouse" onDeprecated="delete" />
+		<DataID id="46009" name="Decorated_FestiveMansionOfSolidGold" onDeprecated="delete" />
+		<DataID id="46010" name="Decorated_FestiveCrazyCatHouse" onDeprecated="delete" />
+		<DataID id="46011" name="Decorated_FestiveApusApartment" onDeprecated="delete" />
+		<DataID id="46012" name="Decorated_FestiveHouseboat" onDeprecated="delete" />
+		<DataID id="46013" name="Decorated_WiggumHome" onDeprecated="delete" />
+		<DataID id="46014" name="Decorated_LardLadsDonuts" onDeprecated="delete" />
+		<DataID id="46015" name="SponsoredChurchPan" onDeprecated="delete" />
+	</MasterList>
 	<Consumable id="46000" name="PrinceMartin" type="CharacterSkin" icon="martin_prince_menu" object="Martin" skin="PrinceMartin">
 		<Cost donuts="50" />
 	</Consumable>

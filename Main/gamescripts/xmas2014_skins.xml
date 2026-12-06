@@ -1,4 +1,20 @@
 ﻿<Skins>
+	<MasterList>
+		<DataID id="44003" name="PrinceMartin" />
+		<DataID id="44004" name="LittleHelperRalph" />
+		<DataID id="44005" name="StupidSexyFlanders" />
+		<DataID id="44010" name="SponsoredChurch" />
+		<DataID id="44011" name="Decorated_FestiveBurnsManor" onDeprecated="delete" />
+		<DataID id="44012" name="Decorated_FestiveCompound" onDeprecated="delete" />
+		<DataID id="44013" name="Decorated_FestiveWolfcastlesMansion" onDeprecated="delete" />
+		<DataID id="44014" name="Decorated_FestiveSanjaysHouse" onDeprecated="delete" />
+		<DataID id="44015" name="Decorated_FestiveMansionOfSolidGold" onDeprecated="delete" />
+		<DataID id="44016" name="Decorated_FestiveCrazyCatHouse" onDeprecated="delete" />
+		<DataID id="44017" name="Decorated_FestiveApusApartment" onDeprecated="delete" />
+		<DataID id="44018" name="Decorated_FestiveHouseboat" onDeprecated="delete" />
+		<DataID id="44019" name="Decorated_WiggumHome" onDeprecated="delete" />
+		<DataID id="44024" name="Decorated_LardLadsDonuts" />
+	</MasterList>
 	<Skin id="44003" name="PrinceMartin" character="Martin" avatar="Martin_Prince" defaultPremiumReward="true">
 		<Subland value="Springfield" />
 		<Animations character="Martin_Prince" />

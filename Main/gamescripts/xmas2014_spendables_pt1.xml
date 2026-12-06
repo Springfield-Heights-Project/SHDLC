@@ -1,3 +1,6 @@
 ﻿<SpendableCurrencies>
+	<MasterList>
+		<DataID id="233" name="Presents" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+	</MasterList>
 	<SpendableCurrency Type="233" name="Presents" Icons="ICO_XMAS2014_Present" indicatorIcon="Indicator_XMAS2014_Present" droppedIcon="Indicator_XMAS2014_Present_SM" TextPoolID="UI_Presents_name" TextPoolResourceSingularID="UI_Present_name" TextPoolResourcePluralID="UI_Presents_name" Sound="06_coins_collect.caf" usesMapView="true" />
 </SpendableCurrencies>

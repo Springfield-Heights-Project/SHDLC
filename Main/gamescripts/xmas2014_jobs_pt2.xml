@@ -1,4 +1,28 @@
 ﻿<Jobs>
+	<MasterList>
+		<DataID id="45600" name="BegElvesToStay" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45601" name="EnjoyChristmasFruitCake" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45602" name="StandOnTheElfCaveHatch" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45603" name="CheckOutTheToyWorkshopPtTwo" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45604" name="HighFiveSomeElves" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45605" name="AgonizeOverMoralChoice" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45606" name="PerformInWetTShirtContest" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45607" name="EatYumbas" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45608" name="RepelElfPartygoers" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45609" name="FeedTheElves" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45610" name="ResearchElvesPtTwo" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45611" name="LookAtSelfHelpBooks" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45612" name="SpawningBadElves" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45613" name="DressUpBartAsAnElf" />
+		<DataID id="45614" name="EatCafeteriaPudding" />
+		<DataID id="45700" name="SendAnAppreciationHolidayGiftToHomer" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45701" name="ShutUpAndDoStuffAtHome" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
+		<DataID id="45702" name="AcceptTheFrozenBeerBucketChallenge" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
+		<DataID id="45703" name="PlayAVeryLucrativeDressUpGameOnHisMyPad" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
+		<DataID id="45704" name="PlayTheSimpsonsTappedOutOnHisMyPad" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
+		<DataID id="45705" name="CannonCoolingDown" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45706" name="CannonCoolingDownControl" />
+	</MasterList>
 	<JobDefaults>
 		<Subland value="Springfield" />
 	</JobDefaults>

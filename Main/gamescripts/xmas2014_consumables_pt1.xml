@@ -1,4 +1,16 @@
 ﻿<Consumables>
+	<MasterList>
+		<DataID id="46200" name="Presents_FIVE" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="46201" name="Presents_TEN" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="46202" name="Presents_TWENTYFIVE" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="46203" name="Presents_FIFTY" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="46204" name="CON_Elf" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="46205" name="XMAS2014Prestige_Pt1" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="46206" name="XMAS2014Pt1DailyBonus1" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="46207" name="XMAS2014Pt1DailyBonus2" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="46208" name="XMAS2014Pt1DailyBonus3" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="46209" name="XMAS2014Pt1DailyBonus4" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+	</MasterList>
 	<Consumable id="46200" name="Presents_FIVE" type="Reward" icon="ICO_XMAS2014_DailyPresents_01" autoconsume="true">
 		<Reward Presents="5" />
 	</Consumable>

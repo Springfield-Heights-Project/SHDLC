@@ -25,7 +25,7 @@
 				<AttributeSet name="message">
 					<Attribute name="text" value="UI_upgradePanelMessageElvesPerBlast_msg" localise="true" parameters="elvesPerBlastTextData">
 						<AttributeSet name="elvesPerBlastTextData">
-							<Attribute name="0" formula="System::evaluate('Selector::CanonFireAmount')" />
+							<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonFireAmount')" />
 						</AttributeSet>
 					</Attribute>
 					<Attribute name="font" value="eFont_Large" />
@@ -65,7 +65,7 @@
 				<AttributeSet name="message">
 					<Attribute name="text" value="UI_upgradePanelMessageElfBerries_msg" localise="true" parameters="elvesPerBlastTextData">
 						<AttributeSet name="elvesPerBlastTextData">
-							<Attribute name="0" formula="System::evaluate('Selector::CanonBerriesPerLevel')" />
+							<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonBerriesPerLevel')" />
 						</AttributeSet>
 					</Attribute>
 					<Attribute name="font" value="eFont_Large" />
@@ -105,7 +105,7 @@
 				<AttributeSet name="message">
 					<Attribute name="text" value="UI_upgradePanelMessageCooldown_msg" localise="true" parameters="elvesPerBlastTextData">
 						<AttributeSet name="elvesPerBlastTextData">
-							<Attribute name="0" formula="System::evaluate('Selector::CanonHoursToFirePerLevel')" />
+							<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonHoursToFirePerLevel')" />
 						</AttributeSet>
 					</Attribute>
 					<Attribute name="font" value="eFont_Large" />
@@ -145,8 +145,8 @@
 				<AttributeSet name="message">
 					<Attribute name="text" value="UI_upgradePanelMessageCooldownMin_msg" localise="true" parameters="elvesPerBlastTextData">
 						<AttributeSet name="elvesPerBlastTextData">
-							<Attribute name="0" formula="System::evaluate('Selector::CanonHoursToFirePerLevel')" />
-							<Attribute name="1" formula="System::evaluate('Selector::CanonMinutesToFirePerLevel')" />
+							<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonHoursToFirePerLevel')" />
+							<Attribute name="1" formula="System::evaluate('Selector::XMAS2014_CanonMinutesToFirePerLevel')" />
 						</AttributeSet>
 					</Attribute>
 					<Attribute name="font" value="eFont_Large" />
@@ -186,8 +186,8 @@
 				<AttributeSet name="message">
 					<Attribute name="text" value="UI_upgradePanelMessageCooldown10_msg" localise="true" parameters="elvesPerBlastTextData">
 						<AttributeSet name="elvesPerBlastTextData">
-							<Attribute name="0" formula="System::evaluate('Selector::CanonHoursToFirePerLevel')" />
-							<Attribute name="1" formula="System::evaluate('Selector::CanonMinutesToFirePerLevel')" />
+							<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonHoursToFirePerLevel')" />
+							<Attribute name="1" formula="System::evaluate('Selector::XMAS2014_CanonMinutesToFirePerLevel')" />
 						</AttributeSet>
 					</Attribute>
 					<Attribute name="font" value="eFont_Large" />
@@ -227,7 +227,7 @@
 				<AttributeSet name="message">
 					<Attribute name="text" value="UI_upgradePanelMessageElfBerries20_msg" localise="true" parameters="elvesPerBlastTextData">
 						<AttributeSet name="elvesPerBlastTextData">
-							<Attribute name="0" formula="System::evaluate('Selector::CanonBerriesPerLevel')" />
+							<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonBerriesPerLevel')" />
 						</AttributeSet>
 					</Attribute>
 					<Attribute name="font" value="eFont_Large" />

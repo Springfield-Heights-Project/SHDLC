@@ -458,6 +458,15 @@
     <item suffix="blackfriday2021_title">วันแบล็กฟรายเดย์ 2021</item>
     <item suffix="blackfriday2022_title">วันแบล็กฟรายเดย์ 2022</item>
     <item suffix="blackfriday2023_title">วันแบล็กฟรายเดย์ 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">กล่องปริศนาแบล็กฟรายเดย์วางจำหน่ายในร้านค้าแล้ว! ใช้โทเค็นทองคำในอัตรา 1 โทเค็นต่อกล่องได้จนถึงวันที่ 31 ธันวาคม</item>
+    <item suffix="blackfriday2026_boxesavailable_title">กล่องปริศนาแบล็กฟรายเดย์มาแล้ว!</item>
+    <item suffix="blackfriday2026_boxeslocked">ปลดล็อกวันที่ 27 พฤศจิกายน!</item>
+    <item suffix="blackfriday2026_boxespreview_body">ดูตัวอย่างกล่องปริศนาในร้านค้าได้แล้วตอนนี้ และใช้โทเค็นทองคำของคุณได้ตั้งแต่วันที่ 27 พฤศจิกายน!</item>
+    <item suffix="blackfriday2026_boxespreview_title">กล่องปริศนาแบล็กฟรายเดย์</item>
+    <item suffix="blackfriday2026_eventunlocked_body">ทำภารกิจประจำวันสุดพิเศษสูงสุด 5 ภารกิจต่อวันเพื่อรับโทเค็นทองคำ ภารกิจหลังๆ ยิ่งให้รางวัลมาก! รีเซ็ตทุกวันตอนเที่ยงคืน</item>
+    <item suffix="blackfriday2026_eventunlocked_title">ปลดล็อกอีเวนต์แบล็กฟรายเดย์แล้ว!</item>
+    <item suffix="blackfriday2026_storeinfo">รับโทเค็นทองคำจากภารกิจประจำวันแล้วนำไปใช้เปิดกล่องปริศนา!</item>
+    <item suffix="blackfriday2026_storetitle">แบล็กฟรายเดย์ 2026</item>
     <item suffix="blackfriday_shortcutinfo">​โปรโมชัน​วัน​แบล็ก​ฟรายเดย์​</item>
     <item suffix="blackfridaydealin">​ข้อเสนอ​แบล็ก​ฟรายเดย์​ใน:​</item>
     <item suffix="blackhistory_24hourexpiry_text">​ประวัติ​ศาสตร์​คน​ผิว​ดำ​จะ​สิ้น​สุด​ใน ​{1}:​{2}! ​เร่ง​มือ​เข้า! ​คุณ​ยัง​พอ​มี​เวลา​ที่​จะ​ทำ​ให้​เสร็จ!​</item>
@@ -1578,11 +1587,13 @@
     <item suffix="feb2014_wheel_youwon">​ไอเท็ม​ถูก​เก็บ​ไว้​ใน​กล่อง​เก็บ​ของ​ของ​คุณ​แล้ว​</item>
     <item suffix="feds_floatingtext">​ลา​ก่อน​เจ้าหน้าที่​รัฐ​ที่​ชื่อ​{0}​</item>
     <item suffix="fedsbutton_systemmessage">​ใช้​ปุ่ม​เจ้าหน้าที่​เพื่อ​เรียก​เจ้าหน้าที่​รัฐ​ใน​เมือง​ของ​เพื่อน​คุณ​สิ! เจ้าหน้าที่​รัฐ​ได้​ค่า​เงิน​โบนัส​นะ!​</item>
+    <item suffix="fedsbutton_tip">​ใช้​ปุ่ม​เจ้าหน้าที่​เพื่อ​เรียก​เจ้าหน้าที่​รัฐ​ใน​เมือง​ของ​เพื่อน​คุณ​สิ!</item>
     <item suffix="fedscleared_systemmessage">​เจ้าหน้าที่​รัฐ​ถูก​ไล่​ไป​หมด​แล้ว เมือง​ของ​คุณ​ปลอดภัย ตอนนี้​น่ะ​นะ…​</item>
     <item suffix="fedsfull_body">​ตอนนี้​เมือง​นี้​ทั้ง​เมือง​มี​แต่​เจ้าหน้าที่​รัฐ​เต็ม​ไป​หมด! กลับ​มา​ใหม่​คราว​หน้า​ละ​กัน หรือ​ไม่​ก็​โทร​เรียก​เจ้าหน้าที่​รัฐ​ใน​เมือง​ของ​คน​อื่น​แทน​</item>
     <item suffix="fedsfull_title">​มี​เจ้าหน้าที่​รัฐ​มาก​เกิน​ไป!​</item>
     <item suffix="fedsintown_systemmessage">​มี​เพื่อน​ส่ง​เจ้าหน้าที่​รัฐ​มา​สืบ​คดี​ใน​สปริงฟีลด์​ของ​คุณ! แตะ​ที่​พวก​เขา​เพื่อ​เอา​ออก!​</item>
     <item suffix="fedsinvestigating_systemmessage">​เจ้าหน้าที่​กำลัง​สอบ​สวน​คน​เข้า​เมือง​แบบ​ผิด​กฎหมาย​</item>
+    <item suffix="fedsinvestigating_label">เจ้าหน้าที่ที่เหลือ:</item>
     <item suffix="fedsredirect_systemmessage">​รีบ​เบน​ความ​สน​ใจ​ให้​พวก​เขา​ไป​ที่​เมือง​ของ​คน​อื่น​จะ​ดี​กว่า​</item>
     <item suffix="fertilizer_plural">ปุ๋ย</item>
     <item suffix="fertilizer_singular">ปุ๋ย</item>
@@ -5472,8 +5483,8 @@
     <item suffix="stateofdespair_title">​รัฐ​แห่ง​ความ​สิ้น​หวัง​</item>
     <item suffix="statues">รูปปั้น</item>
     <item suffix="statustitletext_name">​โจมตี​</item>
-    <item suffix="statustitletext_pt2_ptone">​รางวัล​ประจำ​ตอน​ที่ 2 ฤดู​หนาว 2014​</item>
-    <item suffix="statustitletext_ptone">​รางวัล​ประจำ​ตอน​ที่ 1 ฤดู​หนาว 2014​</item>
+    <item suffix="statustitletext_pt2_ptone">​รางวัล​ประจำ​ตอน​ที่ 2 ฤดู​หนาว 2026​</item>
+    <item suffix="statustitletext_ptone">​รางวัล​ประจำ​ตอน​ที่ 1 ฤดู​หนาว 2026​</item>
     <item suffix="steaster_promopanel_gilbubble">​การ​ทะเลาะ​แบบ​ไอริช​นี้​เป็น​เรื่อง​ของ​การ​เป็น​อัน​หนึ่ง​อัน​เดียว​กัน จะ​มี​อะไร​ผิด​พลาด​ไป​ได้​ล่ะ​</item>
     <item suffix="stonecutters_friendaction">​กล้อง​สอดแนม​</item>
     <item suffix="stonecutters_friendtip">​แตะ​ที่​สิ่งปลูกสร้าง​เพื่อ​สอดแนม​เพื่อน​ของ​คุณ​และ​รับ​ตรา​สัญลักษณ์!​</item>
@@ -8234,7 +8245,7 @@
     <item suffix="xmas2014_prizes_pt2_countdown">​รีบ​ซะ​ตอน​ที่​ยัง​มี​โอกาส! จะ​สิ้น​สุด​ใน​อีก​</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">​รวบ​รวม​กระดิ่ง​จาก​เพื่อน​ของ​คุณ!​</item>
     <item suffix="xmas2014_spawnselves">​เพาะ​เอลฟ์​</item>
-    <item suffix="xmas2014_title">​ฤดู​หนาว 2014​</item>
+    <item suffix="xmas2014_title">​ฤดู​หนาว 2026​</item>
     <item suffix="xmas2014calender_datelocked">​กลับ​เข้า​มา​ดู​ใหม่​อีก​ครั้ง​วัน​หลัง​</item>
     <item suffix="xmas2014calender_dec03">​ปลด​ล็อค​วัน​ที่ 3 ธันวาคม​</item>
     <item suffix="xmas2014calender_dec04">​ปลด​ล็อค​วัน​ที่ 4 ธันวาคม​</item>
@@ -8257,13 +8268,13 @@
     <item suffix="xmas2014guidepanel2_panelone">​แตะ​ที่​เอลฟ์​ขา​ปาร์ตี้​เพื่อ​จับ​พวก​เขา​ใส่​ขวด​แล้ว '​เนรเทศ' ด้วย​ปืน​ใหญ่!​</item>
     <item suffix="xmas2014guidepanel2_panelthree">​สะสม​ระฆัง​เอลฟ์​เพื่อ​รับ​รางวัล​สุด​เจ๋ง!​</item>
     <item suffix="xmas2014guidepanel2_paneltwo">สะสม​ล้อเฟือง​เพื่อ​อัปเกรด​ปืนใหญ่​ของ​คุณ​ให้​มี​แรง​ยิง​มาก​ขึ้น!​</item>
-    <item suffix="xmas2014guidepanel2_tip">​กิจกรรม​สิ้น​สุด​วัน​ที่ 14 มกราคม 2014 คุณ​สามารถ​สะสม​ระฆัง​เอลฟ์​ได้​มาก​พอ​ไหม?</item>
-    <item suffix="xmas2014guidepanel2_title">​คู่มือ​ประจำ​ตอน​ที่ 2 ฤดู​หนาว 2014​</item>
+    <item suffix="xmas2014guidepanel2_tip">​กิจกรรม​สิ้น​สุด​วัน​ที่ 18 มกราคม 2027 คุณ​สามารถ​สะสม​ระฆัง​เอลฟ์​ได้​มาก​พอ​ไหม?</item>
+    <item suffix="xmas2014guidepanel2_title">​คู่มือ​ประจำ​ตอน​ที่ 2 ฤดู​หนาว 2026​</item>
     <item suffix="xmas2014guidepanel_panelone">​ผลิต​ของขวัญ​ให้​ซานต้า​ใน​โรงงาน​ของเล่น​</item>
     <item suffix="xmas2014guidepanel_panelthree">​รับ​รางวัล​สุด​เจ๋ง​สำหรับ​การ​ช่วย​ซานต้า​มอบ​ของเล่น​กอง​ยักษ์​ให้​กับ​เด็กๆ แม้​ว่า​พวก​เขา​จะ​ลืม​มัน​หมด​ก่อน​ถึง​ปี​ใหม่​ก็​ตาม​</item>
     <item suffix="xmas2014guidepanel_paneltwo">​ทำงานของ​ซานต้าให้เสร็จ​เพื่อ​รับรางวัลและของขวัญ​เพิ่ม</item>
-    <item suffix="xmas2014guidepanel_tip">​ตอน​ที่ 1 จะ​สิ้น​สุด​วัน​ที่ 24 ธันวาคม 2014 คุณ​จะ​ผลิต​ของขวัญ​ทั้งหมด​ได้​ทัน​เวลา​ไหม​นะ?​</item>
-    <item suffix="xmas2014guidepanel_title">​คู่มือ​ประจำ​ตอน​ที่ 1 ฤดู​หนาว 2014​</item>
+    <item suffix="xmas2014guidepanel_tip">​ตอน​ที่ 1 จะ​สิ้น​สุด​วัน​ที่ 24 ธันวาคม 2026 คุณ​จะ​ผลิต​ของขวัญ​ทั้งหมด​ได้​ทัน​เวลา​ไหม​นะ?​</item>
+    <item suffix="xmas2014guidepanel_title">​คู่มือ​ประจำ​ตอน​ที่ 1 ฤดู​หนาว 2026​</item>
     <item suffix="xmas2014prestige_pt1_footer">รับ​โดนัท​ฟรี​เมื่อ​เก็บ​ของขวัญ​ครบ​ทุก 2000 ชิ้น!​</item>
     <item suffix="xmas2014prestige_pt1_title">​คริสต์มาส​แล้ว!​</item>
     <item suffix="xmas2014prestige_pt1_topstart">​แตะ​เพื่อ​เปิด​รูป​โดนัท​หนึ่ง สอง หรือ​สาม​ชิ้น!​</item>
@@ -8815,14 +8826,5 @@
     <item suffix="zombiecurrency_singular">สมอง</item>
     <item suffix="zombies">​ซอมบี้​</item>
     <item suffix="zombiesandwich_excitingtext">​มอบ​คะแนน​สนส. 325 คะแนน​</item>
-    <item suffix="blackfriday2026_eventunlocked_title">ปลดล็อกอีเวนต์แบล็กฟรายเดย์แล้ว!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">ทำภารกิจประจำวันสุดพิเศษสูงสุด 5 ภารกิจต่อวันเพื่อรับโทเค็นทองคำ ภารกิจหลังๆ ยิ่งให้รางวัลมาก! รีเซ็ตทุกวันตอนเที่ยงคืน</item>
-    <item suffix="blackfriday2026_boxespreview_title">กล่องปริศนาแบล็กฟรายเดย์</item>
-    <item suffix="blackfriday2026_boxespreview_body">ดูตัวอย่างกล่องปริศนาในร้านค้าได้แล้วตอนนี้ และใช้โทเค็นทองคำของคุณได้ตั้งแต่วันที่ 27 พฤศจิกายน!</item>
-    <item suffix="blackfriday2026_storetitle">แบล็กฟรายเดย์ 2026</item>
-    <item suffix="blackfriday2026_storeinfo">รับโทเค็นทองคำจากภารกิจประจำวันแล้วนำไปใช้เปิดกล่องปริศนา!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">กล่องปริศนาแบล็กฟรายเดย์มาแล้ว!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">กล่องปริศนาแบล็กฟรายเดย์วางจำหน่ายในร้านค้าแล้ว! ใช้โทเค็นทองคำในอัตรา 1 โทเค็นต่อกล่องได้จนถึงวันที่ 31 ธันวาคม</item>
-    <item suffix="blackfriday2026_boxeslocked">ปลดล็อกวันที่ 27 พฤศจิกายน!</item>
   </group>
 </sbtp>

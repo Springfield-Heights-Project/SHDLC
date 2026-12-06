@@ -1280,6 +1280,20 @@
     <item suffix="beveryconfusedintothesimpsonsverse_name">No entender nada</item>
     <item suffix="bewaytoointoblazingguy_name">Meterse de lleno en Quematío</item>
     <item suffix="beyoungandcool_name">Ser joven y molón</item>
+    <item suffix="bf2026_absorbconceptofblackfriday_name">Asimilar el concepto del Viernes negro</item>
+    <item suffix="bf2026_biteatoken_name">Morder una ficha para comprobar si es de chocolate</item>
+    <item suffix="bf2026_blamethecitizens_name">Culpar a los ciudadanos</item>
+    <item suffix="bf2026_campoutfordeals_name">Acampar para las ofertas del Viernes negro</item>
+    <item suffix="bf2026_depositblackfridaymoney_name">Ingresar el dinero del Viernes negro en la cuenta de Burns</item>
+    <item suffix="bf2026_explainbasiceconomics_name">Intentar explicar economía básica</item>
+    <item suffix="bf2026_honkthehornfuriously_name">Tocar el claxon furiosamente</item>
+    <item suffix="bf2026_negotiatewithspringfielders_name">Negociar con los habitantes de Springfield</item>
+    <item suffix="bf2026_pitchgoldentokens_name">Promocionar las Fichas de oro</item>
+    <item suffix="bf2026_preparetoriot_name">Prepararse para un motín</item>
+    <item suffix="bf2026_printmoreworthlesstokens_name">Fabricar más fichas sin valor</item>
+    <item suffix="bf2026_secretlybribequimby_name">Sobornar en secreto al Alcalde Quimby</item>
+    <item suffix="bf2026_takenotesonretailpsychology_name">Tomar notas sobre psicología comercial</item>
+    <item suffix="bf2026_tradecashfortokens_name">Cambiar dinero por fichas</item>
     <item suffix="bickerwithbart_cirque_name">Pelearse con Bart</item>
     <item suffix="bickerwithlisa_cirque_name">Pelearse con Lisa</item>
     <item suffix="bicyclekick_name">Realizar una chilena</item>
@@ -17001,19 +17015,5 @@
     <item suffix="zenout_name">Ser absorbida por el Zen</item>
     <item suffix="zipzapandzataxjob_name">Romper la devolución de monedas</item>
     <item suffix="zumbahertailoff_name">Practicar Zumba hasta las orejas</item>
-    <item suffix="bf2026_negotiatewithspringfielders_name">Negociar con los habitantes de Springfield</item>
-    <item suffix="bf2026_honkthehornfuriously_name">Tocar el claxon furiosamente</item>
-    <item suffix="bf2026_campoutfordeals_name">Acampar para las ofertas del Viernes negro</item>
-    <item suffix="bf2026_absorbconceptofblackfriday_name">Asimilar el concepto del Viernes negro</item>
-    <item suffix="bf2026_takenotesonretailpsychology_name">Tomar notas sobre psicología comercial</item>
-    <item suffix="bf2026_blamethecitizens_name">Culpar a los ciudadanos</item>
-    <item suffix="bf2026_pitchgoldentokens_name">Promocionar las Fichas de oro</item>
-    <item suffix="bf2026_tradecashfortokens_name">Cambiar dinero por fichas</item>
-    <item suffix="bf2026_explainbasiceconomics_name">Intentar explicar economía básica</item>
-    <item suffix="bf2026_printmoreworthlesstokens_name">Fabricar más fichas sin valor</item>
-    <item suffix="bf2026_biteatoken_name">Morder una ficha para comprobar si es de chocolate</item>
-    <item suffix="bf2026_preparetoriot_name">Prepararse para un motín</item>
-    <item suffix="bf2026_secretlybribequimby_name">Sobornar en secreto al Alcalde Quimby</item>
-    <item suffix="bf2026_depositblackfridaymoney_name">Ingresar el dinero del Viernes negro en la cuenta de Burns</item>
   </group>
 </sbtp>

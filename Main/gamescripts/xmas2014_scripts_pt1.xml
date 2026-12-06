@@ -23,6 +23,173 @@
 	<PanToBusiestElf cache="true" parallel="true">
 		<Action type="pantoobject" character="Xmas014_Elf" findMostInRadius="400" time="0" />
 	</PanToBusiestElf>
+	<ElfMakeToysCollected parallel="true" runQueueState="RunInAnyState" otherScriptsCanRunOnObject="true"><!-- OnJobCompleteScript of the four Make Toys jobs: count the toys, then restart the elf's job after its victory pose (AutomaticJob restarted it at once and cut the pose off) -->
+		<Action type="setVariable" intVariable="ElfToysMade" intValue="ElfToysMade+1" />
+		<Action type="delay" time="4" />
+		<Action type="program"><!-- a new elf can come out with no skin (the plain look) until the town is reloaded: give it one of the four, so it can start the job of its skin -->
+			<Program><![CDATA[
+				#program;
+				var elf = Script::getObjectInstance();
+				var skin = Character::getSkin(elf);
+				if(skin != 'GoodLittleElf01' && skin != 'GoodLittleElf02' && skin != 'GoodLittleElf03' && skin != 'GoodLittleElf04')
+				{
+					var n = randRange(1, 4);
+					if(n <= 1) { Character::setSkin(elf, 'GoodLittleElf01'); }
+					elseif(n <= 2) { Character::setSkin(elf, 'GoodLittleElf02'); }
+					elseif(n <= 3) { Character::setSkin(elf, 'GoodLittleElf03'); }
+					else { Character::setSkin(elf, 'GoodLittleElf04'); }
+				}
+			]]></Program>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf01';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf02';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014_Elf02" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf03';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014_Elf03" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf04';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014_Elf04" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+		<!-- retry: sometimes the first start did not happen (menu open, another script on the elf); the ifs only start an elf that still has no job -->
+		<Action type="delay" time="3" />
+		<Action type="program"><!-- a new elf can come out with no skin (the plain look) until the town is reloaded: give it one of the four, so it can start the job of its skin -->
+			<Program><![CDATA[
+				#program;
+				var elf = Script::getObjectInstance();
+				var skin = Character::getSkin(elf);
+				if(skin != 'GoodLittleElf01' && skin != 'GoodLittleElf02' && skin != 'GoodLittleElf03' && skin != 'GoodLittleElf04')
+				{
+					var n = randRange(1, 4);
+					if(n <= 1) { Character::setSkin(elf, 'GoodLittleElf01'); }
+					elseif(n <= 2) { Character::setSkin(elf, 'GoodLittleElf02'); }
+					elseif(n <= 3) { Character::setSkin(elf, 'GoodLittleElf03'); }
+					else { Character::setSkin(elf, 'GoodLittleElf04'); }
+				}
+			]]></Program>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf01';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf02';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014_Elf02" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf03';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014_Elf03" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf04';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014_Elf04" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+	</ElfMakeToysCollected>
+	<ElfStartMakeToysIfIdle parallel="true" runQueueState="RunInAnyState" otherScriptsCanRunOnObject="true"><!-- run on each elf (runScriptOnAll): an elf with no job starts the Make Toys job of its skin -->
+		<Action type="program"><!-- a new elf can come out with no skin (the plain look) until the town is reloaded: give it one of the four, so it can start the job of its skin -->
+			<Program><![CDATA[
+				#program;
+				var elf = Script::getObjectInstance();
+				var skin = Character::getSkin(elf);
+				if(skin != 'GoodLittleElf01' && skin != 'GoodLittleElf02' && skin != 'GoodLittleElf03' && skin != 'GoodLittleElf04')
+				{
+					var n = randRange(1, 4);
+					if(n <= 1) { Character::setSkin(elf, 'GoodLittleElf01'); }
+					elseif(n <= 2) { Character::setSkin(elf, 'GoodLittleElf02'); }
+					elseif(n <= 3) { Character::setSkin(elf, 'GoodLittleElf03'); }
+					else { Character::setSkin(elf, 'GoodLittleElf04'); }
+				}
+			]]></Program>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf01';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf02';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014_Elf02" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf03';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014_Elf03" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+		<Action type="if">
+			<If expression="#program; var elf = Script::getObjectInstance(); return isNULL(Character::getCurrentJobInstance(elf)) &amp;&amp; Character::getSkin(elf) == 'GoodLittleElf04';">
+				<Then>
+					<Action type="startJob" name="MakeToysXmas2014_Elf04" ignoreObject="false" startImmediately="true" />
+				</Then>
+			</If>
+		</Action>
+	</ElfStartMakeToysIfIdle>
+	<ElfSetSkinIfIdle01 parallel="true"><!-- ElfRegulation_SpawnElves: the new elf (the one without a job) gets GoodLittleElf01 -->
+		<Action type="program"><Program><![CDATA[#program; var c = Script::getObjectInstance(); if(isNULL(Character::getCurrentJobInstance(c))) { Character::setSkin(c, 'GoodLittleElf01'); }]]></Program></Action>
+	</ElfSetSkinIfIdle01>
+	<DummySetSkin01 parallel="true">
+		<Action type="program"><Program><![CDATA[#program; Character::setSkin(Script::getObjectInstance(), 'DummyLittleElf01');]]></Program></Action>
+	</DummySetSkin01>
+	<ElfSetSkinIfIdle02 parallel="true"><!-- ElfRegulation_SpawnElves: the new elf (the one without a job) gets GoodLittleElf02 -->
+		<Action type="program"><Program><![CDATA[#program; var c = Script::getObjectInstance(); if(isNULL(Character::getCurrentJobInstance(c))) { Character::setSkin(c, 'GoodLittleElf02'); }]]></Program></Action>
+	</ElfSetSkinIfIdle02>
+	<DummySetSkin02 parallel="true">
+		<Action type="program"><Program><![CDATA[#program; Character::setSkin(Script::getObjectInstance(), 'DummyLittleElf02');]]></Program></Action>
+	</DummySetSkin02>
+	<ElfSetSkinIfIdle03 parallel="true"><!-- ElfRegulation_SpawnElves: the new elf (the one without a job) gets GoodLittleElf03 -->
+		<Action type="program"><Program><![CDATA[#program; var c = Script::getObjectInstance(); if(isNULL(Character::getCurrentJobInstance(c))) { Character::setSkin(c, 'GoodLittleElf03'); }]]></Program></Action>
+	</ElfSetSkinIfIdle03>
+	<DummySetSkin03 parallel="true">
+		<Action type="program"><Program><![CDATA[#program; Character::setSkin(Script::getObjectInstance(), 'DummyLittleElf03');]]></Program></Action>
+	</DummySetSkin03>
+	<ElfSetSkinIfIdle04 parallel="true"><!-- ElfRegulation_SpawnElves: the new elf (the one without a job) gets GoodLittleElf04 -->
+		<Action type="program"><Program><![CDATA[#program; var c = Script::getObjectInstance(); if(isNULL(Character::getCurrentJobInstance(c))) { Character::setSkin(c, 'GoodLittleElf04'); }]]></Program></Action>
+	</ElfSetSkinIfIdle04>
+	<DummySetSkin04 parallel="true">
+		<Action type="program"><Program><![CDATA[#program; Character::setSkin(Script::getObjectInstance(), 'DummyLittleElf04');]]></Program></Action>
+	</DummySetSkin04>
+	<StartIdleElves parallel="true">
+		<Action type="runScriptOnAll" character="Xmas014_Elf" script="ElfStartMakeToysIfIdle" package="XMAS2014_Scripts_Pt1" />
+	</StartIdleElves>
+	<ElvesButtonPressed><!-- Elves HUD button: pans to an elf, like the Easter 2014 bunny stunner button -->
+		<Action type="pantoobject" characterGroup="XMAS2014_Elves" randomPickFromGroup="true" fakeTouch="false" time="0" />
+	</ElvesButtonPressed>
 	<PanToFedsOrElves cache="true" parallel="true">
 		<Requirements>
 			<Requirement type="land" land="Springfield" />
@@ -75,11 +242,14 @@
 		</Requirements>
 		<Action type="setVariable" dateVariable="LastElfSeed" />
 		<Action type="anim-play" onBuilding="ElfPortal" animation="ActiveThree" nowait="true" />
-		<Action type="createobject" name="Xmas014_DummyElf" count="1" save="false" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)*10" />
+		<!-- seed: same for the dummy and the elf (the dummy shows the skin the elf gets). (now-1416000000)*10 overflowed in 2026 and gave every elf GoodLittleElf01; PartOneElfCount makes elves spawned in the same second differ -->
+		<Action type="createobject" name="Xmas014_DummyElf" count="1" save="false" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)+PartOneElfCount*7919" />
 		<Action type="playanimation" character="Xmas014_DummyElf" animation="Spawn_Active_In" />
 		<Action type="deletecharacter" character="Xmas014_DummyElf" />
-		<Action type="createobject" name="Xmas014_Elf" count="1" save="true" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)*10" />
+		<Action type="createobject" name="Xmas014_Elf" count="1" save="true" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)+PartOneElfCount*7919" />
 		<Action type="setVariable" intVariable="PartOneElfCount" intValue="PartOneElfCount+1" />
+		<Action type="delay" time="2" /><!-- right after createobject the new elf could not start a job yet: it stayed idle until the town was reloaded -->
+		<Action type="runScript" script="StartIdleElves" package="XMAS2014_Scripts_Pt1" /><!-- the new elf starts making toys -->
 	</SpawnElfAtPortal>
 	<AwardDailyBonusElf>
 		<Action type="checkRequirements">
@@ -145,6 +315,7 @@
 		<Action type="notification" button="UI_OK" title="UI_DECEMBERTWENTYFIRSTPOPUP_title" text="UI_DECEMBERTWENTYFIRSTPOPUP_body" icon="Zutroy_Menu" />
 	</ZutroyWarning>
 	<JingleBellWreck01_Start>
+		<Action type="reparseBuildMenu" />
 		<Action type="runScript" package="XMAS2014_Scripts_Pt1" script="SetJingleBellWreck01Started" />
 		<Action type="runScript" package="XMAS2014_Scripts_Pt1" script="IntroDialogue" />
 	</JingleBellWreck01_Start>
@@ -169,16 +340,66 @@
 	</IntroDialogue>
 	<JingleBellWreck01_End>
 		<Action type="setVariable" boolVariable="JingleBellWreck01Complete" boolValue="true" />
+		<Action type="reparseBuildMenu" />
 	</JingleBellWreck01_End>
-	<ElfRegulation_SpawnElves>
+	<ElfRegulation_SpawnElves><!-- the four elves one after the other, inline (runScript of the parallel SpawnElfAtPortal did not wait, so all four shared one seed and one skin), one of each skin -->
 		<Action type="pantoobject" building="ElfPortal" />
-		<Action type="runScript" script="SpawnElfAtPortal" package="XMAS2014_Scripts_Pt1" />
-		<Action type="runScript" script="SpawnElfAtPortal" package="XMAS2014_Scripts_Pt1" />
-		<Action type="runScript" script="SpawnElfAtPortal" package="XMAS2014_Scripts_Pt1" />
-		<Action type="runScript" script="SpawnElfAtPortal" package="XMAS2014_Scripts_Pt1" />
+		<!-- elf 1: GoodLittleElf01 -->
+		<Action type="setVariable" dateVariable="LastElfSeed" />
+		<Action type="anim-play" onBuilding="ElfPortal" animation="ActiveThree" nowait="true" />
+		<Action type="createobject" name="Xmas014_DummyElf" count="1" save="false" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)+PartOneElfCount*7919" />
+		<Action type="runScriptOnAll" character="Xmas014_DummyElf" script="DummySetSkin01" package="XMAS2014_Scripts_Pt1" />
+		<Action type="playanimation" character="Xmas014_DummyElf" animation="Spawn_Active_In" />
+		<Action type="deletecharacter" character="Xmas014_DummyElf" />
+		<Action type="createobject" name="Xmas014_Elf" count="1" save="true" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)+PartOneElfCount*7919" />
+		<Action type="setVariable" intVariable="PartOneElfCount" intValue="PartOneElfCount+1" />
+		<Action type="delay" time="2" /><!-- the new elf cannot be found (skin, job) right after createobject -->
+		<Action type="runScriptOnAll" character="Xmas014_Elf" script="ElfSetSkinIfIdle01" package="XMAS2014_Scripts_Pt1" />
+		<Action type="delay" time="1" /><!-- let the skin change land before the job of that skin is picked -->
+		<Action type="runScript" script="StartIdleElves" package="XMAS2014_Scripts_Pt1" />
+		<!-- elf 2: GoodLittleElf02 -->
+		<Action type="setVariable" dateVariable="LastElfSeed" />
+		<Action type="anim-play" onBuilding="ElfPortal" animation="ActiveThree" nowait="true" />
+		<Action type="createobject" name="Xmas014_DummyElf" count="1" save="false" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)+PartOneElfCount*7919" />
+		<Action type="runScriptOnAll" character="Xmas014_DummyElf" script="DummySetSkin02" package="XMAS2014_Scripts_Pt1" />
+		<Action type="playanimation" character="Xmas014_DummyElf" animation="Spawn_Active_In" />
+		<Action type="deletecharacter" character="Xmas014_DummyElf" />
+		<Action type="createobject" name="Xmas014_Elf" count="1" save="true" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)+PartOneElfCount*7919" />
+		<Action type="setVariable" intVariable="PartOneElfCount" intValue="PartOneElfCount+1" />
+		<Action type="delay" time="2" /><!-- the new elf cannot be found (skin, job) right after createobject -->
+		<Action type="runScriptOnAll" character="Xmas014_Elf" script="ElfSetSkinIfIdle02" package="XMAS2014_Scripts_Pt1" />
+		<Action type="delay" time="1" /><!-- let the skin change land before the job of that skin is picked -->
+		<Action type="runScript" script="StartIdleElves" package="XMAS2014_Scripts_Pt1" />
+		<!-- elf 3: GoodLittleElf03 -->
+		<Action type="setVariable" dateVariable="LastElfSeed" />
+		<Action type="anim-play" onBuilding="ElfPortal" animation="ActiveThree" nowait="true" />
+		<Action type="createobject" name="Xmas014_DummyElf" count="1" save="false" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)+PartOneElfCount*7919" />
+		<Action type="runScriptOnAll" character="Xmas014_DummyElf" script="DummySetSkin03" package="XMAS2014_Scripts_Pt1" />
+		<Action type="playanimation" character="Xmas014_DummyElf" animation="Spawn_Active_In" />
+		<Action type="deletecharacter" character="Xmas014_DummyElf" />
+		<Action type="createobject" name="Xmas014_Elf" count="1" save="true" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)+PartOneElfCount*7919" />
+		<Action type="setVariable" intVariable="PartOneElfCount" intValue="PartOneElfCount+1" />
+		<Action type="delay" time="2" /><!-- the new elf cannot be found (skin, job) right after createobject -->
+		<Action type="runScriptOnAll" character="Xmas014_Elf" script="ElfSetSkinIfIdle03" package="XMAS2014_Scripts_Pt1" />
+		<Action type="delay" time="1" /><!-- let the skin change land before the job of that skin is picked -->
+		<Action type="runScript" script="StartIdleElves" package="XMAS2014_Scripts_Pt1" />
+		<!-- elf 4: GoodLittleElf04 -->
+		<Action type="setVariable" dateVariable="LastElfSeed" />
+		<Action type="anim-play" onBuilding="ElfPortal" animation="ActiveThree" nowait="true" />
+		<Action type="createobject" name="Xmas014_DummyElf" count="1" save="false" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)+PartOneElfCount*7919" />
+		<Action type="runScriptOnAll" character="Xmas014_DummyElf" script="DummySetSkin04" package="XMAS2014_Scripts_Pt1" />
+		<Action type="playanimation" character="Xmas014_DummyElf" animation="Spawn_Active_In" />
+		<Action type="deletecharacter" character="Xmas014_DummyElf" />
+		<Action type="createobject" name="Xmas014_Elf" count="1" save="true" panCamera="false" showFadeIn="false" building="ElfPortal" seedFormula="(LastElfSeed-1416000000)+PartOneElfCount*7919" />
+		<Action type="setVariable" intVariable="PartOneElfCount" intValue="PartOneElfCount+1" />
+		<Action type="delay" time="2" /><!-- the new elf cannot be found (skin, job) right after createobject -->
+		<Action type="runScriptOnAll" character="Xmas014_Elf" script="ElfSetSkinIfIdle04" package="XMAS2014_Scripts_Pt1" />
+		<Action type="delay" time="1" /><!-- let the skin change land before the job of that skin is picked -->
+		<Action type="runScript" script="StartIdleElves" package="XMAS2014_Scripts_Pt1" />
 		<Action type="notification" button="UI_OK" title="UI_OfflineReward_title" text="UI_Reward_Elves" icon="ICO_XMAS2014_Prize_4Elves_LG" />
 	</ElfRegulation_SpawnElves>
 	<RecomendationToyWorkshopDone>
+		<Action type="reparseBuildMenu" />
 		<Action type="recommendation" recType="Event" eventName="SET_Winter2014_name" name="XMAS2014ScriptObject" />
 	</RecomendationToyWorkshopDone>
 	<JingleBellWreck02_Start>
@@ -197,9 +418,10 @@
 		<Action type="dialogue" character="Xmas2014_Santa" text="QST_JingleBellWreck02_3_dlg_Start_12_Santa" revealSpeed="medium" emotion="sad" />
 	</JingleBellWreck02_Start>
 	<JingleBellWreck02_End>
-		<Action type="gotoState" state="GameState_PrizeTrack" />
+		<Action type="runScript" package="XMAS2014_Scripts" script="GoToHubPrizeTrack" />
 	</JingleBellWreck02_End>
 	<JingleBellWreck03_Start>
+		<Action type="reparseBuildMenu" />
 		<Action type="dialogue" character="Xmas2014_Santa" text="QST_JingleBellWreck03_3_dlg_Start_1_Santa" revealSpeed="medium" emotion="worried" />
 		<Action type="dialogue" character="Homer" text="QST_JingleBellWreck03_3_dlg_Start_2_Homer" revealSpeed="medium" />
 		<Action type="dialogue" character="Xmas2014_Santa" text="QST_JingleBellWreck03_3_dlg_Start_3_Santa" revealSpeed="medium" />
@@ -391,6 +613,8 @@
 		<Action type="dialogue" character="happylittleelf_bismuth" text="QST_PixiePlight_3_dlg_Start_5_Bismuth" revealSpeed="medium" />
 		<Action type="dialogue" character="FederalAgent" text="QST_PixiePlight_3_dlg_Start_6_Fed" revealSpeed="medium" />
 		<Action type="dialogue" character="Xmas2014_Santa" text="QST_PixiePlight_3_dlg_Start_7_Santa" revealSpeed="medium" emotion="worried" />
+		<Action type="message" text="UI_FedsInvestigating_SystemMessage" />
+		<Action type="message" text="UI_FedsButton_SystemMessage" />
 	</PixiePlight_Start>
 	<GreenIsGoodGreenWorks01_Start>
 		<Action type="dialogue" character="Homer" text="QST_GreenIsGoodGreenWorks01_3_dlg_Start_1_Homer" revealSpeed="medium" />

@@ -1,4 +1,9 @@
 ﻿<SpecialEvents>
+	<MasterList>
+		<DataID id="4190" name="XMAS2014" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="4191" name="XMAS2014_Merchandising" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="4192" name="NewYearsEve2014_Merchandising" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+	</MasterList>
 	<SpecialEvent id="4190" name="XMAS2014">
 		<LoopScript package="XMAS2014_Scripts" script="WindSound" interval="20s" interval_variance="5s" loop="true" playThenWait="false" />
 		<OnEvent event="LandVisited" user="local" ignoreTypeCheck="true">
@@ -7,261 +12,109 @@
 			</Requirements>
 			<Script name="RecommendationXMAS" package="XMAS2014_Scripts" />
 		</OnEvent>
-		<PrizeListButtonBar>
-			<BarButton icon="ico_genr_fpo">
-				<Highlight>
-					<Requirements>
-						<Requirement type="gamestate" state="GameState_SpecialEventPrizeList" />
-					</Requirements>
-				</Highlight>
-				<Requirements>
-					<Requirement type="land" land="Springfield" />
-				</Requirements>
-			</BarButton>
-		</PrizeListButtonBar>
-		<PrizeLists state="GameState_PrizeTrack">
-			<PrizeList id="0" type="local">
-				<Attributes>
-					<Attribute name="messageText" value="UI_XMAS2014_PersonalPrizesAwardDesc_1" />
-					<Attribute name="backgroundRewardIcon" value="ICO_PRIZ_AWRD_XMAS14_MenuBaseImage" />
-					<Attribute name="guidePanelScript" value="XMAS2014_Scripts:LaunchGuidePanel" />
-					<Attribute name="getnowText" value="UI_WhackingDayPrizes_getnow" />
-					<Attribute name="rushTipText" value="UI_GetItNow" />
-					<Attribute name="statusTitleText" value="UI_statusTitleText_PTONE" />
-					<Attribute>
-						<Requirements>
-							<Requirement type="time" start="XMASTwentyFourteenPtOneStart" end="XMASTwentyFourteenPtOneEnd" />
-						</Requirements>
-						<Attribute name="infoText" value="UI_infoText_PTONE_ActiveNotComplete" />
-					</Attribute>
-					<Attribute name="countdownText" value="UI_XMAS2014_Prizes_countdown" />
-					<Attribute name="endDate" value="XMASTwentyFourteenPtOneEnd" />
-					<Attribute name="prizeTrackInFutureText" value="UI_prizeTrackInFutureText_PTONE" />
-					<Attribute name="prizeTrackActiveAndCompleteText" value="UI_prizeTrackActiveAndCompleteText_PTONE" />
-					<Attribute name="prizeTrackExpiredAndCompleteText" value="UI_prizeTrackExpiredAndCompleteText_PTONE" />
-					<Attribute name="prizeTrackExpiredAndIncompleteText" value="UI_GetItNow" />
-					<Attribute name="activeAfterExpiredText" value="" />
-					<Attribute name="rewardTipText" value="temp_empty" />
-					<Attribute name="countdownTextToNextPrizeTrack" value="UI_prizeTrackActiveAndCompleteCountDownText_PTONE" />
-					<Attribute name="progressBarCurrencyIcon" value="ICO_XMAS2014_Present_LG.rgb" />
-					<Attribute name="topLeftDonutDisplayIcon" value="ICO_GENR_DONUT_XS" />
-					<Attribute name="atlasedLockIcon" value="ICO_GENR_LOCK" />
-					<Attribute name="tab1CurrencyText" value="UI_tab1CurrencyText" />
-					<Attribute name="tab2CurrencyText" value="UI_tab2CurrencyText" />
-					<Attribute name="prizeBaseIcon" value="BSE_PrizeBase_NoLine_01.rgb" />
-					<Attribute name="prizeCircleIcon" value="ICO_THOH2014_LPrizeCircle.rgb" />
-					<Attribute name="progressBarFillColor" value="0091f6FF" />
-					<Attribute name="tabDividerColor" value="8fcffbFF" />
-					<Attribute name="prizeTrackSelectedTabColour" value="8fcffbFF" />
-					<Attribute name="prizeTrackNonSelectedTabColour" value="2d5571FF" />
-					<Attribute name="prizeTrackSelectedInsideTabColour" value="0091f6FF" />
-					<Attribute name="prizeTrackNonSelectedInsideTabColour" value="145b8dFF" />
-					<Attribute name="prizeBaseColor" value="FFFFFF33" />
-					<Attribute name="largePrizeBaseColour" value="0" />
-					<Attribute name="attainedPrizeBaseColour" value="014a7c9B" />
-					<Attribute name="timeStringTextColour" value="8fcffbFF" />
-					<Attribute name="timeTimeTextColour" value="8fcffbFF" />
-					<Attribute name="showCurrentPrizeCircleRing" value="true" />
-					<Attribute name="showAttainedPrizeCircleRing" value="false" />
-					<Attribute name="attainedPrizeCircleRingColour" value="f6ae00FF" />
-					<Attribute name="currentPrizeCircleRingColor" value="0091f6FF" />
-					<Attribute name="greyOutFuturePrizes" value="true" />
-					<Attribute name="greyOutCurrentUnachievedPrizes" value="false" />
-					<Attribute name="hidePrizeTextForFuturePrizes" value="true" />
-					<Attribute name="hidePrizeTextForCurrentUnachievedPrizes" value="false" />
-					<Attribute name="showPrizeTextForCurrentPrizeWorkingOn" value="true" />
-					<Attribute name="hidePrizeTextForExpiredUnachievedPrizes" value="false" />
-					<Attribute name="hideLockIconForLargePrize" value="false" />
-					<Attribute name="hideLockIconForNormalPrize" value="false" />
-					<Attribute name="hideLockIconForCurrentPrize" value="true" />
-					<Attribute name="hideLockIconForFuturePrize" value="false" />
-					<Attribute name="displayCheckForObtainedPrizes" value="true" />
-					<Attribute name="titleFontSize" value="eFont_NormalBold" />
-					<Attribute name="timerTextFontSize" value="eFont_XS" />
-					<Attribute name="timerCounterTextFontSize" value="eFont_XSBold" />
-					<Attribute name="getItNowTextFontSize" value="eFont_SmallBold" />
-					<Attribute name="topInfoFontSize" value="eFont_XS" />
-					<Attribute name="buyAmountFontSize" value="eFont_NormalBold" />
-					<Attribute name="prizeProgressCountFontSize" value="eFont_NormalBold" />
-					<Attribute name="completedInfoTextFontSize" value="eFont_XS" />
-					<Attribute name="donutAmtTopLeftFontSize" value="eFont_NormalBold" />
-					<Attribute name="normalSizePrizeTextFontSize" value="eFont_XSBold" />
-					<Attribute name="largeSizePrizeTextFontSize" value="eFont_XSBold" />
-					<Attribute name="craftNowTextFontSize" value="eFont_Normal" />
-					<Attribute name="tabTextFontSize" value="eFont_NormalBold" />
-					<Attribute name="remainActiveAfterExpired" value="true" />
-					<Attribute name="prizelistJoined" value="true" />
-					<Attribute name="prizeBaseIconJoinedLeft" value="BSE_PrizeBase_LeftLine_01.rgb" />
-					<Attribute name="prizeBaseIconJoinedRight" value="BSE_PrizeBase_RightLine_01.rgb" />
-					<Attribute name="prizeBaseIconJoinedBoth" value="BSE_PrizeBase_RightLeftLine_01.rgb" />
-				</Attributes>
-				<Prize name="BLD_ChristmasFloat_name" listIcon="ICO_XMAS2014_Prize_ChristmasFloat_MD" rewardIcon="ICO_XMAS2014_Prize_ChristmasFloat_LG" showInventoryPopup="true" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem1__" largeSizeIcon="true">
+		<EventHub menuConfig="Config_EventHub:Default">
+			<Tabs>
+				<Tab name="Tab_PrizeTrack" icon="ico_xmas2014_trophy">
+					<Script name="GoToHubPrizeTrack" package="XMAS2014_Scripts" />
+				</Tab>
+			</Tabs>
+		</EventHub>
+		<PrizeLists>
+			<PrizeList id="0" type="local" menuConfig="XMAS2014_PrizeTrackConfig:PrizeTrack0">
+				<Prize name="BLD_ChristmasFloat_name" listIcon="ChristmasFloat_menu" rewardIcon="ICO_XMAS2014_Prize_ChristmasFloat_LG" showInventoryPopup="true" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem1__">
 					<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem1__" />
 					<Reward>
 						<Item type="building" name="ChristmasFloat" />
 					</Reward>
 				</Prize>
-				<Prize name="CHA_FrostyTheHitman_name" listIcon="ICO_XMAS2014_Prize_FrostyTheHitman_MD" rewardIcon="ICO_XMAS2014_Prize_FrostyTheHitman_LG" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem2__" largeSizeIcon="true" showInventoryPopup="true">
+				<Prize name="CHA_FrostyTheHitman_name" listIcon="FrostyTheHitman_menu" rewardIcon="ICO_XMAS2014_Prize_FrostyTheHitman_LG" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem2__" showInventoryPopup="true">
 					<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem2__" />
 					<Reward>
 						<Item type="character" name="FrostyTheHitman" />
 					</Reward>
 				</Prize>
-				<Prize name="BLD_ElfToyWorkshopBell_name" listIcon="ICO_XMAS2014_Prize_ElfToyWorkshopBell_MD" rewardIcon="ICO_XMAS2014_Prize_ElfToyWorkshopBell_LG" showInventoryPopup="true" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem3__" largeSizeIcon="true">
+				<Prize name="BLD_ElfToyWorkshopBell_name" listIcon="ElfToyWorkshopBell_menu" rewardIcon="ICO_XMAS2014_Prize_ElfToyWorkshopBell_LG" showInventoryPopup="true" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem3__">
 					<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem3__" />
 					<Reward>
 						<Item type="building" name="ElfToyWorkshopBell" />
 					</Reward>
 				</Prize>
-				<Prize name="BLD_SponsoredChurch_name" listIcon="ICO_XMAS2014_Prize_ChurchDecorated_MD" rewardIcon="ICO_XMAS2014_Prize_ChurchDecorated_LG" showInventoryPopup="true" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem4__" largeSizeIcon="true">
+				<Prize name="BLD_SponsoredChurch_name" listIcon="Church_Decorated_Menu" rewardIcon="ICO_XMAS2014_Prize_ChurchDecorated_LG" showInventoryPopup="true" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem4__">
 					<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem4__" />
 					<Cost donuts="250" />
 					<Reward>
 						<Item type="consumable" name="SponsoredChurch" useImmediately="true" />
 					</Reward>
 				</Prize>
-				<Prize name="BLD_FestiveLightPlunger_name" listIcon="ICO_XMAS2014_Prize_FestiveLightPlunger_MD" showInventoryPopup="true" rewardIcon="ICO_XMAS2014_Prize_FestiveLightPlunger_LG" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem5__" largeSizeIcon="true">
+				<Prize name="BLD_FestiveLightPlunger_name" listIcon="FestiveLightPlunger_menu" showInventoryPopup="true" rewardIcon="ICO_XMAS2014_Prize_FestiveLightPlunger_LG" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem5__">
 					<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem5__" />
 					<Reward>
 						<Item type="building" name="FestiveLightPlunger" />
 					</Reward>
 				</Prize>
-				<Prize name="BLD_FirstEverChristmasTree_name" listIcon="ICO_XMAS2014_Prize_FirstChristmasTree_MD" showInventoryPopup="true" rewardIcon="ICO_XMAS2014_Prize_FirstChristmasTree_LG" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem6__" largeSizeIcon="true">
+				<Prize name="BLD_FirstEverChristmasTree_name" listIcon="FirstChristmasTree_menu" showInventoryPopup="true" rewardIcon="ICO_XMAS2014_Prize_FirstChristmasTree_LG" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem6__">
 					<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem6__" />
 					<Reward>
 						<Item type="building" name="FirstEverChristmasTree" />
 					</Reward>
 				</Prize>
-				<Prize name="CHA_BonestormSanta_name" listIcon="ICO_XMAS2014_Prize_BonestormSanta_MD" rewardIcon="ICO_XMAS2014_Prize_BonestormSanta_LG" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem7__" largeSizeIcon="true" showInventoryPopup="true">
+				<Prize name="CHA_BonestormSanta_name" listIcon="BonestormSanta_menu" rewardIcon="ICO_XMAS2014_Prize_BonestormSanta_LG" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem7__" showInventoryPopup="true">
 					<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem7__" />
 					<Reward>
 						<Item type="character" name="BonestormSanta" />
 					</Reward>
 				</Prize>
-				<Prize name="BLD_NativityScene_name" listIcon="ICO_XMAS2014_Prize_NativityScene_MD" rewardIcon="ICO_XMAS2014_Prize_NativityScene_LG" showInventoryPopup="true" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem8__" largeSizeIcon="true">
+				<Prize name="BLD_NativityScene_name" listIcon="NativityScene_menu" rewardIcon="ICO_XMAS2014_Prize_NativityScene_LG" showInventoryPopup="true" useImmediately="false" rush_rate="__XMAS2014_GameConfig:Part1Prizes:RushRateItem8__">
 					<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem8__" />
 					<Reward>
 						<Item type="building" name="NativityScene" />
 					</Reward>
 				</Prize>
 			</PrizeList>
-			<PrizeList id="1" type="local">
-				<Attributes>
-					<Attribute name="messageText" value="UI_XMAS2014_PersonalPrizesAwardDesc_2" />
-					<Attribute name="backgroundRewardIcon" value="ICO_PRIZ_AWRD_XMAS14_MenuBaseImage" />
-					<Attribute name="guidePanelScript" value="XMAS2014_Scripts:LaunchGuidePanel" />
-					<Attribute name="getnowText" value="UI_WhackingDayPrizes_getnow" />
-					<Attribute name="rushTipText" value="UI_GetItNow" />
-					<Attribute name="statusTitleText" value="UI_statusTitleText_Pt2_PTONE" />
-					<Attribute>
-						<Requirements>
-							<Requirement type="time" start="XMASTwentyFourteenPtTwoStart" end="XMASTwentyFourteenPtTwoPrizeTrackEnd" />
-						</Requirements>
-						<Attribute name="infoText" value="UI_infoText_Pt2_PTONE_ActiveNotComplete" />
-					</Attribute>
-					<Attribute name="countdownText" value="UI_XMAS2014_Prizes_Pt2_countdown" />
-					<Attribute name="startDate" value="XMASTwentyFourteenPtOneEnd" />
-					<Attribute name="endDate" value="XMASTwentyFourteenPtTwoPrizeTrackEnd" />
-					<Attribute name="prizeTrackInFutureText" value="UI_prizeTrackInFutureText_PTONE" />
-					<Attribute name="prizeTrackActiveAndCompleteText" value="UI_prizeTrackActiveAndCompleteText_PTONE" />
-					<Attribute name="prizeTrackExpiredAndCompleteText" value="UI_prizeTrackExpiredAndCompleteText_PTONE" />
-					<Attribute name="prizeTrackExpiredAndIncompleteText" value="UI_GetItNow" />
-					<Attribute name="rewardTipText" value="temp_empty" />
-					<Attribute name="progressBarCurrencyIcon" value="ICO_XMAS2014_ElfBells_LG.rgb" />
-					<Attribute name="topLeftDonutDisplayIcon" value="ICO_GENR_DONUT_XS" />
-					<Attribute name="atlasedLockIcon" value="ICO_GENR_LOCK" />
-					<Attribute name="tab1CurrencyText" value="UI_tab1CurrencyText" />
-					<Attribute name="tab2CurrencyText" value="UI_tab2CurrencyText" />
-					<Attribute name="prizeBaseIcon" value="BSE_PrizeBase_NoLine_01.rgb" />
-					<Attribute name="prizeCircleIcon" value="ICO_THOH2014_LPrizeCircle.rgb" />
-					<Attribute name="progressBarFillColor" value="0091f6FF" />
-					<Attribute name="tabDividerColor" value="8fcffbFF" />
-					<Attribute name="prizeTrackSelectedTabColour" value="8fcffbFF" />
-					<Attribute name="prizeTrackNonSelectedTabColour" value="2d5571FF" />
-					<Attribute name="prizeTrackSelectedInsideTabColour" value="0091f6FF" />
-					<Attribute name="prizeTrackNonSelectedInsideTabColour" value="145b8dFF" />
-					<Attribute name="prizeBaseColor" value="FFFFFF33" />
-					<Attribute name="largePrizeBaseColour" value="0" />
-					<Attribute name="attainedPrizeBaseColour" value="014a7c9B" />
-					<Attribute name="timeStringTextColour" value="8fcffbFF" />
-					<Attribute name="timeTimeTextColour" value="8fcffbFF" />
-					<Attribute name="showCurrentPrizeCircleRing" value="true" />
-					<Attribute name="showAttainedPrizeCircleRing" value="false" />
-					<Attribute name="attainedPrizeCircleRingColour" value="f6ae00FF" />
-					<Attribute name="currentPrizeCircleRingColor" value="0091f6FF" />
-					<Attribute name="greyOutFuturePrizes" value="true" />
-					<Attribute name="greyOutCurrentUnachievedPrizes" value="false" />
-					<Attribute name="hidePrizeTextForFuturePrizes" value="true" />
-					<Attribute name="hidePrizeTextForCurrentUnachievedPrizes" value="false" />
-					<Attribute name="showPrizeTextForCurrentPrizeWorkingOn" value="true" />
-					<Attribute name="hidePrizeTextForExpiredUnachievedPrizes" value="false" />
-					<Attribute name="hideLockIconForLargePrize" value="false" />
-					<Attribute name="hideLockIconForNormalPrize" value="false" />
-					<Attribute name="hideLockIconForCurrentPrize" value="true" />
-					<Attribute name="hideLockIconForFuturePrize" value="false" />
-					<Attribute name="displayCheckForObtainedPrizes" value="true" />
-					<Attribute name="titleFontSize" value="eFont_NormalBold" />
-					<Attribute name="timerTextFontSize" value="eFont_XS" />
-					<Attribute name="timerCounterTextFontSize" value="eFont_XSBold" />
-					<Attribute name="getItNowTextFontSize" value="eFont_SmallBold" />
-					<Attribute name="topInfoFontSize" value="eFont_XS" />
-					<Attribute name="buyAmountFontSize" value="eFont_NormalBold" />
-					<Attribute name="prizeProgressCountFontSize" value="eFont_NormalBold" />
-					<Attribute name="completedInfoTextFontSize" value="eFont_XS" />
-					<Attribute name="donutAmtTopLeftFontSize" value="eFont_NormalBold" />
-					<Attribute name="normalSizePrizeTextFontSize" value="eFont_XSBold" />
-					<Attribute name="largeSizePrizeTextFontSize" value="eFont_XSBold" />
-					<Attribute name="craftNowTextFontSize" value="eFont_Normal" />
-					<Attribute name="tabTextFontSize" value="eFont_NormalBold" />
-					<Attribute name="remainActiveAfterExpired" value="true" />
-					<Attribute name="prizelistJoined" value="true" />
-					<Attribute name="prizeBaseIconJoinedLeft" value="BSE_PrizeBase_LeftLine_01.rgb" />
-					<Attribute name="prizeBaseIconJoinedRight" value="BSE_PrizeBase_RightLine_01.rgb" />
-					<Attribute name="prizeBaseIconJoinedBoth" value="BSE_PrizeBase_RightLeftLine_01.rgb" />
-				</Attributes>
-				<Prize name="BLD_TheNorthPole_name" listIcon="ICO_XMAS2014_Prize_TheNorthPole_MD" rewardIcon="ICO_XMAS2014_Prize_TheNorthPole_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem1__" largeSizeIcon="true">
+			<PrizeList id="1" type="local" menuConfig="XMAS2014_PrizeTrackConfig:PrizeTrack1">
+				<Prize name="BLD_TheNorthPole_name" listIcon="TheNorthPole_menu" rewardIcon="ICO_XMAS2014_Prize_TheNorthPole_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem1__">
 					<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem1__" />
 					<Reward>
 						<Item type="building" name="TheNorthPole" />
 					</Reward>
 				</Prize>
-				<Prize name="BLD_ElfCannonControl_name" listIcon="ICO_XMAS2014_Prize_ElfCannonControl_MD" rewardIcon="ICO_XMAS2014_Prize_ElfCannonControl_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem2__" largeSizeIcon="true">
+				<Prize name="BLD_ElfCannonControl_name" listIcon="ElfCannonControl_menu" rewardIcon="ICO_XMAS2014_Prize_ElfCannonControl_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem2__">
 					<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem2__" />
 					<Reward>
 						<Item type="building" name="ElfCannonControl" />
 					</Reward>
 				</Prize>
-				<Prize name="UI_ElflectricSwatter_name" listIcon="ICO_XMAS2014_Prize_ElfTeleporter_MD" rewardIcon="ICO_XMAS2014_Prize_ElfTeleporter_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem3__" largeSizeIcon="true">
+				<Prize name="UI_ElflectricSwatter_name" listIcon="ICO_XMAS2014_Prize_ElfTeleporter_MD" rewardIcon="ICO_XMAS2014_Prize_ElfTeleporter_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem3__">
 					<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem3__" />
 					<Reward>
 						<Item type="setvariable" name="XMAS2014ToolStunner" value="true" />
 					</Reward>
 				</Prize>
-				<Prize name="BLD_SequelStop_name" listIcon="ICO_XMAS2014_Prize_SequelStop_MD" rewardIcon="ICO_XMAS2014_Prize_SequelStop_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem4__" largeSizeIcon="true">
+				<Prize name="BLD_SequelStop_name" listIcon="SequelStop_menu" rewardIcon="ICO_XMAS2014_Prize_SequelStop_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem4__">
 					<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem4__" />
 					<Reward>
 						<Item type="building" name="SequelStop" />
 					</Reward>
 				</Prize>
-				<Prize name="CHA_AnnualGiftMan_name" listIcon="ICO_XMAS2014_Prize_AnnualGiftMan_MD" rewardIcon="ICO_XMAS2014_Prize_AnnualGiftMan_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem5__" largeSizeIcon="true">
+				<Prize name="CHA_AnnualGiftMan_name" listIcon="AnnualGiftMan_menu" rewardIcon="ICO_XMAS2014_Prize_AnnualGiftMan_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem5__">
 					<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem5__" />
 					<Reward>
 						<Item type="character" name="AnnualGiftMan" />
 					</Reward>
 				</Prize>
-				<Prize name="CHA_LittleHelperRalph_name" listIcon="ICO_XMAS2014_Prize_LittleHelperRalph_MD" rewardIcon="ICO_XMAS2014_Prize_LittleHelperRalph_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem6__" largeSizeIcon="true">
+				<Prize name="CHA_LittleHelperRalph_name" listIcon="Ralph_LittleHelper_Menu" rewardIcon="ICO_XMAS2014_Prize_LittleHelperRalph_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem6__">
 					<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem6__" />
 					<Reward>
 						<Item type="consumable" name="LittleHelperRalph" />
 					</Reward>
 				</Prize>
-				<Prize name="BLD_SpruceCaboose_name" listIcon="ICO_XMAS2014_Prize_SpruceCaboose_MD" rewardIcon="ICO_XMAS2014_Prize_SpruceCaboose_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem7__" largeSizeIcon="true">
+				<Prize name="BLD_SpruceCaboose_name" listIcon="SpruceCaboose_menu" rewardIcon="ICO_XMAS2014_Prize_SpruceCaboose_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem7__">
 					<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem7__" />
 					<Reward>
 						<Item type="building" name="SpruceCaboose" />
 					</Reward>
 				</Prize>
-				<Prize name="BLD_TropicalIsland_name" listIcon="ICO_XMAS2014_Prize_TropicalIsland_MD" rewardIcon="ICO_XMAS2014_Prize_TropicalIsland_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem8__" largeSizeIcon="true">
+				<Prize name="BLD_TropicalIsland_name" listIcon="TropicalIsland_menu" rewardIcon="ICO_XMAS2014_Prize_TropicalIsland_LG" useImmediately="false" showInventoryPopup="true" rush_rate="__XMAS2014_GameConfig:Part2Prizes:RushRateItem8__">
 					<Requirement type="special currency" currency="ElfBerries" amount="__XMAS2014_GameConfig:Part2Prizes:RequireAmountItem8__" />
 					<Reward>
 						<Item type="building" name="TropicalIsland" />
@@ -313,6 +166,7 @@
 		</Jobs>
 		<Variable name="XMAS2014" value="true" />
 		<Variable name="PartOneElfCount" value="0" />
+		<Variable name="ElfToysMade" value="0" /><!-- Make Toys jobs collected from the elves (all four skin jobs); the Make Elves Make Toys quest objectives count it -->
 		<Variable name="LastElfSeed" value="0" />
 		<Notifications location="XMAS2014_Notifications:Notifications">
 			<Notification name="DailyComboExpirePN" />
@@ -431,6 +285,12 @@
 			<Building name="SmallIsland2">
 				<Cost money="10000" />
 			</Building>
+			<Building name="IceFence"><!-- wiki price -->
+				<Cost donuts="1" />
+			</Building>
+			<Building name="IcePalace"><!-- wiki price -->
+				<Cost donuts="120" />
+			</Building>
 			<Building name="Kwik-E-Mart">
 				<Job removeTaxJob="true" />
 			</Building>
@@ -452,6 +312,17 @@
 				<Cost donuts="100" />
 			</Character>
 		</Characters>
+		<Consumables override="true"><!-- outfit and building skin prices from the wiki -->
+			<Consumable name="MrPlow">
+				<Cost donuts="90" />
+			</Consumable>
+			<Consumable name="Decorated_FestiveMansionOfSolidGold">
+				<Cost donuts="10" />
+			</Consumable>
+			<Consumable name="Decorated_FrinksLab">
+				<Cost donuts="10" />
+			</Consumable>
+		</Consumables>
 	</SpecialEvent>
 	<SpecialEvent id="4192" name="NewYearsEve2014_Merchandising">
 		<OnEvent event="LandVisited" user="local" ignoreTypeCheck="true">

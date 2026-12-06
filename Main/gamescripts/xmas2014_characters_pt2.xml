@@ -1,4 +1,7 @@
 ﻿<Characters>
+	<MasterList>
+		<DataID id="44500" name="Xmas014_BadElf" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+	</MasterList>
 	<CharacterDefaults>
 		<NoNewTagIfNoHistory value="true" />
 	</CharacterDefaults>

@@ -350,38 +350,13 @@
 			<DataID id="41000" name="PuritanFlanders" />
 		</Package>
 		<Package name="XMAS2014_Skins" rangeFrom="44000" rangeTo="44199">
-			<DataID id="44003" name="PrinceMartin" />
-			<DataID id="44004" name="LittleHelperRalph" />
-			<DataID id="44005" name="StupidSexyFlanders" />
-			<DataID id="44010" name="SponsoredChurch" />
-			<DataID id="44011" name="Decorated_FestiveBurnsManor" onDeprecated="delete" />
-			<DataID id="44012" name="Decorated_FestiveCompound" onDeprecated="delete" />
-			<DataID id="44013" name="Decorated_FestiveWolfcastlesMansion" onDeprecated="delete" />
-			<DataID id="44014" name="Decorated_FestiveSanjaysHouse" onDeprecated="delete" />
-			<DataID id="44015" name="Decorated_FestiveMansionOfSolidGold" onDeprecated="delete" />
-			<DataID id="44016" name="Decorated_FestiveCrazyCatHouse" onDeprecated="delete" />
-			<DataID id="44017" name="Decorated_FestiveApusApartment" onDeprecated="delete" />
-			<DataID id="44018" name="Decorated_FestiveHouseboat" onDeprecated="delete" />
-			<DataID id="44019" name="Decorated_WiggumHome" onDeprecated="delete" />
-			<DataID id="44024" name="Decorated_LardLadsDonuts" />
+			<Include path="XMAS2014_Skins.xml:Skins:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Skins_Pt1" rangeFrom="44200" rangeTo="44599">
-			<DataID id="44200" name="GoodLittleElf01" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="44201" name="GoodLittleElf02" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="44202" name="GoodLittleElf03" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="44203" name="GoodLittleElf04" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="44204" name="DummyLittleElf01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="44205" name="DummyLittleElf02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="44206" name="DummyLittleElf03" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="44207" name="DummyLittleElf04" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+			<Include path="XMAS2014_Skins_Pt1.xml:Skins:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Skins_Pt2" rangeFrom="44600" rangeTo="44949">
-			<DataID id="44600" name="BadLittleElf01" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="44601" name="BadLittleElf02" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="44602" name="BadLittleElf03" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="44603" name="BadLittleElf04" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="44604" name="ElfCannon02" />
-			<DataID id="44605" name="ElfCannon03" />
+			<Include path="XMAS2014_Skins_Pt2.xml:Skins:MasterList" />
 		</Package>
 		<Package name="MoneyMountain_Skins" rangeFrom="44950" rangeTo="44999">
 			<DataID id="44950" name="MontyMoneybags" />

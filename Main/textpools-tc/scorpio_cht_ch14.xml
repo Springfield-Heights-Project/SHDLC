@@ -457,6 +457,15 @@
     <item suffix="blackfriday2021_title">2021 黑色星期五</item>
     <item suffix="blackfriday2022_title">2022 黑色星期五</item>
     <item suffix="blackfriday2023_title">2023 黑色星期五</item>
+    <item suffix="blackfriday2026_boxesavailable_body">黑色星期五神秘盒現已在商店上架！即日起至 12 月 31 日止，每 1 枚黃金代幣即可兌換 1 個神秘盒。</item>
+    <item suffix="blackfriday2026_boxesavailable_title">黑色星期五神秘盒現正推出！</item>
+    <item suffix="blackfriday2026_boxeslocked">11月27日解鎖！</item>
+    <item suffix="blackfriday2026_boxespreview_body">立即在商店搶先瀏覽神秘盒，並於 11 月 27 日起使用黃金代幣兌換！</item>
+    <item suffix="blackfriday2026_boxespreview_title">黑色星期五神秘盒</item>
+    <item suffix="blackfriday2026_eventunlocked_body">每天完成最多 5 項專屬每日任務即可賺取黃金代幣，越後面的獎勵越豐厚！任務於每日午夜重置。</item>
+    <item suffix="blackfriday2026_eventunlocked_title">黑色星期五活動已解鎖！</item>
+    <item suffix="blackfriday2026_storeinfo">完成每日任務賺取黃金代幣，並用來兌換神秘盒！</item>
+    <item suffix="blackfriday2026_storetitle">2026 黑色星期五</item>
     <item suffix="blackfriday_shortcutinfo">黑色星期五促銷！</item>
     <item suffix="blackfridaydealin">黑色星期五優惠時間還剩：</item>
     <item suffix="blackhistory_24hourexpiry_text">《黑人歷史》即將在 {1}:{2} 後結束！加緊腳步！您還有時間完成！</item>
@@ -1577,11 +1586,13 @@
     <item suffix="feb2014_wheel_youwon">已存入庫存的物品：</item>
     <item suffix="feds_floatingtext">再見了，被召喚出來的 {0} 聯邦調查局探員</item>
     <item suffix="fedsbutton_systemmessage">使用「聯邦調查局探員」按鈕，以在你朋友的小鎮召喚聯邦調查局探員！聯邦調查局探員可贏得額外貨幣！</item>
+    <item suffix="fedsbutton_tip">使用「聯邦調查局探員」按鈕，以在你朋友的小鎮召喚聯邦調查局探員！</item>
     <item suffix="fedscleared_systemmessage">所有聯邦調查局已被趕走了，你的城市已經安全。就現在而言…</item>
     <item suffix="fedsfull_body">這個鎮目前充斥著聯邦調查局探員聯邦調查局探員！稍後再回來，或在別人的鎮召喚聯邦調查局探員。</item>
     <item suffix="fedsfull_title">太多聯邦調查局探員！</item>
     <item suffix="fedsintown_systemmessage">一名朋友已派聯邦調查局探員調查你的春田市！輕觸他們以移除！</item>
     <item suffix="fedsinvestigating_systemmessage">聯邦調查局探員正在調查非法入境一事。</item>
+    <item suffix="fedsinvestigating_label">剩餘探員：</item>
     <item suffix="fedsredirect_systemmessage">最好將他們導向其他人的城鎮。</item>
     <item suffix="fertilizer_plural">肥料</item>
     <item suffix="fertilizer_singular">肥料</item>
@@ -5534,8 +5545,8 @@
     <item suffix="stateofdespair_title">絕望之州</item>
     <item suffix="statues">雕像</item>
     <item suffix="statustitletext_name">攻擊</item>
-    <item suffix="statustitletext_pt2_ptone">2014 年冬季第二波獎品</item>
-    <item suffix="statustitletext_ptone">2014 年冬季第一波獎品</item>
+    <item suffix="statustitletext_pt2_ptone">2026 年冬季第二波獎品</item>
+    <item suffix="statustitletext_ptone">2026 年冬季第一波獎品</item>
     <item suffix="steaster_promopanel_gilbubble">這位愛爾蘭猛男全心全意只為統一運動而「戰」。這哪會有問題呢？</item>
     <item suffix="stonecutters_friendaction">監視攝影機</item>
     <item suffix="stonecutters_friendtip">輕觸建築物以偷窺好友並獲得徽章！</item>
@@ -8274,7 +8285,7 @@
     <item suffix="xmas2014_prizes_pt2_countdown">在還有機會的時候快拿一些吧！離結束還有 </item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">從您的好友那兒收集鈴鐺！</item>
     <item suffix="xmas2014_spawnselves">生成精靈</item>
-    <item suffix="xmas2014_title">2014 年冬季</item>
+    <item suffix="xmas2014_title">2026 年冬季</item>
     <item suffix="xmas2014calender_datelocked">明天再來看看吧</item>
     <item suffix="xmas2014calender_dec03">解鎖 12 月 3 日</item>
     <item suffix="xmas2014calender_dec04">解鎖 12 月 4 日</item>
@@ -8297,13 +8308,13 @@
     <item suffix="xmas2014guidepanel2_panelone">點一下派對精靈以用瓶子捕捉他們，然後用大砲將他們「驅逐出境」！</item>
     <item suffix="xmas2014guidepanel2_panelthree">累積精靈鈴鐺，以贏取很棒的獎品！</item>
     <item suffix="xmas2014guidepanel2_paneltwo">收集嵌齒輪升級你的大砲，提供更強大的發射威力！</item>
-    <item suffix="xmas2014guidepanel2_tip">活動將於 2014 年 1 月 14 日結束。你可以在時間內收集足夠精靈鈴鐺嗎？</item>
-    <item suffix="xmas2014guidepanel2_title">2014 年冬季第 2 章指南</item>
+    <item suffix="xmas2014guidepanel2_tip">活動將於 2027 年 1 月 18 日結束。你可以在時間內收集足夠精靈鈴鐺嗎？</item>
+    <item suffix="xmas2014guidepanel2_title">2026 年冬季第 2 章指南</item>
     <item suffix="xmas2014guidepanel_panelone">在玩具工作坊為聖誕老人製作禮物。</item>
     <item suffix="xmas2014guidepanel_panelthree">幫助聖誕老人給孩子們一拖拉庫他們到新年就會玩膩的玩具，並贏得超讚的獎品。</item>
     <item suffix="xmas2014guidepanel_paneltwo">完成聖誕老人清單上的任務以獲得獎勵及更多禮物。</item>
-    <item suffix="xmas2014guidepanel_tip">第一波將於 2014 年 12 月 24 日結束，你能在時間限定內製作出所有禮物嗎？</item>
-    <item suffix="xmas2014guidepanel_title">2014 年冬季第二波指南</item>
+    <item suffix="xmas2014guidepanel_tip">第一波將於 2026 年 12 月 24 日結束，你能在時間限定內製作出所有禮物嗎？</item>
+    <item suffix="xmas2014guidepanel_title">2026 年冬季第一波指南</item>
     <item suffix="xmas2014prestige_pt1_footer">每收集 2000 個禮物，即可獲得免費甜甜圈！</item>
     <item suffix="xmas2014prestige_pt1_title">聖誕節！</item>
     <item suffix="xmas2014prestige_pt1_topstart">輕觸找出一、二，或三個甜甜圈！</item>
@@ -8855,14 +8866,5 @@
     <item suffix="zombiecurrency_singular">人腦</item>
     <item suffix="zombies">殭屍</item>
     <item suffix="zombiesandwich_excitingtext">獎品是 325 點 MAG 點數</item>
-    <item suffix="blackfriday2026_eventunlocked_title">黑色星期五活動已解鎖！</item>
-    <item suffix="blackfriday2026_eventunlocked_body">每天完成最多 5 項專屬每日任務即可賺取黃金代幣，越後面的獎勵越豐厚！任務於每日午夜重置。</item>
-    <item suffix="blackfriday2026_boxespreview_title">黑色星期五神秘盒</item>
-    <item suffix="blackfriday2026_boxespreview_body">立即在商店搶先瀏覽神秘盒，並於 11 月 27 日起使用黃金代幣兌換！</item>
-    <item suffix="blackfriday2026_storetitle">2026 黑色星期五</item>
-    <item suffix="blackfriday2026_storeinfo">完成每日任務賺取黃金代幣，並用來兌換神秘盒！</item>
-    <item suffix="blackfriday2026_boxesavailable_title">黑色星期五神秘盒現正推出！</item>
-    <item suffix="blackfriday2026_boxesavailable_body">黑色星期五神秘盒現已在商店上架！即日起至 12 月 31 日止，每 1 枚黃金代幣即可兌換 1 個神秘盒。</item>
-    <item suffix="blackfriday2026_boxeslocked">11月27日解鎖！</item>
   </group>
 </sbtp>

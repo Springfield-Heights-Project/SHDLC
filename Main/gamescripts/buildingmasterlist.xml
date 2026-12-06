@@ -1209,39 +1209,13 @@
 			<DataID id="41100" name="Truckasaurus" />
 		</Package>
 		<Package name="XMAS2014_Buildings" rangeFrom="42000" rangeTo="42099">
-			<DataID id="42000" name="ToyWorkshop" />
-			<DataID id="42003" name="SequelStop" />
-			<DataID id="42004" name="IcePalace" />
+			<Include path="XMAS2014_Buildings.xml:Buildings:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Buildings_Pt2" rangeFrom="42200" rangeTo="42499">
-			<DataID id="42200" name="ElfCannon" startDate="XMASTwentyFourteenPtTwoStart" />
-			<DataID id="42201" name="ElfCannonControl" startDate="XMASTwentyFourteenPtTwoStart" />
+			<Include path="XMAS2014_Buildings_Pt2.xml:Buildings:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Decorations" rangeFrom="42500" rangeTo="42599">
-			<DataID id="42500" name="KingWintersCave" />
-			<DataID id="42501" name="FestiveLightPlunger" />
-			<DataID id="42502" name="TheNorthPole" />
-			<DataID id="42503" name="ChristmasFloat" />
-			<DataID id="42504" name="DuffBeerTree" />
-			<DataID id="42505" name="FirstEverChristmasTree" />
-			<DataID id="42506" name="NativityScene" />
-			<DataID id="42507" name="SpruceCaboose" />
-			<DataID id="42508" name="DestroyedHolidayWheel" />
-			<DataID id="42509" name="FeverCabin" />
-			<DataID id="42510" name="HomerFeverSnowman" />
-			<DataID id="42511" name="BurnsFeverSnowman" />
-			<DataID id="42512" name="SkiLift" />
-			<DataID id="42513" name="IceFence" />
-			<DataID id="42514" name="TropicalIsland" />
-			<DataID id="42516" name="ElfToyWorkshopBell" />
-			<DataID id="42517" name="ElfPortal" />
-			<DataID id="42525" name="SmallIsland1" />
-			<DataID id="42526" name="SmallIsland2" />
-			<DataID id="42527" name="SmallIsland3" />
-			<DataID id="42528" name="SmallIsland1_Top" />
-			<DataID id="42529" name="SmallIsland2_Top" />
-			<DataID id="42530" name="SmallIsland3_Top" />
-			<DataID id="42531" name="TropicalIsland_Top" />
+			<Include path="XMAS2014_Decorations.xml:Buildings:MasterList" />
 		</Package>
 		<Package name="Janey_Buildings" rangeFrom="54000" rangeTo="54249">
 			<DataID id="54000" name="GoldNavy" />

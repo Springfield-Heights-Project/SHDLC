@@ -487,49 +487,13 @@
 			<DataID id="45035" name="OpenBlackFridayCategory_CON" onDeprecated="delete" endDate="CMStartDate" />
 		</Package>
 		<Package name="XMAS2014_Consumables" rangeFrom="46000" rangeTo="46199">
-			<DataID id="46000" name="PrinceMartin" onDeprecated="delete" />
-			<DataID id="46001" name="LittleHelperRalph" onDeprecated="delete" />
-			<DataID id="46002" name="StupidSexyFlanders" onDeprecated="delete" />
-			<DataID id="46004" name="SponsoredChurch" onDeprecated="delete" />
-			<DataID id="46005" name="Decorated_FestiveBurnsManor" onDeprecated="delete" />
-			<DataID id="46006" name="Decorated_FestiveCompound" onDeprecated="delete" />
-			<DataID id="46007" name="Decorated_FestiveWolfcastlesMansion" onDeprecated="delete" />
-			<DataID id="46008" name="Decorated_FestiveSanjaysHouse" onDeprecated="delete" />
-			<DataID id="46009" name="Decorated_FestiveMansionOfSolidGold" onDeprecated="delete" />
-			<DataID id="46010" name="Decorated_FestiveCrazyCatHouse" onDeprecated="delete" />
-			<DataID id="46011" name="Decorated_FestiveApusApartment" onDeprecated="delete" />
-			<DataID id="46012" name="Decorated_FestiveHouseboat" onDeprecated="delete" />
-			<DataID id="46013" name="Decorated_WiggumHome" onDeprecated="delete" />
-			<DataID id="46014" name="Decorated_LardLadsDonuts" onDeprecated="delete" />
-			<DataID id="46015" name="SponsoredChurchPan" onDeprecated="delete" />
+			<Include path="XMAS2014_Consumables.xml:Consumables:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Consumables_Pt1" rangeFrom="46200" rangeTo="46699">
-			<DataID id="46200" name="Presents_FIVE" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="46201" name="Presents_TEN" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="46202" name="Presents_TWENTYFIVE" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="46203" name="Presents_FIFTY" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="46204" name="CON_Elf" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="46205" name="XMAS2014Prestige_Pt1" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="46206" name="XMAS2014Pt1DailyBonus1" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="46207" name="XMAS2014Pt1DailyBonus2" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="46208" name="XMAS2014Pt1DailyBonus3" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="46209" name="XMAS2014Pt1DailyBonus4" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+			<Include path="XMAS2014_Consumables_Pt1.xml:Consumables:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Consumables_Pt2" rangeFrom="46700" rangeTo="46949">
-			<DataID id="46701" name="GunPowder_ONE" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46702" name="GunPowder_TEN" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46703" name="GunPowder_FIFTY" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46704" name="GunPowder_HUNDRED" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46705" name="ElfBerries_FIVE" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46706" name="ElfBerries_TEN" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46707" name="ElfBerries_TWENTYFIVE" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46708" name="ElfBerries_FIFTY" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46709" name="XMAS2014Prestige_Pt2" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46710" name="XMAS2014Pt2DailyBonus1" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46711" name="XMAS2014Pt2DailyBonus2" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46712" name="XMAS2014Pt2DailyBonus3" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46713" name="XMAS2014Pt2DailyBonus4" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="46714" name="XMAS2014Pt2DailyBonus5" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
+			<Include path="XMAS2014_Consumables_Pt2.xml:Consumables:MasterList" />
 		</Package>
 		<Package name="MoneyMountain_Consumables" rangeFrom="46950" rangeTo="46999">
 			<DataID id="46950" name="MontyMoneybags" onDeprecated="delete" />

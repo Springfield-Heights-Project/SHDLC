@@ -13,7 +13,7 @@
 					<AttributeSet name="line1">
 						<Attribute name="text" value="UI_CannonStats_ElvesPerShot" localise="true" parameters="messageParams">
 							<AttributeSet name="messageParams">
-								<Attribute name="0" formula="System::evaluate('Selector::CanonFireAmount')" />
+								<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonFireAmount')" />
 							</AttributeSet>
 						</Attribute>
 						<Attribute name="font" value="eFont_Small" />
@@ -22,7 +22,7 @@
 					<AttributeSet name="line2">
 						<Attribute name="text" value="UI_CannonStats_BellsPerElf" localise="true" parameters="messageParams">
 							<AttributeSet name="messageParams">
-								<Attribute name="0" formula="System::evaluate('Selector::CanonBerriesPerLevel')" />
+								<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonBerriesPerLevel')" />
 							</AttributeSet>
 						</Attribute>
 						<Attribute name="font" value="eFont_Small" />
@@ -31,8 +31,8 @@
 					<AttributeSet name="line3">
 						<Attribute name="text" value="UI_CannonStats_Cooldown" localise="true" parameters="messageParams">
 							<AttributeSet name="messageParams">
-								<Attribute name="0" formula="System::evaluate('Selector::CanonHoursToFirePerLevel')" />
-								<Attribute name="1" formula="System::evaluate('Selector::CanonMinutesToFirePerLevel')" />
+								<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonHoursToFirePerLevel')" />
+								<Attribute name="1" formula="System::evaluate('Selector::XMAS2014_CanonMinutesToFirePerLevel')" />
 							</AttributeSet>
 						</Attribute>
 						<Attribute name="font" value="eFont_Small" />

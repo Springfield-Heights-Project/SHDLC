@@ -1280,6 +1280,20 @@
     <item suffix="beveryconfusedintothesimpsonsverse_name">Bliv meget forvirret</item>
     <item suffix="bewaytoointoblazingguy_name">Vær alt for oppe at køre over Blazing Guy</item>
     <item suffix="beyoungandcool_name">Vær ung og cool</item>
+    <item suffix="bf2026_absorbconceptofblackfriday_name">Fordøj konceptet Black Friday</item>
+    <item suffix="bf2026_biteatoken_name">Bid i en polet for at tjekke, om den er af chokolade</item>
+    <item suffix="bf2026_blamethecitizens_name">Giv borgerne skylden</item>
+    <item suffix="bf2026_campoutfordeals_name">Camper efter Black Friday-tilbud</item>
+    <item suffix="bf2026_depositblackfridaymoney_name">Indsæt Black Friday-penge på Burns' konto</item>
+    <item suffix="bf2026_explainbasiceconomics_name">Forsøg at forklare grundlæggende økonomi</item>
+    <item suffix="bf2026_honkthehornfuriously_name">Dyt rasende i hornet</item>
+    <item suffix="bf2026_negotiatewithspringfielders_name">Forhandl med Springfields indbyggere</item>
+    <item suffix="bf2026_pitchgoldentokens_name">Sælg ideen om Guldpoletter</item>
+    <item suffix="bf2026_preparetoriot_name">Gør klar til optøjer</item>
+    <item suffix="bf2026_printmoreworthlesstokens_name">Tryk flere værdiløse poletter</item>
+    <item suffix="bf2026_secretlybribequimby_name">Bestik Borgmester Quimby i hemmelighed</item>
+    <item suffix="bf2026_takenotesonretailpsychology_name">Tag noter om detailhandelspsykologi</item>
+    <item suffix="bf2026_tradecashfortokens_name">Byt kontanter til poletter</item>
     <item suffix="bickerwithbart_cirque_name">Skændes med Bart</item>
     <item suffix="bickerwithlisa_cirque_name">Skændes med Lisa</item>
     <item suffix="bicyclekick_name">Lav cykelspark</item>
@@ -17001,19 +17015,5 @@
     <item suffix="zenout_name">Gå i zen</item>
     <item suffix="zipzapandzataxjob_name">Ødelægger møntreturknapper</item>
     <item suffix="zumbahertailoff_name">Zumba røven ud af bukserne</item>
-    <item suffix="bf2026_negotiatewithspringfielders_name">Forhandl med Springfields indbyggere</item>
-    <item suffix="bf2026_honkthehornfuriously_name">Dyt rasende i hornet</item>
-    <item suffix="bf2026_campoutfordeals_name">Camper efter Black Friday-tilbud</item>
-    <item suffix="bf2026_absorbconceptofblackfriday_name">Fordøj konceptet Black Friday</item>
-    <item suffix="bf2026_takenotesonretailpsychology_name">Tag noter om detailhandelspsykologi</item>
-    <item suffix="bf2026_blamethecitizens_name">Giv borgerne skylden</item>
-    <item suffix="bf2026_pitchgoldentokens_name">Sælg ideen om Guldpoletter</item>
-    <item suffix="bf2026_tradecashfortokens_name">Byt kontanter til poletter</item>
-    <item suffix="bf2026_explainbasiceconomics_name">Forsøg at forklare grundlæggende økonomi</item>
-    <item suffix="bf2026_printmoreworthlesstokens_name">Tryk flere værdiløse poletter</item>
-    <item suffix="bf2026_biteatoken_name">Bid i en polet for at tjekke, om den er af chokolade</item>
-    <item suffix="bf2026_preparetoriot_name">Gør klar til optøjer</item>
-    <item suffix="bf2026_secretlybribequimby_name">Bestik Borgmester Quimby i hemmelighed</item>
-    <item suffix="bf2026_depositblackfridaymoney_name">Indsæt Black Friday-penge på Burns' konto</item>
   </group>
 </sbtp>

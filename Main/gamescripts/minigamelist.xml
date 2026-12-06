@@ -29,7 +29,7 @@
 			<Include path="FEB2014_Minigames.xml:Minigames:Masterlist" />
 		</Package>
 		<Package name="XMAS2014_Minigames" rangeFrom="520" rangeTo="530">
-			<DataID id="520" name="ElfCannonLaunch" status="deprecated" onDeprecated="delete" />
+			<Include path="XMAS2014_Minigames.xml:Minigames:Masterlist" />
 		</Package>
 		<Package name="Maggie_Minigames" rangeFrom="135000" rangeTo="135999">
 			<Include path="Maggie_Minigames.xml:Minigames:Masterlist" />

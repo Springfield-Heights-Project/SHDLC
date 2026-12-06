@@ -1,4 +1,74 @@
 ﻿<Jobs>
+	<MasterList>
+		<DataID id="45302" name="CheckOutTheToyWorkshop" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45303" name="TakeInventory" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45304" name="TryToConvertElvesToTheChurch" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45314" name="StareAtElves" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45315" name="EatAnElfBerryKrustyBurger" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45316" name="TradePresents" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45317" name="DrinkAnElfBerrySquishee" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45318" name="PetAnElf" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45319" name="BingeOnCandyCanes" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45320" name="ResearchElves" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45321" name="HaveAToyParty" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45322" name="RideTheToyConveyorBelt" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45323" name="GuzzleElfBerryJuiceInTheCanteen" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45325" name="StockUpOnCandy" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45326" name="ComplainAboutImmigrantLodgingsBeingInsalubrious" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45327" name="HarassElves" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45328" name="SlackOff" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45329" name="LobbyAgainstChildLabour" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45331" name="PrayForFasterToyManufacturing" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45333" name="HaveAFestiveSingSongWithTheElves" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45335" name="PullToysApartWithHisBareHands" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45336" name="LearnElvish" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45337" name="PrepareIllegalImmigrantLodgings" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45339" name="PlayWithTheToyHeStole" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45340" name="GetALaughyMealToyXMAS" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45341" name="FurnishHisShackWithToys" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45342" name="HoardToysInTheBasement" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45343" name="SweepTheToyWorkshopsFloor" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45344" name="ComplainAboutElves" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45345" name="CelebrateTheWinterSolstice" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45346" name="ComplainToHisParents" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45347" name="FeedTheOctupletsElfBerryJuice" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45348" name="StockSantasSleigh" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45349" name="SquishHappyLittleElvesOnHisMyPad" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45351" name="PayEmployeesInCandyCanes" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45356" name="RegretHisSelfishness" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45357" name="EatASanterrificLunch" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45358" name="GetBossedAroundByElves" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45359" name="GoOnStrikeXMAS" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45360" name="CompileListsOfNaughtyAndNiceKids" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45361" name="CallHomelandSecurity" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45362" name="GetDrunkAMoes" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45363" name="DressAsSanta" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45364" name="TryToFlyTheSleigh" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45365" name="DeliverPresentsSanta" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45366" name="GetBossedAroundByElvesPlant" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45367" name="ComplainAboutElvesWorkshop" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45400" name="TakingDeliveryOfPresents" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45401" name="SearchingForPresents" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45500" name="MakeToysXmas2014" onDeprecated="delete" />
+		<DataID id="45516" name="MakeToysXmas2014_Elf02" onDeprecated="delete" />
+		<DataID id="45517" name="MakeToysXmas2014_Elf03" onDeprecated="delete" />
+		<DataID id="45518" name="MakeToysXmas2014_Elf04" onDeprecated="delete" />
+		<DataID id="45501" name="MakeToothpasteSqueezers" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45502" name="MakeRadioControlledDrones" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45503" name="MakeVirtualRealityHelmets" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45504" name="MakePiggyBanks" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45505" name="MakeMusicalInstruments" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45506" name="MakeSlippers" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45507" name="MakeMyFirstBongGiftSets" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45508" name="MakeDrinkingBoardGames" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45509" name="MakeExecutiveStressToys" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45510" name="MakeCheeryChristmasSweaters" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45511" name="MakeDolls" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45512" name="MakeMiniWheelbarrows" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45513" name="MakeHoverBoards" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45514" name="MakeTrainSets" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45515" name="MakeKaraokeSystems" endDate="XMASTwentyFourteenPtOneEnd" />
+	</MasterList>
 	<JobDefaults>
 		<Subland value="Springfield" />
 	</JobDefaults>
@@ -187,12 +257,77 @@
 		<Character name="Lovejoy" good="true" skin="" />
 		<Character name="Marge" good="true" skin="" />
 	</Job>
-	<Job id="45500" name="MakeToys" time="__XMAS2014_GameConfig:PresentsGeneratingJobs:Elf_MakeToys_JobDuration__" timeFormula="-System::evaluate('Selector::JobTimeBonus')" showJobCensus="true">
-		<Requirement type="variable" variable="XMAS2014_Pt1" />
-		<Character name="Xmas014_Elf" showInMenu="false" good="true" skin="*" />
-		<Location name="ToyWorkshop" jobDoneIndicatorOverCharacter="true" />
-		<CompleteIcon file="Indicator_XMAS2014_Present" />
-		<CollapseableJob text="UI_RushAllElves_text" rush_tooltip="UI_RushAllElves_rush_tooltip" complete_tooltip="UI_RushAllElves_complete_tooltip" expand_icon="ICO_GENR_ExpandJob_01" collapse_icon="ICO_GENR_ExpandJob_02" icon="ICO_XMAS2014_Elves" />
+	<Job id="45500" name="MakeToysXmas2014" textpoolName="JOB_MakeToys_name" time="__XMAS2014_GameConfig:PresentsGeneratingJobs:Elf_MakeToys_JobDuration__" animated="true" OnJobCompleteScript="XMAS2014_Scripts_Pt1:ElfMakeToysCollected"><!-- no showJobCensus/Location: with the ToyWorkshop location the job lists per elf in the workshop but can no longer start ("Requires: Toy Workshop") -->
+		<Requirements><!-- wrapped: a bare <Requirement> under <Job> locked the job with an empty "Requires:" (AutomaticJob ignored it) -->
+			<Requirement type="variable" variable="XMAS2014_Pt1" />
+		</Requirements>
+		<Character name="Xmas014_Elf" skin="GoodLittleElf01" showInMenu="true" good="true" /><!-- one job per elf skin (this one and MakeToysXmas2014_Elf02-04): a job only starts for the exact skin of its first entry for a character; skin="*" or a pattern stayed locked with an empty "Requires:" -->
+		<!-- animated job like Bart's SkateboardTricks: the elf flies around town (the old Elf2014noIdle moves) while making toys -->
+		<MoveGroup><!-- Generic Front_Walk/Back_Walk go through each skin's AnimationRemap; HappyLittleElf01_* made every elf look like skin 01 while working -->
+			<MovePick x="-1" y="1" speed="1.0">
+				<Animation name="Front_Walk" />
+			</MovePick>
+			<MovePick x="1" y="-1" speed="1.0">
+				<Animation name="Back_Walk" />
+			</MovePick>
+		</MoveGroup>
+		<MovementBehavior mode="RandomRelaxed" startState="AtLocation" orbitBuildingName="ToyWorkshop" orbitMaxDistance="24" useJobController="true" /><!-- the elves fly around the Toy Workshop (orbit as the StadiumEntrance and OutlandsSimpsonsHouse jobs do). RandomRelaxed to compare with RandomRush (no rests); RandomSpeed (25-35, 45-55, 95-105) and MovePick speed do not change their speed: the elf's WalkSpeed does -->
+		<CompleteIcon file="Indicator_XMAS2014_Present.rgb" /><!-- needs the .rgb extension, or the done icon does not show over the elves -->
+		<!--CollapseableJob text="UI_RushAllElves_text" rush_tooltip="UI_RushAllElves_rush_tooltip" complete_tooltip="UI_RushAllElves_complete_tooltip" expand_icon="ICO_GENR_ExpandJob_01" collapse_icon="ICO_GENR_ExpandJob_02" icon="ICO_XMAS2014_Elves" /--><!-- crashes the game (SIGSEGV) as soon as the town loads -->
+		<Reward Presents="__XMAS2014_GameConfig:PresentsGeneratingJobs:Elf_MakeToys_PresentsPayout__" xp="45" />
+		<SuppressNotifications value="true" />
+	</Job>
+	<Job id="45516" name="MakeToysXmas2014_Elf02" textpoolName="JOB_MakeToys_name" time="__XMAS2014_GameConfig:PresentsGeneratingJobs:Elf_MakeToys_JobDuration__" animated="true" OnJobCompleteScript="XMAS2014_Scripts_Pt1:ElfMakeToysCollected">
+		<Requirements>
+			<Requirement type="variable" variable="XMAS2014_Pt1" />
+		</Requirements>
+		<Character name="Xmas014_Elf" skin="GoodLittleElf02" showInMenu="true" good="true" />
+		<MoveGroup>
+			<MovePick x="-1" y="1" speed="1.0">
+				<Animation name="Front_Walk" />
+			</MovePick>
+			<MovePick x="1" y="-1" speed="1.0">
+				<Animation name="Back_Walk" />
+			</MovePick>
+		</MoveGroup>
+		<MovementBehavior mode="RandomRelaxed" startState="AtLocation" orbitBuildingName="ToyWorkshop" orbitMaxDistance="24" useJobController="true" />
+		<CompleteIcon file="Indicator_XMAS2014_Present.rgb" />
+		<Reward Presents="__XMAS2014_GameConfig:PresentsGeneratingJobs:Elf_MakeToys_PresentsPayout__" xp="45" />
+		<SuppressNotifications value="true" />
+	</Job>
+	<Job id="45517" name="MakeToysXmas2014_Elf03" textpoolName="JOB_MakeToys_name" time="__XMAS2014_GameConfig:PresentsGeneratingJobs:Elf_MakeToys_JobDuration__" animated="true" OnJobCompleteScript="XMAS2014_Scripts_Pt1:ElfMakeToysCollected">
+		<Requirements>
+			<Requirement type="variable" variable="XMAS2014_Pt1" />
+		</Requirements>
+		<Character name="Xmas014_Elf" skin="GoodLittleElf03" showInMenu="true" good="true" />
+		<MoveGroup>
+			<MovePick x="-1" y="1" speed="1.0">
+				<Animation name="Front_Walk" />
+			</MovePick>
+			<MovePick x="1" y="-1" speed="1.0">
+				<Animation name="Back_Walk" />
+			</MovePick>
+		</MoveGroup>
+		<MovementBehavior mode="RandomRelaxed" startState="AtLocation" orbitBuildingName="ToyWorkshop" orbitMaxDistance="24" useJobController="true" />
+		<CompleteIcon file="Indicator_XMAS2014_Present.rgb" />
+		<Reward Presents="__XMAS2014_GameConfig:PresentsGeneratingJobs:Elf_MakeToys_PresentsPayout__" xp="45" />
+		<SuppressNotifications value="true" />
+	</Job>
+	<Job id="45518" name="MakeToysXmas2014_Elf04" textpoolName="JOB_MakeToys_name" time="__XMAS2014_GameConfig:PresentsGeneratingJobs:Elf_MakeToys_JobDuration__" animated="true" OnJobCompleteScript="XMAS2014_Scripts_Pt1:ElfMakeToysCollected">
+		<Requirements>
+			<Requirement type="variable" variable="XMAS2014_Pt1" />
+		</Requirements>
+		<Character name="Xmas014_Elf" skin="GoodLittleElf04" showInMenu="true" good="true" />
+		<MoveGroup>
+			<MovePick x="-1" y="1" speed="1.0">
+				<Animation name="Front_Walk" />
+			</MovePick>
+			<MovePick x="1" y="-1" speed="1.0">
+				<Animation name="Back_Walk" />
+			</MovePick>
+		</MoveGroup>
+		<MovementBehavior mode="RandomRelaxed" startState="AtLocation" orbitBuildingName="ToyWorkshop" orbitMaxDistance="24" useJobController="true" />
+		<CompleteIcon file="Indicator_XMAS2014_Present.rgb" />
 		<Reward Presents="__XMAS2014_GameConfig:PresentsGeneratingJobs:Elf_MakeToys_PresentsPayout__" xp="45" />
 		<SuppressNotifications value="true" />
 	</Job>

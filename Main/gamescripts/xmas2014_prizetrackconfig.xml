@@ -1,0 +1,72 @@
+<Attributes>
+	<Common>
+		<Include path="Config_PrizeTrack:Default" />
+		<Attribute name="branches">
+			<AttributeSet>
+				<Attribute name="showTabs" value="true" />
+				<Attribute name="twoTabs" value="true" />
+			</AttributeSet>
+		</Attribute>
+		<Attribute name="tab1Text" value="UI_tab1CurrencyText" localise="true" />
+		<Attribute name="tab2Text" value="UI_tab2CurrencyText" localise="true" />
+		<!-- Snowy white theme -->
+		<Attribute name="PrizeNumberColor" value="4A5560FF" />
+		<Attribute name="PrizeGraphicColor" value="FFFFFFFF" />
+		<Attribute name="PrizeTitleTextColor" value="FFFFFFFF" />
+		<Attribute name="PrizeBaseEarnedColor" value="FFFFFF66" />
+		<Attribute name="PrizeBaseUnearnedColor" value="FFFFFF26" />
+		<Attribute name="PrizeBaseOutlineEarnedColor" value="DDEEFAFF" />
+		<Attribute name="PrizeBaseOutlineCurrentColor" value="FFFFFFFF" />
+		<Attribute name="PrizeBaseOutlineLockedColor" value="9FB3C4FF" />
+		<Attribute name="FinalPrizeTitleTextColor" value="FFFFFFFF" />
+		<Attribute name="FinalPrizeTipTextColor" value="EAF4FCFF" />
+		<Attribute name="TooltipTimeTextColor" value="EAF4FCFF" />
+		<Attribute name="TooltipTimeNumbersTextColor" value="FFFFFFFF" />
+		<Attribute name="UsePrizePlaceStoreMenu" value="false" />
+		<Attribute name="showProgressSinceLast" value="false" />
+		<Attribute name="resetProgressBarPerPrize" value="true" />
+		<Attribute name="backgroundRewardIcon" value="ICO_PRIZ_AWRD_XMAS14_MenuBaseImage" />
+		<Attribute name="rewardTipText" value="" />
+		<Attribute name="currency2" value="donuts" />
+	</Common>
+	<PrizeTrack0>
+		<Include path="XMAS2014_PrizeTrackConfig:Common" />
+		<Attribute name="titleText" value="UI_statusTitleText_PTONE" localise="true" />
+		<Attribute name="nameText" value="UI_statusTitleText_PTONE" />
+		<Attribute name="messageText" value="UI_XMAS2014_PersonalPrizesAwardDesc_1" />
+		<Attribute name="tipText" value="UI_infoText_PTONE_ActiveNotComplete" />
+		<Attribute name="currency1" value="Presents" />
+		<Attribute name="endDate" value="XMASTwentyFourteenPtOneEnd" />
+		<Attribute name="remainActiveAfterExpired" value="true" />
+		<Attribute name="countdownText" value="UI_PrizeTrack_Countdown" localise="true" /><!-- the XMAS2014 texts have no trailing space before the timer -->
+		<Attribute name="prizeCompleteText" value="UI_prizeTrackActiveAndCompleteText_PTONE" localise="true">
+			<Requirement type="time" end="XMASTwentyFourteenPtOneEnd" />
+		</Attribute>
+		<Attribute name="prizeCompleteText" value="UI_XMAS2016_PrizeTrack_complete_expired" localise="true">
+			<Requirement type="time" start="XMASTwentyFourteenPtOneEnd" />
+		</Attribute>
+		<Attribute name="tab1Icon" value="but_genr_hubtab_active.rgb" />
+	</PrizeTrack0>
+	<PrizeTrack1>
+		<Include path="XMAS2014_PrizeTrackConfig:Common" />
+		<Attribute name="titleText" value="UI_statusTitleText_Pt2_PTONE" localise="true" />
+		<Attribute name="nameText" value="UI_statusTitleText_Pt2_PTONE" />
+		<Attribute name="messageText" value="UI_XMAS2014_PersonalPrizesAwardDesc_2" />
+		<Attribute name="tipText" value="UI_infoText_Pt2_PTONE_ActiveNotComplete" />
+		<Attribute name="currency1" value="ElfBerries" />
+		<Attribute name="startDate" value="XMASTwentyFourteenPtOneEnd" />
+		<Attribute name="endDate" value="XMASTwentyFourteenPtTwoPrizeTrackEnd" />
+		<Attribute name="remainActiveAfterExpired" value="true" />
+		<Attribute name="countdownText" value="UI_PrizeTrack_CompletedLastPrizeTrackTime" localise="true" />
+		<Attribute name="tabScript" value="XMAS2014_Scripts:PartTwoPrizeTrackTab">
+			<Requirement type="time" end="XMASTwentyFourteenPtOneEnd" />
+		</Attribute>
+		<Attribute name="prizeCompleteText" value="UI_prizeTrackActiveAndCompleteText_PTONE" localise="true">
+			<Requirement type="time" end="XMASTwentyFourteenPtTwoPrizeTrackEnd" />
+		</Attribute>
+		<Attribute name="prizeCompleteText" value="UI_XMAS2016_PrizeTrack_complete_expired" localise="true">
+			<Requirement type="time" start="XMASTwentyFourteenPtTwoPrizeTrackEnd" />
+		</Attribute>
+		<Attribute name="tab2Icon" value="but_genr_hubtab_active.rgb" />
+	</PrizeTrack1>
+</Attributes>

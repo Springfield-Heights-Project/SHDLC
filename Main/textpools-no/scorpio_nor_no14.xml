@@ -456,6 +456,15 @@ Det kaller man fullført!</item>
     <item suffix="blackfriday2021_title">Black Friday 2021</item>
     <item suffix="blackfriday2022_title">Black Friday 2022</item>
     <item suffix="blackfriday2023_title">Black Friday 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Black Friday-mysterieboksene er nå tilgjengelige i Butikken! Bruk dine Gullpolletter for 1 Gullpollett per boks frem til 31. desember.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysterieboksene er her!</item>
+    <item suffix="blackfriday2026_boxeslocked">Låses opp 27. november!</item>
+    <item suffix="blackfriday2026_boxespreview_body">Ta en sniktitt på mysterieboksene i Butikken nå, og bruk Gullpollettene dine fra 27. november!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black Friday-mysteriebokser</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Fullfør opptil 5 eksklusive Daglige oppgaver hver dag for å tjene Gullpolletter – senere oppgaver gir enda flere! Oppgavene tilbakestilles daglig ved midnatt.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-arrangement låst opp!</item>
+    <item suffix="blackfriday2026_storeinfo">Tjen Gullpolletter fra Daglige oppgaver og bruk dem på Mysteriebokser!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday_shortcutinfo">«Black Friday»-tilbud!</item>
     <item suffix="blackfridaydealin">«Black Friday»-tilbud om:</item>
     <item suffix="blackhistory_24hourexpiry_text">Afroamerikansk historie slutter om {1}:{2}! Få opp farta! Du har fortsatt tid til å fullføre!</item>
@@ -1576,11 +1585,13 @@ Registrer deg nå eller trykk på «Tilbake»-pilen for å fortsette.</item>
     <item suffix="feb2014_wheel_youwon">Gjenstand plassert i utstyrslisten:</item>
     <item suffix="feds_floatingtext">Ha det bra, føderalagent fra {0}</item>
     <item suffix="fedsbutton_systemmessage">Bruk føderalknappen til å tilkalle føderale agenter i din venns by! Agenter gir bonusvaluta!</item>
+    <item suffix="fedsbutton_tip">Bruk føderalknappen til å tilkalle føderale agenter i din venns by!</item>
     <item suffix="fedscleared_systemmessage">Alle føderale har blitt sendt bort. Byen din er trygg, for denne gang …</item>
     <item suffix="fedsfull_body">Denne byen er for øyeblikket full av føderalagenter! Kom tilbake senere eller plasser agentene i en annens by!</item>
     <item suffix="fedsfull_title">For mange føderalagenter!</item>
     <item suffix="fedsintown_systemmessage">En venn har sendt føderale agenter til å etterforske ditt Springfield! Trykk på dem for å bli kvitt dem!</item>
     <item suffix="fedsinvestigating_systemmessage">Føderale agenter etterforsker ulovlig immigrasjon.</item>
+    <item suffix="fedsinvestigating_label">Agenter igjen:</item>
     <item suffix="fedsredirect_systemmessage">Best å omdirigere dem til noen andres by.</item>
     <item suffix="fertilizer_plural">Gjødsel</item>
     <item suffix="fertilizer_singular">Gjødsel</item>
@@ -5538,8 +5549,8 @@ Dette er en uoffisiell norsk oversettelse av GNU Library General Public License.
     <item suffix="stateofdespair_title">Fortvilelsens tilstand</item>
     <item suffix="statues">Statuer</item>
     <item suffix="statustitletext_name">Angrip</item>
-    <item suffix="statustitletext_pt2_ptone">Vinter 2014 - «Del 2»-premier</item>
-    <item suffix="statustitletext_ptone">Vinter 2014 - «Del 1»-premier</item>
+    <item suffix="statustitletext_pt2_ptone">Vinter 2026 - «Del 2»-premier</item>
+    <item suffix="statustitletext_ptone">Vinter 2026 - «Del 1»-premier</item>
     <item suffix="steaster_promopanel_gilbubble">Denne irske bråkmakeren står helt og holdent for sammenslåing. Hva kan gå galt?</item>
     <item suffix="stonecutters_friendaction">Spionkameraer</item>
     <item suffix="stonecutters_friendtip">Trykk på bygninger for å spionere på vennene dine og få emblemer!</item>
@@ -8260,7 +8271,7 @@ FORTSETT DEN HJERNEDØDE OPPGRADERING</item>
     <item suffix="xmas2014_prizes_pt2_countdown">Skaff dem mens du kan! Avsluttes om</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Få bjeller fra dine venner!</item>
     <item suffix="xmas2014_spawnselves">Utplasserer alver</item>
-    <item suffix="xmas2014_title">Vinter 2014</item>
+    <item suffix="xmas2014_title">Vinter 2026</item>
     <item suffix="xmas2014calender_datelocked">Sjekk innom igjen på en annen dag</item>
     <item suffix="xmas2014calender_dec03">Låses opp 3. desember</item>
     <item suffix="xmas2014calender_dec04">Låses opp 4. desember</item>
@@ -8283,13 +8294,13 @@ FORTSETT DEN HJERNEDØDE OPPGRADERING</item>
     <item suffix="xmas2014guidepanel2_panelone">Trykk på feirende alver for å fange dem på flaske, for så «sende dem ut» med kanonen!</item>
     <item suffix="xmas2014guidepanel2_panelthree">Spar på alvebjeller for å vinne utrolige premier!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Finn tannhjul for å oppgradere kanonen så den har større ildkraft!</item>
-    <item suffix="xmas2014guidepanel2_tip">Hendelsen avsluttes 14. januar, 2015. Klarer du å samle nok alvebjeller?</item>
-    <item suffix="xmas2014guidepanel2_title">Vinter 2014 - Guide til Del 2</item>
+    <item suffix="xmas2014guidepanel2_tip">Hendelsen avsluttes 18. januar, 2027. Klarer du å samle nok alvebjeller?</item>
+    <item suffix="xmas2014guidepanel2_title">Vinter 2026 - Guide til Del 2</item>
     <item suffix="xmas2014guidepanel_panelone">Lag julegaver for Julenissen i lekefabrikken.</item>
     <item suffix="xmas2014guidepanel_panelthree">Vinn utrolige premier ved å hjelpe Julenissen med å gi barn haugevis av leker som de glemmer før nyttår.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Fullfør oppgaver på Julenissens liste for å få premier og presanger.</item>
-    <item suffix="xmas2014guidepanel_tip">Del 1 avsluttes 24. desember, 2014. Klarer du å lage alle presangene i tide?</item>
-    <item suffix="xmas2014guidepanel_title">Vinter 2014 - Guide til Del 1</item>
+    <item suffix="xmas2014guidepanel_tip">Del 1 avsluttes 24. desember, 2026. Klarer du å lage alle presangene i tide?</item>
+    <item suffix="xmas2014guidepanel_title">Vinter 2026 - Guide til Del 1</item>
     <item suffix="xmas2014prestige_pt1_footer">Gratis donuts hver gang du samler 2000 presanger!</item>
     <item suffix="xmas2014prestige_pt1_title">Det er jul!</item>
     <item suffix="xmas2014prestige_pt1_topstart">Trykk for å avdekke en, to eller tre donuts!</item>
@@ -8841,14 +8852,5 @@ FORTSETT DEN HJERNEDØDE OPPGRADERING</item>
     <item suffix="zombiecurrency_singular">Hjerne</item>
     <item suffix="zombies">Zombier</item>
     <item suffix="zombiesandwich_excitingtext">Gir 325 MSF-poeng</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-arrangement låst opp!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Fullfør opptil 5 eksklusive Daglige oppgaver hver dag for å tjene Gullpolletter – senere oppgaver gir enda flere! Oppgavene tilbakestilles daglig ved midnatt.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Black Friday-mysteriebokser</item>
-    <item suffix="blackfriday2026_boxespreview_body">Ta en sniktitt på mysterieboksene i Butikken nå, og bruk Gullpollettene dine fra 27. november!</item>
-    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Tjen Gullpolletter fra Daglige oppgaver og bruk dem på Mysteriebokser!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysterieboksene er her!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">Black Friday-mysterieboksene er nå tilgjengelige i Butikken! Bruk dine Gullpolletter for 1 Gullpollett per boks frem til 31. desember.</item>
-    <item suffix="blackfriday2026_boxeslocked">Låses opp 27. november!</item>
   </group>
 </sbtp>

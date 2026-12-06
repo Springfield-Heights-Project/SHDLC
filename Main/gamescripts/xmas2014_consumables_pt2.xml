@@ -1,4 +1,20 @@
 ﻿<Consumables>
+	<MasterList>
+		<DataID id="46701" name="GunPowder_ONE" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46702" name="GunPowder_TEN" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46703" name="GunPowder_FIFTY" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46704" name="GunPowder_HUNDRED" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46705" name="ElfBerries_FIVE" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46706" name="ElfBerries_TEN" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46707" name="ElfBerries_TWENTYFIVE" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46708" name="ElfBerries_FIFTY" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46709" name="XMAS2014Prestige_Pt2" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46710" name="XMAS2014Pt2DailyBonus1" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46711" name="XMAS2014Pt2DailyBonus2" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46712" name="XMAS2014Pt2DailyBonus3" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46713" name="XMAS2014Pt2DailyBonus4" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="46714" name="XMAS2014Pt2DailyBonus5" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+	</MasterList>
 	<ConsumableDefaults>
 		<NoNewTagIfNoHistory value="false" />
 		<Subland value="Springfield" />

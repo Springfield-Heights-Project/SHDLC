@@ -1,4 +1,12 @@
 ﻿<Characters>
+	<MasterList>
+		<DataID id="44000" name="Xmas2014_Santa" />
+		<DataID id="44001" name="Zutroy" />
+		<DataID id="44002" name="KingWinter" />
+		<DataID id="44050" name="AnnualGiftMan" />
+		<DataID id="44051" name="BonestormSanta" />
+		<DataID id="44052" name="FrostyTheHitman" />
+	</MasterList>
 	<CharacterDefaults>
 		<NoNewTagIfNoHistory value="true" />
 		<TouchPriority value="3" />

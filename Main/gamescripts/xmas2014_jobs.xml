@@ -1,4 +1,80 @@
 ﻿<Jobs>
+	<MasterList>
+		<DataID id="45000" name="Siesta" />
+		<DataID id="45004" name="EarnAShinyPenny" />
+		<DataID id="45005" name="GoOnADateKingWinter" />
+		<DataID id="45006" name="GetDatingTips" />
+		<DataID id="45007" name="LurePreyWithAHotChocolate" />
+		<DataID id="45008" name="SearchForDinner" />
+		<DataID id="45009" name="GnawOnBabyBackRibs" />
+		<DataID id="45010" name="ExploreKingWintersCave" />
+		<DataID id="45011" name="SingHisCaresAway" />
+		<DataID id="45015" name="JamTheAssemblyLine" />
+		<DataID id="45016" name="LickTheNorthPole" />
+		<DataID id="45017" name="EatYellowSnow" />
+		<DataID id="45018" name="EatGlitter" />
+		<DataID id="45019" name="GetWrappedUp" />
+		<DataID id="45020" name="HugSanta" />
+		<DataID id="45021" name="GetTested" />
+		<DataID id="45042" name="MakeApuHideFromHisFamily" />
+		<DataID id="45043" name="MakeApuSearchForAChristmasTree" />
+		<DataID id="45061" name="ChangeATire" />
+		<DataID id="45062" name="WiggleIntoHisSkiSuit" />
+		<DataID id="45063" name="LookInTheMirror" />
+		<DataID id="45064" name="RelaxWithAVirginGrog" />
+		<DataID id="45099" name="LoosenUpHomer" />
+		<DataID id="45126" name="SearchForABible" />
+		<DataID id="45127" name="LoosenUp" />
+		<DataID id="45128" name="CatchTheSkiLift" />
+		<DataID id="45146" name="AnnoyFlanders" />
+		<DataID id="45147" name="InvadeHomersDreams" />
+		<DataID id="45148" name="OggleStupidSexyFlanders" />
+		<DataID id="45183" name="AttemptBellSabotage" onDeprecated="delete" />
+		<DataID id="45186" name="BeJoseph" />
+		<DataID id="45187" name="BeMary" />
+		<DataID id="45188" name="BeAnAngel" />
+		<DataID id="45189" name="BeBabyJesus" />
+		<DataID id="45190" name="ArgueAboutSequels" />
+		<DataID id="45191" name="TryToScoreAFreeSequel" />
+		<DataID id="45192" name="AttendAHolidayDinnerAtTheSpruceGoose" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45193" name="ApplySunblock" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45194" name="SendHomerAHolidayGiftXmas2014" />
+		<DataID id="45199" name="ComplainAboutImmigrants" />
+		<DataID id="45203" name="PayTooMuchForAComicBook" />
+		<DataID id="45204" name="SendMoneyToNigerianPrince" />
+		<DataID id="45205" name="SignPapers" />
+		<DataID id="45206" name="SellThePlantToZutroy" />
+		<DataID id="45207" name="BeInChargeZutroy" />
+		<DataID id="45208" name="ShipTheNuclearPlantTohisOldCountry" />
+		<DataID id="45209" name="GiveAllHisMoneyToCharity" />
+		<DataID id="45210" name="PrepareATraditionalEthnicDinnerMadeOfCat" />
+		<DataID id="45211" name="HideFromUnsympatheticSpringfielders" />
+		<DataID id="45212" name="TakeABreakZutroy" />
+		<DataID id="45213" name="TakeEnglishClassesZutroy" />
+		<DataID id="45215" name="WorshipBillionaires" onDeprecated="delete" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="45216" name="TakeTheBoysSnowmobilingNoBoys" />
+		<DataID id="45221" name="MakeCocoa" />
+		<DataID id="45222" name="PlayVideoGamesInKingWintersCave" />
+		<DataID id="45223" name="GoOnADateKingWinter2" />
+		<DataID id="45251" name="SellingOverpricedVideoGames" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45252" name="CausingConversationsToDerail" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="45254" name="MakingToysForUngratefulKids" />
+		<DataID id="45255" name="MakingQuestsShorter" />
+		<DataID id="45256" name="ShowOfftheSparklesonHisDress" />
+		<DataID id="45257" name="ShowLisaHisPalace" />
+		<DataID id="45258" name="OstracizeIcePrincessMartin" />
+		<DataID id="45259" name="HostAnIcePalacePlayDate" />
+		<DataID id="45260" name="PlayInTheIcePalace" />
+		<DataID id="45261" name="DefendThePalaceFromIceSculptors" />
+		<DataID id="45262" name="PlayInTheIcePalace_Lisa" />
+		<DataID id="45263" name="SingHisCaresAway_BartMilhouse" />
+		<DataID id="45264" name="BeCool_IcePrincessMartin" />
+		<DataID id="45265" name="MakeNewFriends" />
+		<DataID id="45266" name="AllowingItToGoAway" />
+		<DataID id="45270" name="ConstructFireworks" />
+		<DataID id="45271" name="AdmireTheGiftBombsCraftsmanship" />
+		<DataID id="45272" name="WowTheTownWithAHugeFireworkDisplay" />
+	</MasterList>
 	<JobDefaults>
 		<Subland value="Springfield" />
 	</JobDefaults>

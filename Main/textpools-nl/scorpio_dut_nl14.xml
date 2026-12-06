@@ -455,6 +455,15 @@ Dat is nog eens voldoening!</item>
     <item suffix="blackfriday2021_title">Black Friday 2021</item>
     <item suffix="blackfriday2022_title">Black Friday 2022</item>
     <item suffix="blackfriday2023_title">Black Friday 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">De Black Friday-mysteriedozen zijn nu verkrijgbaar in de winkel! Besteed je Gouden munten tot 31 december voor 1 munt per doos.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysteriedozen zijn er!</item>
+    <item suffix="blackfriday2026_boxeslocked">Wordt ontgrendeld op 27 november!</item>
+    <item suffix="blackfriday2026_boxespreview_body">Bekijk de mysteriedozen nu alvast in de winkel en besteed je Gouden munten vanaf 27 november!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black Friday-mysteriedozen</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Voltooi elke dag tot 5 exclusieve Dagelijkse taken om Gouden munten te verdienen — latere taken leveren nog meer op! Taken resetten dagelijks om middernacht.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-evenement ontgrendeld!</item>
+    <item suffix="blackfriday2026_storeinfo">Verdien Gouden munten met Dagelijkse taken en besteed ze aan Mysteriedozen!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday_shortcutinfo">Black Friday-aanbieding!</item>
     <item suffix="blackfridaydealin">Black Friday Deal in:</item>
     <item suffix="blackhistory_24hourexpiry_text">Black History eindigt over {1}:{2}! Wees snel, je hebt nog tijd om het af te maken!</item>
@@ -1574,11 +1583,13 @@ Meld je nu aan of klik op de terug-pijl om door te gaan.</item>
     <item suffix="feb2014_wheel_youwon">Voorwerp in voorraad geplaatst:</item>
     <item suffix="feds_floatingtext">Dag overheidsagent, opgeroepen door {0}</item>
     <item suffix="fedsbutton_systemmessage">Gebruik de agentknop en roep een agent op in een stad. Zo ontvang je meer geld!</item>
+    <item suffix="fedsbutton_tip">Gebruik de agentknop en roep een agent op in een stad.</item>
     <item suffix="fedscleared_systemmessage">Alle agent zijn verdreven. Je stad is voorlopig veilig…</item>
     <item suffix="fedsfull_body">De stad zit momenteel vol met agenten! Kom later terug of roep agenten op in een andere stad.</item>
     <item suffix="fedsfull_title">Te veel agenten!</item>
     <item suffix="fedsintown_systemmessage">Een vriend heeft agenten naar je stad gestuurd. Tik om van ze af te komen!</item>
     <item suffix="fedsinvestigating_systemmessage">De agenten onderzoeken illegale immigratie.</item>
+    <item suffix="fedsinvestigating_label">Agenten over:</item>
     <item suffix="fedsredirect_systemmessage">Je kunt ze beter naar een andere stad sturen.</item>
     <item suffix="fertilizer_plural">Kunstmest</item>
     <item suffix="fertilizer_singular">Kunstmest</item>
@@ -5508,8 +5519,8 @@ Je kan de huidige missie nog steeds afmaken en de beloning verdienen.</item>
     <item suffix="stateofdespair_title">De staat van wanhoop</item>
     <item suffix="statues">Standbeelden</item>
     <item suffix="statustitletext_name">Val aan</item>
-    <item suffix="statustitletext_pt2_ptone">Prijzen van winter 2014 deel 2</item>
-    <item suffix="statustitletext_ptone">Prijzen van winter 2014 deel 1</item>
+    <item suffix="statustitletext_pt2_ptone">Prijzen van winter 2026 deel 2</item>
+    <item suffix="statustitletext_ptone">Prijzen van winter 2026 deel 1</item>
     <item suffix="steaster_promopanel_gilbubble">De Ierse knokker staat voor unificatie. Hoe kan dit nou verkeerd aflopen!</item>
     <item suffix="stonecutters_friendaction">Spionagecamera's</item>
     <item suffix="stonecutters_friendtip">Tik op gebouwen om je vrienden te bespieden en emblemen te verdienen!</item>
@@ -8192,7 +8203,7 @@ Blijf upgraden!</item>
     <item suffix="xmas2014_prizes_pt2_countdown">Haal ze nu het nog kan! Eindigt over</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Verzamel klokjes van je vrienden!</item>
     <item suffix="xmas2014_spawnselves">Creëert elfjes</item>
-    <item suffix="xmas2014_title">Winter 2014</item>
+    <item suffix="xmas2014_title">Winter 2026</item>
     <item suffix="xmas2014calender_datelocked">Probeer het een andere dag opnieuw</item>
     <item suffix="xmas2014calender_dec03">Wordt ontgrendeld op 3 december</item>
     <item suffix="xmas2014calender_dec04">Wordt ontgrendeld op 4 december</item>
@@ -8215,13 +8226,13 @@ Blijf upgraden!</item>
     <item suffix="xmas2014guidepanel2_panelone">Tik op feestende elfjes om ze te vangen in flessen en schiet ze weg met het kanon!</item>
     <item suffix="xmas2014guidepanel2_panelthree">Verzamel elfenklokjes en win geweldige prijzen!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Verzamel tandwielen om je kanon te upgraden met meer vuurkracht!</item>
-    <item suffix="xmas2014guidepanel2_tip">Het evenement eindigt op 14 januari, 2014. Verzamel op tijd elfenklokjes.</item>
-    <item suffix="xmas2014guidepanel2_title">Gids voor winter 2014 deel 2</item>
+    <item suffix="xmas2014guidepanel2_tip">Het evenement eindigt op 18 januari, 2027. Verzamel op tijd elfenklokjes.</item>
+    <item suffix="xmas2014guidepanel2_title">Gids voor winter 2026 deel 2</item>
     <item suffix="xmas2014guidepanel_panelone">Maak cadeaus voor de Kerstman in de speelgoedwerkplaats.</item>
     <item suffix="xmas2014guidepanel_panelthree">Win prijzen, help de Kerstman met cadeaus voor kinderen die ze met nieuwjaar zijn vergeten.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Voltooi taken voor de Kerstman voor prijzen en meer cadeaus.</item>
-    <item suffix="xmas2014guidepanel_tip">Deel 1 eindigt op 24 december, 2014. Krijg je de cadeaus op tijd af?</item>
-    <item suffix="xmas2014guidepanel_title">Gids voor winter 2014 deel 1</item>
+    <item suffix="xmas2014guidepanel_tip">Deel 1 eindigt op 24 december, 2026. Krijg je de cadeaus op tijd af?</item>
+    <item suffix="xmas2014guidepanel_title">Gids voor winter 2026 deel 1</item>
     <item suffix="xmas2014prestige_pt1_footer">Gratis donuts voor elke 2000 cadeaus!</item>
     <item suffix="xmas2014prestige_pt1_title">Het is Kerstmis!</item>
     <item suffix="xmas2014prestige_pt1_topstart">Tik en onthul een, twee of drie donuts!</item>
@@ -8773,14 +8784,5 @@ Blijf upgraden!</item>
     <item suffix="zombiecurrency_singular">Hersen</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Geeft 325 AvM-punten</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Black Friday-evenement ontgrendeld!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Voltooi elke dag tot 5 exclusieve Dagelijkse taken om Gouden munten te verdienen — latere taken leveren nog meer op! Taken resetten dagelijks om middernacht.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Black Friday-mysteriedozen</item>
-    <item suffix="blackfriday2026_boxespreview_body">Bekijk de mysteriedozen nu alvast in de winkel en besteed je Gouden munten vanaf 27 november!</item>
-    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Verdien Gouden munten met Dagelijkse taken en besteed ze aan Mysteriedozen!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">Black Friday-mysteriedozen zijn er!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">De Black Friday-mysteriedozen zijn nu verkrijgbaar in de winkel! Besteed je Gouden munten tot 31 december voor 1 munt per doos.</item>
-    <item suffix="blackfriday2026_boxeslocked">Wordt ontgrendeld op 27 november!</item>
   </group>
 </sbtp>

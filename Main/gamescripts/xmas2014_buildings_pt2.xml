@@ -1,4 +1,8 @@
 ﻿<Buildings>
+	<MasterList>
+		<DataID id="42200" name="ElfCannon" startDate="XMASTwentyFourteenPtTwoStart" />
+		<DataID id="42201" name="ElfCannonControl" startDate="XMASTwentyFourteenPtTwoStart" />
+	</MasterList>
 	<BuildingDefaults>
 		<LoadBuilding value="true" />
 		<Cost money="0" donuts="0" />
@@ -25,7 +29,7 @@
 			<ExpectedValue skinIndex="2" minValue="19" maxValue="2000" />
 		</UnityBuildingInfo>
 		<Sound event="BuildingTouched" sound="sfx_EA_TSTO_elf_cannon_tap.caf" />
-		<OnEvent onObject="${NAME}" event="BuildingTouched">
+		<OnEvent onObject="${NAME}" event="BuildingTouched" user="remote">
 			<Script name="OnFriendTouchesElfCannon" package="XMAS2014_Scripts_Pt2" />
 		</OnEvent>
 		<GridType type="grass|dirtpavement|pavement|boardwalk|boardwalkedge|pier|pieredge|beach|iceriver" />
@@ -38,7 +42,7 @@
 		<GridType type="grass|dirtpavement|pavement|boardwalk|boardwalkedge|pier|pieredge|beach|iceriver" />
 		<RatingElem decoration="100" />
 		<Sell allowed="false" storeoverride="true" />
-		<AllowLevelUp value="false" useLevelUpMenuConfig="XMAS2014_BuildingUpgradeConfig:ElfCannonLevelUpMenu" />
+		<AllowLevelUp value="true" useLevelUpMenuConfig="XMAS2014_BuildingUpgradeConfig:ElfCannonLevelUpMenu" />
 		<Job id="45706" name="CannonCoolingDownControl" time="4h" textpoolName="UI_MiniGame_ElfCannon_timer" />
 	</Building>
 </Buildings>

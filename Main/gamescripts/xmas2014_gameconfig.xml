@@ -1,4 +1,194 @@
 ﻿<Attributes>
+  <Dates>
+		<Attribute name="XMASTwentyFourteenPtOneStart" value="2026-12-05 08:00" />
+		<Attribute name="XMAS2014_ShatteredDreamsEnd" value="2027-01-25 17:00" /><!-- the Xmas Shattered Dreams box stays a week after Part 2, like Thanksgiving 2015's -->
+		<Attribute name="JingleBellWreckPtThirteenStart" value="2026-12-22 08:00" />
+		<Attribute name="XMASTwentyFourteenPtOneEnd" value="2026-12-24 17:00" />
+		<Attribute name="XMASTwentyFourteenPtTwoStart" value="2026-12-24 17:00" />
+		<Attribute name="XMASTwentyFourteenPtTwoEnd" value="2027-01-18 17:00" />
+		<Attribute name="XMASTwentyFourteenPlayPtTwoPN" value="2026-12-24 00:00" />
+		<Attribute name="XMASDayTwentyFourteenStart" value="2026-12-25 08:00" />
+		<Attribute name="XMASDayTwentyFourteenEnd" value="2026-12-26 08:00" />
+		<Attribute name="XMASTwentyFourteenPortalTwoUnlock" value="2026-12-06 08:00" />
+		<Attribute name="XMASTwentyFourteenPtTwoPrizeTrackEnd" value="2027-01-13 17:00" />
+		<Attribute name="XMASTwentyFourteenNerdEnd" value="2026-12-11 08:00" />
+		<Attribute name="XMASTwentyFourteenZutroyWarning" value="2026-12-24 02:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartOneStart" value="2026-12-05 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartOneThreePanelEnd" value="2026-12-10 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartOneNotLimitedEnd" value="2026-12-19 07:59" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartOneLimitedStart" value="2026-12-19 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartOneEnd" value="2026-12-24 17:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAStart" value="2026-12-05 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAEnd" value="2026-12-23 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBStart" value="2026-12-24 17:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBEnd" value="2027-01-13 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasVillansStart" value="2026-12-12 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasVillansEnd" value="2026-12-19 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasCharactersStart" value="2026-12-19 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasCharactersEnd" value="2026-12-27 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoStart" value="2026-12-24 17:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoOnePanelStart" value="2026-12-26 13:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoThreePanelStart" value="2026-12-27 18:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoThreePanelEnd" value="2026-12-29 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoNotLimitedEnd" value="2027-01-08 07:59" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoLimitedStart" value="2027-01-08 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoEnd" value="2027-01-13 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingSnowIceStart" value="2026-12-27 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingSnowIceEnd" value="2027-01-02 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingClassicEpisodesStart" value="2027-01-02 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" value="2027-01-09 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingHolidayEndGrabBagStart" value="2027-01-09 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" value="2027-01-13 08:00" />
+		<Attribute name="XMASTwentyFourteen_IcePalace_Start" value="2026-12-11 08:00" />
+		<Attribute name="XMASTwentyFourteen_IcePalace_End" value="2027-01-13 08:00" />
+		<Attribute name="XMASTwentyFourteenCrossoverStart" value="2026-12-23 18:00" />
+		<Attribute name="XMASTwentyFourteenXmasDayStart" value="2026-12-25 08:00" />
+		<Attribute name="XMASTwentyFourteenXmasDayEnd" value="2026-12-26 08:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoThreePanelStart" value="2026-12-24 18:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoThreePanelEnd" value="2026-12-26 18:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoOnePanelEnd" value="2026-12-27 18:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoTeaserPartOneStart" value="2026-12-22 08:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoTeaserPartTwoStart" value="2026-12-23 08:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoTeaserEnd" value="2026-12-24 08:00" />
+		<Attribute name="XMASTwentyFourteenNewYearsEvePromoStart" value="2026-12-29 08:00" />
+		<Attribute name="XMASTwentyFourteenNewYearsEvePromoEnd" value="2027-01-05 08:00" />
+		<Attribute name="XMASTwentyFourteenNewYearsDay" value="2027-01-01 08:00" />
+		<Attribute name="XMASTwentyFourteenNewYearsDayEnd" value="2027-01-03 08:00" />
+		<Attribute name="BFHourOne" value="2013-11-28 08:00" />
+		<Attribute name="BFHourTwo" value="2013-11-28 09:00" />
+		<Attribute name="BFHourThree" value="2013-11-28 10:00" />
+		<Attribute name="BFHourFour" value="2013-11-28 11:00" />
+		<Attribute name="BFHourFive" value="2013-11-28 12:00" />
+		<Attribute name="BFHourSix" value="2013-11-28 13:00" />
+		<Attribute name="BFHourSeven" value="2013-11-28 14:00" />
+		<Attribute name="BFHourEight" value="2013-11-28 15:00" />
+		<Attribute name="BFHourNine" value="2013-11-28 16:00" />
+		<Attribute name="BFHourTen" value="2013-11-28 17:00" />
+		<Attribute name="BFHourEleven" value="2013-11-28 18:00" />
+		<Attribute name="BFHourTwelve" value="2013-11-28 19:00" />
+		<Attribute name="BFHourThirteen" value="2013-11-28 20:00" />
+		<Attribute name="BFHourFourteen" value="2013-11-28 21:00" />
+		<Attribute name="BFHourFifteen" value="2013-11-28 22:00" />
+		<Attribute name="BFHourSixteen" value="2013-11-28 23:00" />
+		<Attribute name="BFHourSeventeen" value="2013-11-29 00:00" />
+		<Attribute name="BFHourEighteen" value="2013-11-29 01:00" />
+		<Attribute name="BFHourNineteen" value="2013-11-29 02:00" />
+		<Attribute name="BFHourTwenty" value="2013-11-29 03:00" />
+		<Attribute name="BFHourTwentyOne" value="2013-11-29 04:00" />
+		<Attribute name="BFHourTwentyTwo" value="2013-11-29 05:00" />
+		<Attribute name="BFHourTwentyThree" value="2013-11-29 06:00" />
+		<Attribute name="BFHourTwentyFour" value="2013-11-29 07:00" />
+		<Attribute name="BFHourTwentyFive" value="2013-11-29 08:00" />
+		<Attribute name="BFHourTwentySix" value="2013-11-29 09:00" />
+		<Attribute name="BFHourTwentySeven" value="2013-11-29 10:00" />
+		<Attribute name="BFHourTwentyEight" value="2013-11-29 11:00" />
+		<Attribute name="BFHourTwentyNine" value="2013-11-29 12:00" />
+		<Attribute name="BFHourThirty" value="2013-11-29 13:00" />
+		<Attribute name="BFHourThirtyOne" value="2013-11-29 14:00" />
+		<Attribute name="BFHourThirtyTwo" value="2013-11-29 15:00" />
+		<Attribute name="BFHourThirtyThree" value="2013-11-29 16:00" />
+		<Attribute name="BFHourThirtyFour" value="2013-11-29 17:00" />
+		<Attribute name="BFHourThirtyFive" value="2013-11-29 18:00" />
+		<Attribute name="BFHourThirtySix" value="2013-11-29 19:00" />
+		<Attribute name="BFHourThirtySeven" value="2013-11-29 20:00" />
+		<Attribute name="BFHourThirtyEight" value="2013-11-29 21:00" />
+		<Attribute name="BFHourThirtyNine" value="2013-11-29 22:00" />
+		<Attribute name="BFHourForty" value="2013-11-29 23:00" />
+		<Attribute name="BFHourFortyOne" value="2013-11-30 00:00" />
+		<Attribute name="BFHourFortyTwo" value="2013-11-30 01:00" />
+		<Attribute name="BFHourFortyThree" value="2013-11-30 02:00" />
+		<Attribute name="BFHourFortyFour" value="2013-11-30 03:00" />
+		<Attribute name="BFHourFortyFive" value="2013-11-30 04:00" />
+		<Attribute name="BFHourFortySix" value="2013-11-30 05:00" />
+		<Attribute name="BFHourFortySeven" value="2013-11-30 06:00" />
+		<Attribute name="BFHourFortyEight" value="2013-11-30 07:00" />
+		<Attribute name="BFHourFortyNine" value="2013-11-30 08:00" />
+		<Attribute name="BFHourFifty" value="2013-11-30 09:00" />
+		<Attribute name="BFHourFiftyOne" value="2013-11-30 10:00" />
+		<Attribute name="BFHourFiftyTwo" value="2013-11-30 11:00" />
+		<Attribute name="BFHourFiftyThree" value="2013-11-30 12:00" />
+		<Attribute name="BFHourFiftyFour" value="2013-11-30 13:00" />
+		<Attribute name="BFHourFiftyFive" value="2013-11-30 14:00" />
+		<Attribute name="BFHourFiftySix" value="2013-11-30 15:00" />
+		<Attribute name="BFHourFiftySeven" value="2013-11-30 16:00" />
+		<Attribute name="BFHourFiftyEight" value="2013-11-30 17:00" />
+		<Attribute name="BFHourFiftyNine" value="2013-11-30 18:00" />
+		<Attribute name="BFHourSixty" value="2013-11-30 19:00" />
+		<Attribute name="BFHourSixtyOne" value="2013-11-30 20:00" />
+		<Attribute name="BFHourSixtyTwo" value="2013-11-30 21:00" />
+		<Attribute name="BFHourSixtyThree" value="2013-11-30 22:00" />
+		<Attribute name="BFHourSixtyFour" value="2013-11-30 23:00" />
+		<Attribute name="BFHourSixtyFive" value="2013-12-01 00:00" />
+		<Attribute name="BFHourSixtySix" value="2013-12-01 01:00" />
+		<Attribute name="BFHourSixtySeven" value="2013-12-01 02:00" />
+		<Attribute name="BFHourSixtyEight" value="2013-12-01 03:00" />
+		<Attribute name="BFHourSixtyNine" value="2013-12-01 04:00" />
+		<Attribute name="BFHourSeventy" value="2013-12-01 05:00" />
+		<Attribute name="BFHourSeventyOne" value="2013-12-01 06:00" />
+		<Attribute name="BFHourSeventyTwo" value="2013-12-01 07:00" />
+		<Attribute name="BFHourTwoGrace" value="2013-11-28 09:01" />
+		<Attribute name="BFHourThreeGrace" value="2013-11-28 10:01" />
+		<Attribute name="BFHourFourGrace" value="2013-11-28 11:01" />
+		<Attribute name="BFHourFiveGrace" value="2013-11-28 12:01" />
+		<Attribute name="BFHourSixGrace" value="2013-11-28 13:01" />
+		<Attribute name="BFHourSevenGrace" value="2013-11-28 14:01" />
+		<Attribute name="BFHourEightGrace" value="2013-11-28 15:01" />
+		<Attribute name="BFHourNineGrace" value="2013-11-28 16:01" />
+		<Attribute name="BFHourTenGrace" value="2013-11-28 17:01" />
+		<Attribute name="BFHourElevenGrace" value="2013-11-28 18:01" />
+		<Attribute name="BFHourTwelveGrace" value="2013-11-28 19:01" />
+		<Attribute name="BFHourThirteenGrace" value="2013-11-28 20:01" />
+		<Attribute name="BFHourFourteenGrace" value="2013-11-28 21:01" />
+		<Attribute name="BFHourFifteenGrace" value="2013-11-28 22:01" />
+		<Attribute name="BFHourSixteenGrace" value="2013-11-28 23:01" />
+		<Attribute name="BFHourSeventeenGrace" value="2013-11-29 00:01" />
+		<Attribute name="BFHourEighteenGrace" value="2013-11-29 01:01" />
+		<Attribute name="BFHourNineteenGrace" value="2013-11-29 02:01" />
+		<Attribute name="BFHourTwentyGrace" value="2013-11-29 03:01" />
+		<Attribute name="BFHourTwentyOneGrace" value="2013-11-29 04:01" />
+		<Attribute name="BFHourTwentyTwoGrace" value="2013-11-29 05:01" />
+		<Attribute name="BFHourTwentyThreeGrace" value="2013-11-29 06:01" />
+		<Attribute name="BFHourTwentyFourGrace" value="2013-11-29 07:01" />
+		<Attribute name="BFHourTwentyFiveGrace" value="2013-11-29 08:01" />
+		<Attribute name="BFHourTwentySixGrace" value="2013-11-29 09:01" />
+		<Attribute name="BFHourTwentySevenGrace" value="2013-11-29 10:01" />
+		<Attribute name="BFHourTwentyEightGrace" value="2013-11-29 11:01" />
+		<Attribute name="BFHourTwentyNineGrace" value="2013-11-29 12:01" />
+		<Attribute name="BFHourThirtyGrace" value="2013-11-29 13:01" />
+		<Attribute name="BFHourThirtyOneGrace" value="2013-11-29 14:01" />
+		<Attribute name="BFHourThirtyTwoGrace" value="2013-11-29 15:01" />
+		<Attribute name="BFHourThirtyThreeGrace" value="2013-11-29 16:01" />
+		<Attribute name="BFHourThirtyFourGrace" value="2013-11-29 17:01" />
+		<Attribute name="BFHourThirtyFiveGrace" value="2013-11-29 18:01" />
+		<Attribute name="BFHourThirtySixGrace" value="2013-11-29 19:01" />
+		<Attribute name="BFHourThirtySevenGrace" value="2013-11-29 20:01" />
+		<Attribute name="BFHourFortyGrace" value="2013-11-29 23:01" />
+		<Attribute name="CMStartDate" value="2013-12-01 08:00" />
+		<Attribute name="CMHourTwo" value="2013-12-01 09:00" />
+		<Attribute name="CMHourThree" value="2013-12-01 10:00" />
+		<Attribute name="CMHourFour" value="2013-12-01 11:00" />
+		<Attribute name="CMHourFive" value="2013-12-01 12:00" />
+		<Attribute name="CMHourSix" value="2013-12-01 13:00" />
+		<Attribute name="CMHourSeven" value="2013-12-01 14:00" />
+		<Attribute name="CMHourEight" value="2013-12-01 15:00" />
+		<Attribute name="CMHourNine" value="2013-12-01 16:00" />
+		<Attribute name="CMHourTen" value="2013-12-01 17:00" />
+		<Attribute name="CMHourEleven" value="2013-12-01 18:00" />
+		<Attribute name="CMHourTwelve" value="2013-12-01 19:00" />
+		<Attribute name="CMHourThirteen" value="2013-12-01 20:00" />
+		<Attribute name="CMHourFourteen" value="2013-12-01 21:00" />
+		<Attribute name="CMHourFifteen" value="2013-12-01 22:00" />
+		<Attribute name="CMHourSixteen" value="2013-12-01 23:00" />
+		<Attribute name="CMHourSeventeen" value="2013-12-02 00:00" />
+		<Attribute name="CMHourEighteen" value="2013-12-02 01:00" />
+		<Attribute name="CMHourNineteen" value="2013-12-02 02:00" />
+		<Attribute name="CMHourTwenty" value="2013-12-02 03:00" />
+		<Attribute name="CMHourTwentyOne" value="2013-12-02 04:00" />
+		<Attribute name="CMHourTwentyTwo" value="2013-12-02 05:00" />
+		<Attribute name="CMHourTwentyThree" value="2013-12-02 06:00" />
+		<Attribute name="CMHourTwentyFour" value="2013-12-02 07:00" />
+		<Attribute name="CMEndDate" value="2013-12-02 16:00" />
+  </Dates>
 	<Enable>
 		<Attribute name="DailyComboPN" value="1" />
 		<Attribute name="MaxElvesPN" value="1" />
@@ -7,8 +197,8 @@
 		<Attribute name="TieIn" value="0" />
 	</Enable>
 	<Formulas>
-		<Attribute name="CannonCost" value="min(FullBottles,System::evaluate('Selector::CanonFireAmount'))" />
-		<Attribute name="CannonReward" value="System::evaluate('Selector::CannonCostFormula')*System::evaluate('Selector::CanonBerriesPerLevel')" />
+		<Attribute name="CannonCost" value="min(FullBottles,System::evaluate('Selector::XMAS2014_CanonFireAmount'))" />
+		<Attribute name="CannonReward" value="System::evaluate('Selector::CannonCostFormula')*System::evaluate('Selector::XMAS2014_CanonBerriesPerLevel')" />
 		<Attribute name="BerriesPerFriendAction" value="System::evaluate('Selector::XMASBerriesPerFriendAction')" />
 		<Attribute name="BerriesPerFriendActionElfCannonTouched" value="2*System::evaluate('Selector::XMASBerriesPerFriendAction')" />
 	</Formulas>
@@ -25,7 +215,7 @@
 	<LevelUpCosts>
 		<Attribute>
 			<Requirement type="formula" formula="lessThan(Object::ElfCannonLevel,19)" />
-			<Attribute name="LevelCost" value="System::evaluate('Selector::CannonLevelUpCostPerLevel')" />
+			<Attribute name="LevelCost" value="System::evaluate('Selector::XMAS2014_CannonLevelUpCostPerLevel')" />
 		</Attribute>
 		<Attribute>
 			<Requirement type="formula" formula="greaterThan(Object::ElfCannonLevel,18)" />
@@ -69,10 +259,10 @@
 		<Attribute name="RushRateItem8" value="13" />
 	</Part2Prizes>
 	<Store>
-		<Attribute name="XMASTwentyFourteen_KingWinter_Start" value="2013-11-01 8:00" />
-		<Attribute name="XMASTwentyFourteen_KingWinter_End" value="2013-12-19 8:00" />
-		<Attribute name="XMASTwentyFourteen_KingWinter_Limited_Start" value="2013-12-19 8:00" />
-		<Attribute name="XMASTwentyFourteen_KingWinter_Limited_End" value="2013-12-24 8:00" />
+		<Attribute name="XMASTwentyFourteen_KingWinter_Start" value="2026-12-05 08:00" />
+		<Attribute name="XMASTwentyFourteen_KingWinter_End" value="2026-12-19 08:00" />
+		<Attribute name="XMASTwentyFourteen_KingWinter_Limited_Start" value="2026-12-19 08:00" />
+		<Attribute name="XMASTwentyFourteen_KingWinter_Limited_End" value="2026-12-24 08:00" />
 		<Attribute name="XMASTwentyFourteen_KingWinter_Enabled" value="1" />
 	</Store>
 	<ElfPortalDailyChallenges>
@@ -121,6 +311,7 @@
 		<Attribute name="HolidayTree_PresentsPayout" value="10" />
 		<Attribute name="PresentDepot_BuildTime" value="0" />
 		<Attribute name="PresentDepot_PresentsPayout" value="8" />
+		<Attribute name="ToyWorkshop_PresentsPayout" value="10" /><!-- its 24h income job, during Part 1 -->
 	</PresentGeneratingBuildings>
 	<PresentsGeneratingJobs>
 		<Attribute name="Elf_MakeToys_JobDuration" value="4h" />
@@ -161,6 +352,9 @@
 		<Attribute name="MaximumActivePerTownFrink" value="20" />
 		<Attribute name="PresentsPayoutPerTap" value="1" />
 	</FedsValues>
+	<ElfBottler>
+		<Attribute name="CooldownHours" value="4" /><!-- the Elf Bottler HUD button is hidden this long after use -->
+	</ElfBottler>
 	<ElfSpawningRate>
 		<Attribute name="Time" value="30m" />
 		<Attribute name="NumberSpawned" value="3" />
@@ -174,10 +368,14 @@
 		<Attribute name="CannonParts_Num" value="4" />
 	</ElfRewards>
 	<ElfCannon>
-		<Attribute name="CooldownTime" value="3h45m" />
+		<Attribute name="CooldownTime" value="3h45m" /><!-- only the retired ElfCannonLaunch minigame reads this -->
+		<Attribute name="CooldownSeconds" value="13500" /><!-- 3h45m: the Elf Cannon cooldown, before the upgrades' XMAS2014_CanonTimeBonus -->
 		<Attribute name="DonutCostOf1GunPowder" value="2" />
 		<Attribute name="DonutCostOf10GunPowder" value="20" />
 		<Attribute name="DonutCostOf50GunPowder" value="100" />
 		<Attribute name="DonutCostOf100GunPowder" value="200" />
 	</ElfCannon>
+	<Rebates>
+		<Attribute name="NorthPoleStationBundle" value="60" /><!-- donuts back, as XMAS2017 -->
+	</Rebates>
 </Attributes>

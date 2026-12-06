@@ -1,0 +1,870 @@
+﻿<StoreMenuIncludes>
+	<Categories>
+		<Category name="XMAS2014" title="SET_Winter2014_name" icon="ICO_XMAS2014_Store" disabledIcon="ICO_STOR_SpecialEvent_Off" emptyText="UI_StoreEmpty" sortList="false" newestFirst="false" eventCategory="true">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<ObjectSet name="XMAS2014_ToyWorkshop" />
+			<ObjectSet name="XMAS2014_GearPacks" />
+			<ObjectSet name="XMAS2014_ElfCannon" />
+			<ObjectSet name="XMAS2014_ElfPortal" />
+			<ObjectSet name="XMAS2014_SantasVillage" />
+			<ObjectSet name="XMAS2014_ClausCo" />
+			<ObjectSet name="XMAS2014_EggNogBar" />
+			<ObjectSet name="XMAS2014_SantasWorkshop" />
+			<ObjectSet name="XMAS2014_SantasVillage_Limited" />
+			<ObjectSet name="XMAS2014_ClausCo_Limited" />
+			<ObjectSet name="XMAS2014_EggNogBar_Limited" />
+			<ObjectSet name="XMAS2014_SantasWorkshop_Limited" />
+			<ObjectSet name="XMAS2014_FestiveLawnBell" />
+			<ObjectSet name="XMAS2014_FestiveFancyLawnBell" />
+			<ObjectSet name="XMAS2014_FestiveTrashcanFire" />
+			<ObjectSet name="XMAS2014_LampPostFestiveBell" />
+			<ObjectSet name="XMAS2014_LampPostFestiveBow" />
+			<ObjectSet name="XMAS2014_LampPostFestiveWreath" />
+			<ObjectSet name="XMAS2014_TheGrumple" />
+			<ObjectSet name="XMAS2014_EbenezerBurns" />
+			<ObjectSet name="XMAS2014_Costingtons" />
+			<ObjectSet name="XMAS2014_SantaSuit" />
+			<ObjectSet name="XMAS2014_SkiLift" />
+			<ObjectSet name="XMAS2014_HappyElvesRide" />
+			<ObjectSet name="XMAS2014_HelterShelter" />
+			<ObjectSet name="XMAS2014_SpringfieldSkatingRink" />
+			<ObjectSet name="XMAS2014_SpringfieldMall" />
+			<ObjectSet name="XMAS2014_KingWintersCave" />
+			<ObjectSet name="XMAS2014_KingWintersCave_Limited" />
+			<ObjectSet name="XMAS2014_SkiLift_Limited" />
+			<ObjectSet name="XMAS2014_HappyElvesRide_Limited" />
+			<ObjectSet name="XMAS2014_HelterShelter_Limited" />
+			<ObjectSet name="XMAS2014_SpringfieldSkatingRink_Limited" />
+			<ObjectSet name="XMAS2014_SpringfieldMall_Limited" />
+			<ObjectSet name="XMAS2014_IcePalace" />
+			<ObjectSet name="XMAS2014_SnowMonster" />
+			<ObjectSet name="XMAS2014_SantasLittleHelperSnowdog" />
+			<ObjectSet name="XMAS2014_SnowballIISnowcat" />
+			<ObjectSet name="XMAS2014_HomerSnowman" />
+			<ObjectSet name="XMAS2014_LisaSnowman" />
+			<ObjectSet name="XMAS2014_BartSnowman" />
+			<ObjectSet name="XMAS2014_MargeSnowman" />
+			<ObjectSet name="XMAS2014_MaggieSnowman" />
+			<ObjectSet name="XMAS2014_DuffBeerTree" />
+			<ObjectSet name="XMAS2014_IceGod" />
+			<ObjectSet name="XMAS2014_IceFence" />
+			<ObjectSet name="XMAS2014_Zutroy" />
+			<ObjectSet name="XMAS2014_MrPlow" />
+			<ObjectSet name="XMAS2014_PlowKing" />
+			<ObjectSet name="XMAS2014_PlowKingsPlow" />
+			<ObjectSet name="XMAS2014_FeverCabin" />
+			<ObjectSet name="XMAS2014_HomerFeverSnowman" />
+			<ObjectSet name="XMAS2014_BurnsFeverSnowman" />
+			<ObjectSet name="XMAS2014_TheYesGuy" />
+			<ObjectSet name="XMAS2014_HolidayTree" />
+			<ObjectSet name="XMAS2014_PresentDepot" />
+			<ObjectSet name="XMAS2014_ElfHome" />
+			<ObjectSet name="XMAS2014_HolidayTotemPole" />
+			<ObjectSet name="XMAS2014_SmallIsland1" />
+			<ObjectSet name="XMAS2014_SmallIsland2" />
+			<ObjectSet name="XMAS2014_SmallIsland3" />
+			<ObjectSet name="XMAS2014_GiuseppesWorkshop" />
+			<ObjectSet name="XMAS2014_CrateOfFireworks" />
+			<ObjectSet name="XMAS2014_PinwheelFirework" />
+			<ObjectSet name="XMAS2014_FireworksBarge" />
+			<ObjectSet name="XMAS2014_FirstEverChristmasTree" />
+			<ObjectSet name="XMAS2014_NativityScene" />
+			<ObjectSet name="XMAS2014_FestiveLightPlunger" />
+			<ObjectSet name="XMAS2014_ChristmasFloat" />
+			<ObjectSet name="XMAS2014_NorthPoleStationBundle" />
+			<ObjectSet name="XMAS2014_NorthPoleStation" />
+			<ObjectSet name="XMAS2014_NorthPoleMonorailExtension" />
+			<ObjectSet name="XMAS2014_NorthPoleMonorailExtension2" />
+			<ObjectSet name="XMAS2014_NorthPoleMonorailExtension3" />
+			<ObjectSet name="XMAS2014_NorthPoleMonorailExtension4" />
+			<ObjectSet name="XMAS2014_GiantSnowGlobe" />
+			<ObjectSet name="XMAS2014_MurderedSnowman" />
+			<ObjectSet name="XMAS2014_MarshmallowTree" />
+			<ObjectSet name="XMAS2014_LollipopFlowers" />
+			<ObjectSet name="XMAS2014_FestiveHotDrinkStand" />
+			<ObjectSet name="XMAS2014_IceTileBundle" />
+			<ObjectSet name="XMAS2014_Decorated_FrinksLab" />
+			<ObjectSet name="XMAS2014_Decorated_KrabappelApartment" />
+			<ObjectSet name="XMAS2014_Decorated_MuntzHouse" />
+			<ObjectSet name="XMAS2014_Decorated_VolcanoLair" />
+			<ObjectSet name="XMAS2014_Decorated_FrinksLab_Limited" />
+			<ObjectSet name="XMAS2014_Decorated_KrabappelApartment_Limited" />
+			<ObjectSet name="XMAS2014_Decorated_MuntzHouse_Limited" />
+			<ObjectSet name="XMAS2014_Decorated_VolcanoLair_Limited" />
+			<ObjectSet name="XMAS2014_Decorated_FestiveMansionOfSolidGold" />
+			<ObjectSet name="XMAS2014_Decorated_FestiveApusApartment" />
+			<ObjectSet name="XMAS2014_Decorated_FestiveBurnsManor" />
+			<ObjectSet name="XMAS2014_Decorated_FestiveCompound" />
+			<ObjectSet name="XMAS2014_Decorated_FestiveCrazyCatHouse" />
+			<ObjectSet name="XMAS2014_Decorated_FestiveSanjaysHouse" />
+			<ObjectSet name="XMAS2014_Decorated_FestiveWolfcastlesMansion" />
+			<ObjectSet name="XMAS2014_Decorated_FestiveHouseboat" />
+		</Category>
+	</Categories>
+	<Objects>
+		<ScriptObject name="XMAS2014ScriptObject" title="SET_Winter2014_name" icon="__XMAS2014_StoreConfig:Store:Icon__" buttonText="UI_GoTo" buttonColour="BD2B2BFF" infoButtonColour="FF7E00FF" infoIButtonColour="FFFFFFFF" script="XMAS2014_Scripts:EnterXMASCategory" recommendationColours="EventCategory" infoText="UI_ThreePanelInfoText_xmas" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtOneEnd">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StorePanel_Pt1_Visible" />
+			</Requirements>
+			<StorePositioningRule rule="__XMAS2014_StoreConfig:Store:Rule__" />
+		</ScriptObject>
+		<ScriptObject name="XMAS2014ScriptObject_Pt2" title="SET_Winter2014_name" icon="__XMAS2014_StoreConfig:Store:Icon_Pt2__" buttonText="UI_GoTo" buttonColour="BD2B2BFF" infoButtonColour="FF7E00FF" infoIButtonColour="FFFFFFFF" script="XMAS2014_Scripts:EnterXMASCategory" recommendationColours="EventCategory" infoText="UI_ThreePanelInfoText_xmas" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StorePanel_Pt2_Visible" />
+			</Requirements>
+			<StorePositioningRule rule="__XMAS2014_StoreConfig:Store:Rule_Pt2__" />
+		</ScriptObject>
+		<ObjectSet name="XMAS2014_GearPacks">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:GearPacks_Unlocked" />
+			</Requirements>
+			<Object id="46701" type="consumable" name="GunPowder_ONE" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+			<Object id="46702" type="consumable" name="GunPowder_TEN" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+			<Object id="46703" type="consumable" name="GunPowder_FIFTY" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+			<Object id="46704" type="consumable" name="GunPowder_HUNDRED" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_ElfCannon">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:ElfCannon_Unlocked" />
+			</Requirements>
+			<Object id="42200" type="building" name="ElfCannon" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_ElfPortal">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:ElfPortal_Unlocked" />
+			</Requirements>
+			<Object id="42517" type="building" name="ElfPortal" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SantasVillage">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne" />
+			</Requirements>
+			<Object id="75" type="building" name="SantasVillage" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SantasVillage_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne_Limited" />
+			</Requirements>
+			<Object id="75" type="building" name="SantasVillage" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartOneEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_FrinksLab">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne" />
+			</Requirements>
+			<Object id="35" type="consumable" name="Decorated_FrinksLab" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_FrinksLab_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne_Limited" />
+			</Requirements>
+			<Object id="35" type="consumable" name="Decorated_FrinksLab" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartOneEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_KrabappelApartment">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne" />
+			</Requirements>
+			<Object id="32" type="consumable" name="Decorated_KrabappelApartment" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_KrabappelApartment_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne_Limited" />
+			</Requirements>
+			<Object id="32" type="consumable" name="Decorated_KrabappelApartment" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartOneEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_MuntzHouse">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne" />
+			</Requirements>
+			<Object id="31" type="consumable" name="Decorated_MuntzHouse" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_MuntzHouse_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne_Limited" />
+			</Requirements>
+			<Object id="31" type="consumable" name="Decorated_MuntzHouse" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartOneEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_VolcanoLair">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne" />
+			</Requirements>
+			<Object id="36" type="consumable" name="Decorated_VolcanoLair" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_VolcanoLair_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne_Limited" />
+			</Requirements>
+			<Object id="36" type="consumable" name="Decorated_VolcanoLair" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartOneEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_ClausCo">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne" />
+			</Requirements>
+			<Object id="9005" type="building" name="ClausCo" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_ClausCo_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne_Limited" />
+			</Requirements>
+			<Object id="9005" type="building" name="ClausCo" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartOneEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_EggNogBar">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne" />
+			</Requirements>
+			<Object id="9003" type="building" name="EggNogBar" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_EggNogBar_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne_Limited" />
+			</Requirements>
+			<Object id="9003" type="building" name="EggNogBar" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartOneEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SantasWorkshop">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne" />
+			</Requirements>
+			<Object id="9001" type="building" name="SantasWorkshop" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SantasWorkshop_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartOne_Limited" />
+			</Requirements>
+			<Object id="9001" type="building" name="SantasWorkshop" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartOneEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_FestiveLawnBell">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_FestiveDecorationsPartA" />
+			</Requirements>
+			<Object id="9523" type="building" name="FestiveLawnBell" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_FestiveFancyLawnBell">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_FestiveDecorationsPartA" />
+			</Requirements>
+			<Object id="9520" type="building" name="FestiveFancyLawnBell" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_FestiveTrashcanFire">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_FestiveDecorationsPartA" />
+			</Requirements>
+			<Object id="9525" type="building" name="FestiveTrashcanFire" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_LampPostFestiveBell">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_FestiveDecorationsPartB" />
+			</Requirements>
+			<Object id="9517" type="building" name="LampPostFestiveBell" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_LampPostFestiveBow">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_FestiveDecorationsPartB" />
+			</Requirements>
+			<Object id="9516" type="building" name="LampPostFestiveBow" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_LampPostFestiveWreath">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_FestiveDecorationsPartB" />
+			</Requirements>
+			<Object id="9518" type="building" name="LampPostFestiveWreath" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_TheGrumple">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PreXmasVillains" />
+			</Requirements>
+			<Object id="7006" type="character" name="TheGrumple" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPreXmasVillansEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_EbenezerBurns">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PreXmasVillains" />
+			</Requirements>
+			<Object id="9006" type="consumable" name="EbenezerBurns" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPreXmasVillansEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Costingtons">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PreXmasCharacters" />
+			</Requirements>
+			<Object id="9002" type="building" name="Costingtons" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPreXmasCharactersEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SantaSuit">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PreXmasCharacters" />
+			</Requirements>
+			<Object id="9005" type="consumable" name="SantaSuit" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPreXmasCharactersEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SkiLift">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartTwo" />
+			</Requirements>
+			<Object id="42512" type="building" name="SkiLift" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SkiLift_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartTwo_Limited" />
+			</Requirements>
+			<Object id="42512" type="building" name="SkiLift" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_HappyElvesRide">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartTwo" />
+			</Requirements>
+			<Object id="9006" type="building" name="HappyElvesRide" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_HappyElvesRide_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartTwo_Limited" />
+			</Requirements>
+			<Object id="9006" type="building" name="HappyElvesRide" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_HelterShelter">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartTwo" />
+			</Requirements>
+			<Object id="9004" type="building" name="HelterShelter" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_HelterShelter_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartTwo_Limited" />
+			</Requirements>
+			<Object id="9004" type="building" name="HelterShelter" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SpringfieldSkatingRink">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartTwo" />
+			</Requirements>
+			<Object id="9007" type="building" name="SpringfieldSkatingRink" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SpringfieldSkatingRink_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartTwo_Limited" />
+			</Requirements>
+			<Object id="9007" type="building" name="SpringfieldSkatingRink" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SpringfieldMall">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartTwo" />
+			</Requirements>
+			<Object id="9008" type="building" name="SpringfieldMall" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SpringfieldMall_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_PartTwo_Limited" />
+			</Requirements>
+			<Object id="9008" type="building" name="SpringfieldMall" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingPartTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_KingWintersCave">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_KingWinter" />
+			</Requirements>
+			<Object id="42500" type="building" name="KingWintersCave" limitedTime="true" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_KingWintersCave_Limited">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_KingWinter_Limited" />
+			</Requirements>
+			<Object id="42500" type="building" name="KingWintersCave" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteen_KingWinter_Limited_End" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_IcePalace">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_IcePalace" />
+			</Requirements>
+			<Object id="42004" type="building" name="IcePalace" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteen_IcePalace_End" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_FestiveMansionOfSolidGold">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="46009" type="consumable" name="Decorated_FestiveMansionOfSolidGold" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SnowMonster">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="7004" type="character" name="SnowMonster" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SantasLittleHelperSnowdog">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="9509" type="building" name="SantasLittleHelperSnowdog" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SnowballIISnowcat">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="9510" type="building" name="SnowballIISnowcat" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_HomerSnowman">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="1201" type="building" name="HomerSnowman" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_LisaSnowman">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="1202" type="building" name="LisaSnowman" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_BartSnowman">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="1203" type="building" name="BartSnowman" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_MargeSnowman">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="1204" type="building" name="MargeSnowman" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_MaggieSnowman">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="1205" type="building" name="MaggieSnowman" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_DuffBeerTree">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="42504" type="building" name="DuffBeerTree" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_IceGod">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="9505" type="building" name="IceGod" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_IceFence">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_SnowIce" />
+			</Requirements>
+			<Object id="42513" type="building" name="IceFence" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingSnowIceEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Zutroy">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_ClassicEpisodes" />
+			</Requirements>
+			<Object id="44001" type="character" name="Zutroy" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_MrPlow">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_ClassicEpisodes" />
+			</Requirements>
+			<Object id="42" type="consumable" name="MrPlow" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_PlowKing">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_ClassicEpisodes" />
+			</Requirements>
+			<Object id="9008" type="consumable" name="PlowKing" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_PlowKingsPlow">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_ClassicEpisodes" />
+			</Requirements>
+			<Object id="9507" type="building" name="PlowKingsPlow" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_FeverCabin">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_ClassicEpisodes" />
+			</Requirements>
+			<Object id="42509" type="building" name="FeverCabin" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_HomerFeverSnowman">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_ClassicEpisodes" />
+			</Requirements>
+			<Object id="42510" type="building" name="HomerFeverSnowman" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_BurnsFeverSnowman">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_ClassicEpisodes" />
+			</Requirements>
+			<Object id="42511" type="building" name="BurnsFeverSnowman" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_TheYesGuy">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_HolidayEndGrabBag" />
+			</Requirements>
+			<Object id="7003" type="character" name="TheYesGuy" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_HolidayTree">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_HolidayEndGrabBag" />
+			</Requirements>
+			<Object id="1195" type="building" name="HolidayTree" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_PresentDepot">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_HolidayEndGrabBag" />
+			</Requirements>
+			<Object id="9514" type="building" name="PresentDepot" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_ElfHome">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_HolidayEndGrabBag" />
+			</Requirements>
+			<Object id="9515" type="building" name="ElfHome" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_HolidayTotemPole">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_HolidayEndGrabBag" />
+			</Requirements>
+			<Object id="9513" type="building" name="HolidayTotemPole" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SmallIsland1">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_HolidayEndGrabBag" />
+			</Requirements>
+			<Object id="42525" type="building" name="SmallIsland1" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SmallIsland2">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_HolidayEndGrabBag" />
+			</Requirements>
+			<Object id="42526" type="building" name="SmallIsland2" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_SmallIsland3">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_HolidayEndGrabBag" />
+			</Requirements>
+			<Object id="42527" type="building" name="SmallIsland3" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" />
+		</ObjectSet>
+		<ScriptObject name="NewYearsEve2014PromoScriptObject" title="EVENT_NewYears2014_name" icon="CrateOfFireworks_Menu" buttonText="UI_GoTo" buttonColour="BD2B2BFF" script="XMAS2014_Scripts:EnterNewYearsEve2014PromoCategory" recommendationColours="EventCategory" infoText="EVENT_NewYears2014_name" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenNewYearsEvePromoEnd">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StorePanel_NewYearsEve_Visible" />
+			</Requirements>
+		</ScriptObject>
+		<ObjectSet name="XMAS2014_GiuseppesWorkshop">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_NewYearsEve" />
+			</Requirements>
+			<Object id="24000" type="building" name="GiuseppesWorkshop" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenNewYearsEvePromoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_CrateOfFireworks">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_NewYearsEve" />
+			</Requirements>
+			<Object id="2703" type="building" name="CrateOfFireworks" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenNewYearsEvePromoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_PinwheelFirework">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_NewYearsEve" />
+			</Requirements>
+			<Object id="2702" type="building" name="PinwheelFirework" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenNewYearsEvePromoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_FireworksBarge">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_NewYearsEve" />
+			</Requirements>
+			<Object id="24501" type="building" name="FireworksBarge" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenNewYearsEvePromoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_ToyWorkshop">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:ToyWorkshop_Available" />
+			</Requirements>
+			<Object id="42000" type="building" name="ToyWorkshop" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<!-- Winter 2015 store items: Christmas skins, Christmas and winter decorations; on sale for the whole event -->
+		<ObjectSet name="XMAS2014_Decorated_FestiveApusApartment">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="46011" type="consumable" name="Decorated_FestiveApusApartment" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_FestiveBurnsManor">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="46005" type="consumable" name="Decorated_FestiveBurnsManor" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_FestiveCompound">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="46006" type="consumable" name="Decorated_FestiveCompound" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_FestiveCrazyCatHouse">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="46010" type="consumable" name="Decorated_FestiveCrazyCatHouse" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_FestiveSanjaysHouse">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="46008" type="consumable" name="Decorated_FestiveSanjaysHouse" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_FestiveWolfcastlesMansion">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="46007" type="consumable" name="Decorated_FestiveWolfcastlesMansion" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_Decorated_FestiveHouseboat">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="46012" type="consumable" name="Decorated_FestiveHouseboat" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_FirstEverChristmasTree">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="42505" type="building" name="FirstEverChristmasTree" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_NativityScene">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="42506" type="building" name="NativityScene" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_FestiveLightPlunger">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="42501" type="building" name="FestiveLightPlunger" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_ChristmasFloat">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="42503" type="building" name="ChristmasFloat" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_NorthPoleStationBundle">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:NorthPoleStationBundle_Available" />
+			</Requirements>
+			<Object id="188020" type="consumable" name="XMAS2017_NorthPoleStationBundle" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd"><!-- rebate as in XMAS2017 -->
+				<Rebate donuts="__XMAS2014_GameConfig:Rebates:NorthPoleStationBundle__" messageConfig="XMAS2016_RebateConfig:RebateMessage">
+					<StorePositioningRule rule="BlackFridayRebateRule" />
+				</Rebate>
+			</Object>
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_NorthPoleStation">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:NorthPoleStationPieces_Available" />
+			</Requirements>
+			<Object id="127012" type="building" name="NorthPoleStation" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_NorthPoleMonorailExtension">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:NorthPoleStationPieces_Available" />
+			</Requirements>
+			<Object id="188501" type="building" name="NorthPoleMonorailExtension" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_NorthPoleMonorailExtension2">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:NorthPoleStationPieces_Available" />
+			</Requirements>
+			<Object id="188522" type="building" name="NorthPoleMonorailExtension2" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_NorthPoleMonorailExtension3">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:NorthPoleStationPieces_Available" />
+			</Requirements>
+			<Object id="188523" type="building" name="NorthPoleMonorailExtension3" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_NorthPoleMonorailExtension4">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:NorthPoleStationPieces_Available" />
+			</Requirements>
+			<Object id="188524" type="building" name="NorthPoleMonorailExtension4" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_GiantSnowGlobe">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="127511" type="building" name="GiantSnowGlobe" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_MurderedSnowman">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="127510" type="building" name="MurderedSnowman" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_MarshmallowTree">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="127507" type="building" name="MarshmallowTree" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_LollipopFlowers">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="127506" type="building" name="LollipopFlowers" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_FestiveHotDrinkStand">
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="9521" type="building" name="FestiveHotDrinkStand" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_IceTileBundle"><!-- 5 ice tiles, as XMAS2021 sold them -->
+			<Requirements>
+				<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+			</Requirements>
+			<Object id="251405" type="consumable" name="IceTileBundle" limitedTime="true" limitedTimeEndDate="XMASTwentyFourteenPtTwoEnd" />
+		</ObjectSet>
+		<ObjectSet name="XMAS2014_ShatteredDreamsMysteryBox_Xmas"><!-- listed in the premium store; visible through XMAS2014_Requirements:ShatteredDonuts_Available -->
+			<Object id="992017" type="consumable" name="ShatteredDreamsMysteryBox_Xmas" limitedTime="true" limitedTimeEndDate="XMAS2014_ShatteredDreamsEnd" />
+		</ObjectSet>
+	</Objects>
+	<InitialBuildings>
+		<ObjectSet name="XMAS2014_ToyWorkshop" />
+	</InitialBuildings>
+	<Buildings>
+		<ObjectSet name="XMAS2014_SantasVillage" />
+		<ObjectSet name="XMAS2014_SantasVillage_Limited" />
+		<ObjectSet name="XMAS2014_Decorated_FrinksLab" />
+		<ObjectSet name="XMAS2014_Decorated_FrinksLab_Limited" />
+		<ObjectSet name="XMAS2014_Decorated_KrabappelApartment" />
+		<ObjectSet name="XMAS2014_Decorated_KrabappelApartment_Limited" />
+		<ObjectSet name="XMAS2014_Decorated_MuntzHouse" />
+		<ObjectSet name="XMAS2014_Decorated_MuntzHouse_Limited" />
+		<ObjectSet name="XMAS2014_Decorated_VolcanoLair" />
+		<ObjectSet name="XMAS2014_Decorated_VolcanoLair_Limited" />
+		<ObjectSet name="XMAS2014_ClausCo" />
+		<ObjectSet name="XMAS2014_ClausCo_Limited" />
+		<ObjectSet name="XMAS2014_EggNogBar" />
+		<ObjectSet name="XMAS2014_EggNogBar_Limited" />
+		<ObjectSet name="XMAS2014_SantasWorkshop" />
+		<ObjectSet name="XMAS2014_SantasWorkshop_Limited" />
+		<ObjectSet name="XMAS2014_Costingtons" />
+		<ObjectSet name="XMAS2014_HappyElvesRide" />
+		<ObjectSet name="XMAS2014_HappyElvesRide_Limited" />
+		<ObjectSet name="XMAS2014_HelterShelter" />
+		<ObjectSet name="XMAS2014_HelterShelter_Limited" />
+		<ObjectSet name="XMAS2014_SpringfieldSkatingRink" />
+		<ObjectSet name="XMAS2014_SpringfieldSkatingRink_Limited" />
+		<ObjectSet name="XMAS2014_SpringfieldMall" />
+		<ObjectSet name="XMAS2014_SpringfieldMall_Limited" />
+		<ObjectSet name="XMAS2014_IcePalace" />
+		<ObjectSet name="XMAS2014_Decorated_FestiveMansionOfSolidGold" />
+		<ObjectSet name="XMAS2014_GiuseppesWorkshop" />
+	</Buildings>
+	<Characters>
+		<ObjectSet name="XMAS2014_SantasVillage" />
+		<ObjectSet name="XMAS2014_SantasVillage_Limited" />
+		<ObjectSet name="XMAS2014_TheGrumple" />
+		<ObjectSet name="XMAS2014_EbenezerBurns" />
+		<ObjectSet name="XMAS2014_Costingtons" />
+		<ObjectSet name="XMAS2014_SantaSuit" />
+		<ObjectSet name="XMAS2014_SkiLift" />
+		<ObjectSet name="XMAS2014_SkiLift_Limited" />
+		<ObjectSet name="XMAS2014_KingWintersCave" />
+		<ObjectSet name="XMAS2014_KingWintersCave_Limited" />
+		<ObjectSet name="XMAS2014_SnowMonster" />
+		<ObjectSet name="XMAS2014_Zutroy" />
+		<ObjectSet name="XMAS2014_MrPlow" />
+		<ObjectSet name="XMAS2014_PlowKing" />
+		<ObjectSet name="XMAS2014_TheYesGuy" />
+		<ObjectSet name="XMAS2014_GiuseppesWorkshop" />
+	</Characters>
+	<Decorations>
+		<ObjectSet name="XMAS2014_FestiveLawnBell" />
+		<ObjectSet name="XMAS2014_FestiveFancyLawnBell" />
+		<ObjectSet name="XMAS2014_FestiveTrashcanFire" />
+		<ObjectSet name="XMAS2014_LampPostFestiveBell" />
+		<ObjectSet name="XMAS2014_LampPostFestiveBow" />
+		<ObjectSet name="XMAS2014_LampPostFestiveWreath" />
+		<ObjectSet name="XMAS2014_SkiLift" />
+		<ObjectSet name="XMAS2014_SkiLift_Limited" />
+		<ObjectSet name="XMAS2014_KingWintersCave" />
+		<ObjectSet name="XMAS2014_KingWintersCave_Limited" />
+		<ObjectSet name="XMAS2014_SantasLittleHelperSnowdog" />
+		<ObjectSet name="XMAS2014_SnowballIISnowcat" />
+		<ObjectSet name="XMAS2014_HomerSnowman" />
+		<ObjectSet name="XMAS2014_LisaSnowman" />
+		<ObjectSet name="XMAS2014_BartSnowman" />
+		<ObjectSet name="XMAS2014_MargeSnowman" />
+		<ObjectSet name="XMAS2014_MaggieSnowman" />
+		<ObjectSet name="XMAS2014_DuffBeerTree" />
+		<ObjectSet name="XMAS2014_IceGod" />
+		<ObjectSet name="XMAS2014_IceFence" />
+		<ObjectSet name="XMAS2014_PlowKingsPlow" />
+		<ObjectSet name="XMAS2014_FeverCabin" />
+		<ObjectSet name="XMAS2014_HomerFeverSnowman" />
+		<ObjectSet name="XMAS2014_BurnsFeverSnowman" />
+		<ObjectSet name="XMAS2014_HolidayTree" />
+		<ObjectSet name="XMAS2014_PresentDepot" />
+		<ObjectSet name="XMAS2014_ElfHome" />
+		<ObjectSet name="XMAS2014_HolidayTotemPole" />
+		<ObjectSet name="XMAS2014_SmallIsland1" />
+		<ObjectSet name="XMAS2014_SmallIsland2" />
+		<ObjectSet name="XMAS2014_SmallIsland3" />
+		<ObjectSet name="XMAS2014_CrateOfFireworks" />
+		<ObjectSet name="XMAS2014_PinwheelFirework" />
+		<ObjectSet name="XMAS2014_FireworksBarge" />
+	</Decorations>
+	<Premium>
+		<ObjectSet name="XMAS2014_KingWintersCave" />
+		<ObjectSet name="XMAS2014_KingWintersCave_Limited" />
+		<ObjectSet name="XMAS2014_SantasVillage" />
+		<ObjectSet name="XMAS2014_SantasVillage_Limited" />
+		<ObjectSet name="XMAS2014_ClausCo" />
+		<ObjectSet name="XMAS2014_ClausCo_Limited" />
+		<ObjectSet name="XMAS2014_EggNogBar" />
+		<ObjectSet name="XMAS2014_EggNogBar_Limited" />
+		<ObjectSet name="XMAS2014_SantasWorkshop" />
+		<ObjectSet name="XMAS2014_SantasWorkshop_Limited" />
+		<ObjectSet name="XMAS2014_FestiveTrashcanFire" />
+		<ObjectSet name="XMAS2014_TheGrumple" />
+		<ObjectSet name="XMAS2014_Costingtons" />
+		<ObjectSet name="XMAS2014_SantaSuit" />
+		<ObjectSet name="XMAS2014_SkiLift" />
+		<ObjectSet name="XMAS2014_SkiLift_Limited" />
+		<ObjectSet name="XMAS2014_HappyElvesRide" />
+		<ObjectSet name="XMAS2014_HappyElvesRide_Limited" />
+		<ObjectSet name="XMAS2014_HelterShelter" />
+		<ObjectSet name="XMAS2014_HelterShelter_Limited" />
+		<ObjectSet name="XMAS2014_SpringfieldSkatingRink" />
+		<ObjectSet name="XMAS2014_SpringfieldSkatingRink_Limited" />
+		<ObjectSet name="XMAS2014_SpringfieldMall" />
+		<ObjectSet name="XMAS2014_SpringfieldMall_Limited" />
+		<ObjectSet name="XMAS2014_Decorated_FestiveMansionOfSolidGold" />
+		<ObjectSet name="XMAS2014_SnowMonster" />
+		<ObjectSet name="XMAS2014_SantasLittleHelperSnowdog" />
+		<ObjectSet name="XMAS2014_SnowballIISnowcat" />
+		<ObjectSet name="XMAS2014_HomerSnowman" />
+		<ObjectSet name="XMAS2014_LisaSnowman" />
+		<ObjectSet name="XMAS2014_BartSnowman" />
+		<ObjectSet name="XMAS2014_MargeSnowman" />
+		<ObjectSet name="XMAS2014_MaggieSnowman" />
+		<ObjectSet name="XMAS2014_DuffBeerTree" />
+		<ObjectSet name="XMAS2014_IceGod" />
+		<ObjectSet name="XMAS2014_IceFence" />
+		<ObjectSet name="XMAS2014_Zutroy" />
+		<ObjectSet name="XMAS2014_MrPlow" />
+		<ObjectSet name="XMAS2014_FeverCabin" />
+		<ObjectSet name="XMAS2014_HomerFeverSnowman" />
+		<ObjectSet name="XMAS2014_BurnsFeverSnowman" />
+		<ObjectSet name="XMAS2014_TheYesGuy" />
+		<ObjectSet name="XMAS2014_HolidayTree" />
+		<ObjectSet name="XMAS2014_PresentDepot" />
+		<ObjectSet name="XMAS2014_ElfHome" />
+		<ObjectSet name="XMAS2014_HolidayTotemPole" />
+		<ObjectSet name="XMAS2014_SmallIsland1" />
+		<ObjectSet name="XMAS2014_SmallIsland3" />
+		<ObjectSet name="XMAS2014_Decorated_FrinksLab" />
+		<ObjectSet name="XMAS2014_Decorated_FrinksLab_Limited" />
+		<ObjectSet name="XMAS2014_PlowKing" />
+		<ObjectSet name="XMAS2014_PlowKingsPlow" />
+		<ObjectSet name="XMAS2014_Decorated_VolcanoLair" />
+		<ObjectSet name="XMAS2014_Decorated_VolcanoLair_Limited" />
+		<ObjectSet name="XMAS2014_Decorated_MuntzHouse" />
+		<ObjectSet name="XMAS2014_Decorated_MuntzHouse_Limited" />
+		<ObjectSet name="XMAS2014_Decorated_KrabappelApartment" />
+		<ObjectSet name="XMAS2014_Decorated_KrabappelApartment_Limited" />
+		<ObjectSet name="XMAS2014_EbenezerBurns" />
+		<ObjectSet name="XMAS2014_GiuseppesWorkshop" />
+		<ObjectSet name="XMAS2014_CrateOfFireworks" />
+		<ObjectSet name="XMAS2014_PinwheelFirework" />
+		<ObjectSet name="XMAS2014_FireworksBarge" />
+	</Premium>
+</StoreMenuIncludes>

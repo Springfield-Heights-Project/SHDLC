@@ -1,6 +1,49 @@
 ﻿<QuestPackage>
+	<MasterList>
+		<DataID id="53200" name="JingleBellWreck01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53201" name="JingleBellWreck02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53202" name="JingleBellWreck03" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53203" name="JingleBellWreck04" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53204" name="JingleBellWreck05" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53205" name="JingleBellWreck06" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53206" name="JingleBellWreck07" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53207" name="JingleBellWreck08" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53208" name="JingleBellWreck09" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53209" name="JingleBellWreck10" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53210" name="JingleBellWreck11" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53211" name="JingleBellWreck12" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53212" name="JingleBellWreck13" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53213" name="JingleBellWreck14" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53214" name="JingleBellWreck15" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53215" name="SantasList01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53216" name="SantasList02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53217" name="SantasList03" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53218" name="SantasList04" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53219" name="SantasList05" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53220" name="SantasList06" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53222" name="RedirectingFeds" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53223" name="PixiePlight" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53224" name="GreenIsGoodGreenWorks01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53225" name="GreenIsGoodGreenWorks02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53301" name="FirstFedsFound" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53302" name="XMAS2014PrestigeCycle_Pt1" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53303" name="XMAS2014_Pt1_DailyBonusElfCheck" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53400" name="ChristmasFloat" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53402" name="APunchBelowtheBell" onDeprecated="delete" />
+		<DataID id="53403" name="ThisGodBroughtToYouBy" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53404" name="TakingthePlunge" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53405" name="FirstEverChristmasTree" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53406" name="BadToTheBone" />
+		<DataID id="53407" name="OurHomeandNativityLand" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53408" name="FrostyTheHitman" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53409" name="Part1_PrizeTrackComplete" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53410" name="GhostofChristmasPast" />
+		<DataID id="53499" name="IsJingleBellWreck01Started" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53500" name="IsJingleBellWreck01Complete" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+	</MasterList>
 	<Quest id="53200" name="JingleBellWreck01" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime|FeatureUnlock" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="MyPad" />
@@ -14,7 +57,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53201" name="JingleBellWreck02" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime|FeatureUnlock" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck01" />
@@ -28,7 +72,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53202" name="JingleBellWreck03" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime|FeatureUnlock" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck02" />
@@ -42,7 +87,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53203" name="JingleBellWreck04" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck03" />
@@ -54,7 +100,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53204" name="JingleBellWreck05" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck04" />
@@ -67,7 +114,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53205" name="JingleBellWreck06" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck05" />
@@ -79,7 +127,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53206" name="JingleBellWreck07" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck06" />
@@ -92,7 +141,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53207" name="JingleBellWreck08" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck07" />
@@ -105,7 +155,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53208" name="JingleBellWreck09" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck08" />
@@ -117,7 +168,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53209" name="JingleBellWreck10" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck09" />
@@ -129,7 +181,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53210" name="JingleBellWreck11" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck10" />
@@ -142,7 +195,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53211" name="JingleBellWreck12" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck11" />
@@ -166,12 +220,13 @@
 				<Job name="MakeTrainSets" />
 				<Job name="MakeKaraokeSystems" />
 			</Objective>
-			<Objective type="complete job" character="Xmas014_Elf" job="MakeToys" quantity="100" progress="quest" GoToEnabled="false" />
+			<Objective type="collect custom expression" expression="ElfToysMade" amount="100" progress="quest" showProgress="true" showProgressAsQuantity="true" GoToEnabled="false" textpoolName="QST_JingleBellWreck12_2_obj_2" /><!-- counts all four per-skin Make Toys jobs -->
 		</Objectives>
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53212" name="JingleBellWreck13" tags="eventquest" icon="Homer_Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck12" />
@@ -184,7 +239,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53213" name="JingleBellWreck14" tags="eventquest" icon="Homer_Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck13" />
@@ -197,7 +253,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53214" name="JingleBellWreck15" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck14" />
@@ -208,9 +265,11 @@
 		</Objectives>
 		<EndScript package="XMAS2014_Scripts_Pt1" name="JingleBellWreck15_End" />
 		<Reward Presents="100" xp="10" />
+		<EndOfQuestline /><!-- last quest of the main line -->
 	</Quest>
 	<Quest id="53215" name="SantasList01" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck03" />
@@ -225,7 +284,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53216" name="SantasList02" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="SantasList01" />
@@ -239,7 +299,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53217" name="SantasList03" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="SantasList02" />
@@ -252,7 +313,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53218" name="SantasList04" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="SantasList03" />
@@ -265,7 +327,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53219" name="SantasList05" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="SantasList04" />
@@ -278,7 +341,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53220" name="SantasList06" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="SantasList05" />
@@ -289,9 +353,11 @@
 			</Objective>
 		</Objectives>
 		<Reward Presents="100" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53222" name="RedirectingFeds" tags="eventquest" icon="FederalAgent">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="variable" variable="FirstFed_Sent" />
@@ -301,9 +367,11 @@
 			<Objective type="tap character" character="FederalAgent" quantity="3" progress="quest" />
 		</Objectives>
 		<Reward Presents="100" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53223" name="PixiePlight" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="JingleBellWreck09" />
@@ -313,21 +381,24 @@
 			<Objective type="collect custom expression" expression="FedSentSocialCount" amount="3" progress="quest" reqType="friend" GoToBehaviour="script" GoToScript="MiscScripts:GoToFrinksTown" />
 		</Objectives>
 		<Reward Presents="100" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53224" name="GreenIsGoodGreenWorks01" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="SantasList01" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts_Pt1" name="GreenIsGoodGreenWorks01_Start" />
 		<Objectives>
-			<Objective type="complete job" character="Xmas014_Elf" job="MakeToys" quantity="20" progress="quest" GoToEnabled="false" />
+			<Objective type="collect custom expression" expression="ElfToysMade" amount="20" progress="quest" showProgress="true" showProgressAsQuantity="true" GoToEnabled="false" textpoolName="QST_GreenIsGoodGreenWorks01_2_obj_1" /><!-- counts all four per-skin Make Toys jobs -->
 		</Objectives>
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53225" name="GreenIsGoodGreenWorks02" tags="eventquest" icon="Santa">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="quest" quest="GreenIsGoodGreenWorks01" />
@@ -335,9 +406,10 @@
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts_Pt1" name="GreenIsGoodGreenWorks02_Start" />
 		<Objectives>
-			<Objective type="complete job" character="Xmas014_Elf" job="MakeToys" quantity="50" progress="quest" GoToEnabled="false" />
+			<Objective type="collect custom expression" expression="ElfToysMade" amount="50" progress="quest" showProgress="true" showProgressAsQuantity="true" GoToEnabled="false" textpoolName="QST_GreenIsGoodGreenWorks02_2_obj_1" /><!-- counts all four per-skin Make Toys jobs -->
 		</Objectives>
 		<Reward Presents="100" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53301" name="FirstFedsFound" tags="dummy" repeatable="true">
 		<Requirements>
@@ -352,7 +424,8 @@
 		</Objectives>
 	</Quest>
 	<Quest id="53302" name="XMAS2014PrestigeCycle_Pt1" repeatable="true" icon="Present" reqType="any" textpoolName="QST_XMas2014Prestige_1_name">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem8__" />
 		</Requirements>
@@ -369,7 +442,8 @@
 		<EndScript package="XMAS2014_Scripts_Pt1" name="AwardDailyBonusElf" />
 	</Quest>
 	<Quest id="53400" name="ChristmasFloat" icon="Present">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem1__" />
@@ -382,7 +456,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53408" name="FrostyTheHitman" tags="eventquest" icon="Present">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="5" />
 			<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem2__" />
@@ -393,6 +468,7 @@
 		</Objectives>
 		<EndScript package="XMAS2014_Scripts_Pt1" name="FrostyTheHitman_End" />
 		<Reward Presents="100" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53402" name="APunchBelowtheBell" icon="Present">
 		<Requirements>
@@ -409,7 +485,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53403" name="ThisGodBroughtToYouBy" icon="Present">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem4__" />
@@ -423,7 +500,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53404" name="TakingthePlunge" icon="Present">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem5__" />
@@ -437,7 +515,8 @@
 		<Reward Presents="100" xp="10" />
 	</Quest>
 	<Quest id="53405" name="FirstEverChristmasTree" icon="Present">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem6__" />
@@ -460,9 +539,11 @@
 			<Objective type="tap character" character="BonestormSanta" quantity="1" progress="quest" />
 		</Objectives>
 		<Reward money="100" xp="10" />
+		<EndOfQuestline />
 	</Quest>
 	<Quest id="53407" name="OurHomeandNativityLand" icon="Present">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="6" />
 			<Requirement type="special currency" currency="Presents" amount="__XMAS2014_GameConfig:Part1Prizes:RequireAmountItem8__" />

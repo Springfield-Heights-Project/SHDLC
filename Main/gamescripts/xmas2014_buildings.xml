@@ -1,4 +1,9 @@
 ﻿<Buildings>
+	<MasterList>
+		<DataID id="42000" name="ToyWorkshop" />
+		<DataID id="42003" name="SequelStop" />
+		<DataID id="42004" name="IcePalace" />
+	</MasterList>
 	<BuildingDefaults>
 		<LoadBuilding value="true" />
 		<Sell money="0.25" donuts="25" allowed="true" />
@@ -14,9 +19,9 @@
 			<Requirement type="level" level="5" hideFromInfo="true" />
 			<Requirement type="quest" quest="MyPad" hideFromInfo="true" />
 		</Requirements>
-		<BuildTime time="6s" />
+		<BuildTime time="12h" />
 		<Sell allowed="false" storeoverride="true" />
-		<Cost donuts="50" />
+		<Cost money="2000" />
 		<Group name="PaysTaxes" />
 		<Job id="45254" name="MakingToysForUngratefulKids" time="24h">
 			<Reward money="500" xp="45" />

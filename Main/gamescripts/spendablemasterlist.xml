@@ -198,13 +198,10 @@
 		</Package>
 		<Package name="XMAS2014_Spendables" rangeFrom="230" rangeTo="232"></Package>
 		<Package name="XMAS2014_Spendables_Pt1" rangeFrom="233" rangeTo="235">
-			<DataID id="233" name="Presents" onDeprecated="delete" enabled="FLAG_XMAS2014" />
+			<Include path="XMAS2014_Spendables_Pt1.xml:SpendableCurrencies:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Spendables_Pt2" rangeFrom="236" rangeTo="239">
-			<DataID id="236" name="ElfBerries" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="237" name="FullBottles" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="238" name="GunPowder" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="239" name="XMAS2014Score" onDeprecated="delete" enabled="FLAG_XMAS2014" />
+			<Include path="XMAS2014_Spendables_Pt2.xml:SpendableCurrencies:MasterList" />
 		</Package>
 		<Package name="MoneyMountain_Spendables" rangeFrom="240" rangeTo="241">
 			<DataID id="240" name="MoneyMountainDollars" />

@@ -236,10 +236,15 @@
 	<Consumable id="992017" name="ShatteredDreamsMysteryBox_Xmas" textpoolName="CON_ShatteredDreamsMysteryBox_name" textpoolDesc="CON_SDMB_Xmas_desc" preview="true" type="PrizeBox" icon="ICO_STOR_Single_ShatteredDreams_MysteryBox" attributes="SDMB_GameConfig:SDMB_Xmas_MysteryBoxGeneralConfig">
 		<VisibilityRequirements>
 			<Requirement type="conditional" logic="OR">
-				<Requirement type="quest" quest="BalderdashingAllTheWay_15" />
-				<Requirement type="time" start="XMAS2017_EndDate" />
+				<Requirement type="conditional" logic="AND">
+					<Requirement type="conditional" logic="OR">
+						<Requirement type="quest" quest="BalderdashingAllTheWay_15" />
+						<Requirement type="time" start="XMAS2017_EndDate" />
+					</Requirement>
+					<Requirement type="time" end="XMAS2017_ShatteredDreamsEnd" triggerEvent="true" />
+				</Requirement>
+				<Requirement type="reqList" location="XMAS2014_Requirements:ShatteredDonuts_Available" />
 			</Requirement>
-			<Requirement type="time" end="XMAS2017_ShatteredDreamsEnd" triggerEvent="true" />
 		</VisibilityRequirements>
 		<Sell allowed="false" />
 		<Cost ShatteredToken="1" />

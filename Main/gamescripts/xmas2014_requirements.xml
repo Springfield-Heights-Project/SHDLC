@@ -1,0 +1,154 @@
+<Requirements>
+	<!-- Event store category: Part 1 after JingleBellWreck01 is done, or anytime during Part 2 -->
+	<StoreCategory_Unlocked>
+		<Requirement type="level" level="6" />
+		<Requirement type="time" start="XMASTwentyFourteenPtOneStart" end="XMASTwentyFourteenPtTwoEnd" triggerEvent="true" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="conditional" logic="AND">
+				<Requirement type="variable" variable="XMAS2014_Pt1" />
+				<Requirement type="quest" quest="JingleBellWreck01" />
+			</Requirement>
+			<Requirement type="variable" variable="XMAS2014_Pt2" />
+		</Requirement>
+	</StoreCategory_Unlocked>
+	<!-- One-panel store shortcuts recommended by the event scripts -->
+	<ToyWorkshop_Available>
+		<Requirement type="time" start="XMASTwentyFourteenPtOneStart" end="XMASTwentyFourteenPtTwoEnd" triggerEvent="true" />
+		<Requirement type="quest started" quest="JingleBellWreck01" />
+	</ToyWorkshop_Available>
+	<StorePanel_Pt1_Visible>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="variable" variable="XMAS2014_Pt1" />
+		<Requirement type="time" end="XMASTwentyFourteenPtOneEnd" triggerEvent="true" />
+	</StorePanel_Pt1_Visible>
+	<StorePanel_Pt2_Visible>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="variable" variable="XMAS2014_Pt2" />
+		<Requirement type="time" start="XMASTwentyFourteenPtTwoStart" end="XMASTwentyFourteenPtTwoEnd" triggerEvent="true" />
+	</StorePanel_Pt2_Visible>
+	<StorePanel_NewYearsEve_Visible>
+		<Requirement type="reqList" location="XMAS2014_Requirements:Merchandising_NewYearsEve" />
+	</StorePanel_NewYearsEve_Visible>
+	<!-- Event items -->
+	<ElfPortal_Unlocked>
+		<Requirement type="level" level="6" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="conditional" logic="AND">
+				<Requirement type="variable" variable="XMAS2014_Pt1" />
+				<Requirement type="quest started" quest="JingleBellWreck03" />
+			</Requirement>
+			<Requirement type="variable" variable="XMAS2014_Pt2" />
+		</Requirement>
+	</ElfPortal_Unlocked>
+	<ElfCannon_Unlocked>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="variable" variable="XMAS2014_Pt2" />
+		<Requirement type="quest started" quest="OCannonbaum01" />
+	</ElfCannon_Unlocked>
+	<GearPacks_Unlocked>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenPtTwoStart" end="XMASTwentyFourteenPtTwoEnd" triggerEvent="true" />
+	</GearPacks_Unlocked>
+	<!-- Merchandising windows -->
+	<Merchandising_PartOne>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" end="XMASTwentyFourteenMerchandisingPartOneNotLimitedEnd" triggerEvent="true" />
+	</Merchandising_PartOne>
+	<Merchandising_PartOne_Limited>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenMerchandisingPartOneLimitedStart" end="XMASTwentyFourteenMerchandisingPartOneEnd" triggerEvent="true" />
+	</Merchandising_PartOne_Limited>
+	<Merchandising_FestiveDecorationsPartA>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAStart" end="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAEnd" triggerEvent="true" />
+	</Merchandising_FestiveDecorationsPartA>
+	<Merchandising_FestiveDecorationsPartB>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBStart" end="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBEnd" triggerEvent="true" />
+	</Merchandising_FestiveDecorationsPartB>
+	<Merchandising_PreXmasVillains>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenMerchandisingPreXmasVillansStart" end="XMASTwentyFourteenMerchandisingPreXmasVillansEnd" triggerEvent="true" />
+	</Merchandising_PreXmasVillains>
+	<Merchandising_PreXmasCharacters>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenMerchandisingPreXmasCharactersStart" end="XMASTwentyFourteenMerchandisingPreXmasCharactersEnd" triggerEvent="true" />
+	</Merchandising_PreXmasCharacters>
+	<Merchandising_PartTwo>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenMerchandisingPartTwoStart" end="XMASTwentyFourteenMerchandisingPartTwoNotLimitedEnd" triggerEvent="true" />
+	</Merchandising_PartTwo>
+	<Merchandising_PartTwo_Limited>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenMerchandisingPartTwoLimitedStart" end="XMASTwentyFourteenMerchandisingPartTwoEnd" triggerEvent="true" />
+	</Merchandising_PartTwo_Limited>
+	<Merchandising_SnowIce>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenMerchandisingSnowIceStart" end="XMASTwentyFourteenMerchandisingSnowIceEnd" triggerEvent="true" />
+	</Merchandising_SnowIce>
+	<Merchandising_ClassicEpisodes>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenMerchandisingClassicEpisodesStart" end="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" triggerEvent="true" />
+	</Merchandising_ClassicEpisodes>
+	<Merchandising_HolidayEndGrabBag>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenMerchandisingHolidayEndGrabBagStart" end="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" triggerEvent="true" />
+	</Merchandising_HolidayEndGrabBag>
+	<Merchandising_IcePalace>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteen_IcePalace_Start" end="XMASTwentyFourteen_IcePalace_End" triggerEvent="true" />
+	</Merchandising_IcePalace>
+	<Merchandising_KingWinter>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteen_KingWinter_Start" end="XMASTwentyFourteen_KingWinter_End" triggerEvent="true" />
+		<Requirement type="config" key="XMAS2014_GameConfig:Store:XMASTwentyFourteen_KingWinter_Enabled" value="1" />
+	</Merchandising_KingWinter>
+	<Merchandising_KingWinter_Limited>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteen_KingWinter_Limited_Start" end="XMASTwentyFourteen_KingWinter_Limited_End" triggerEvent="true" />
+		<Requirement type="config" key="XMAS2014_GameConfig:Store:XMASTwentyFourteen_KingWinter_Enabled" value="1" />
+	</Merchandising_KingWinter_Limited>
+	<Merchandising_NewYearsEve>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="time" start="XMASTwentyFourteenNewYearsEvePromoStart" end="XMASTwentyFourteenNewYearsEvePromoEnd" triggerEvent="true" />
+	</Merchandising_NewYearsEve>
+	<!-- North Pole Station: the bundle (station + 4 monorail extensions) only while the player has none of its pieces; after that the pieces are sold separately -->
+	<NorthPoleStationBundle_Available>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="building owned" building="NorthPoleStation" not="true" />
+		<Requirement type="building" building="NorthPoleStation" not="true" />
+		<Requirement type="building owned" building="NorthPoleMonorailExtension" not="true" />
+		<Requirement type="building" building="NorthPoleMonorailExtension" not="true" />
+		<Requirement type="building owned" building="NorthPoleMonorailExtension2" not="true" />
+		<Requirement type="building" building="NorthPoleMonorailExtension2" not="true" />
+		<Requirement type="building owned" building="NorthPoleMonorailExtension3" not="true" />
+		<Requirement type="building" building="NorthPoleMonorailExtension3" not="true" />
+		<Requirement type="building owned" building="NorthPoleMonorailExtension4" not="true" />
+		<Requirement type="building" building="NorthPoleMonorailExtension4" not="true" />
+		<Requirement type="consumableCount" name="XMAS2017_NorthPoleStationBundle" requireCountMin="1" not="true" />
+	</NorthPoleStationBundle_Available>
+	<NorthPoleStationPieces_Available>
+		<Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="building owned" building="NorthPoleStation" />
+			<Requirement type="building" building="NorthPoleStation" />
+			<Requirement type="building owned" building="NorthPoleMonorailExtension" />
+			<Requirement type="building" building="NorthPoleMonorailExtension" />
+			<Requirement type="building owned" building="NorthPoleMonorailExtension2" />
+			<Requirement type="building" building="NorthPoleMonorailExtension2" />
+			<Requirement type="building owned" building="NorthPoleMonorailExtension3" />
+			<Requirement type="building" building="NorthPoleMonorailExtension3" />
+			<Requirement type="building owned" building="NorthPoleMonorailExtension4" />
+			<Requirement type="building" building="NorthPoleMonorailExtension4" />
+			<Requirement type="consumableCount" name="XMAS2017_NorthPoleStationBundle" requireCountMin="1" />
+		</Requirement>
+	</NorthPoleStationPieces_Available>
+	<!-- the Xmas Shattered Dreams box: from the end of ProjectAfterParty13 (or the end of Part 2) until XMAS2014_ShatteredDreamsEnd, like Thanksgiving2015 -->
+	<ShatteredDonuts_Available>
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="quest" quest="ProjectAfterParty13" />
+			<Requirement type="time" start="XMASTwentyFourteenPtTwoEnd" end="XMAS2014_ShatteredDreamsEnd" triggerEvent="true" />
+		</Requirement>
+		<Requirement type="time" end="XMAS2014_ShatteredDreamsEnd" triggerEvent="true" />
+	</ShatteredDonuts_Available>
+</Requirements>

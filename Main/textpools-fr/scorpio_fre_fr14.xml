@@ -457,6 +457,15 @@ Félicitations !</item>
     <item suffix="blackfriday2021_title">Black Friday 2021</item>
     <item suffix="blackfriday2022_title">Black Friday 2022</item>
     <item suffix="blackfriday2023_title">Black Friday 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Les Boîtes mystères du Black Friday sont désormais disponibles dans la Boutique ! Dépensez vos Jetons en or à raison d'1 Jeton par boîte jusqu'au 31 décembre.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Les Boîtes mystères du Black Friday sont là !</item>
+    <item suffix="blackfriday2026_boxeslocked">Débloqué le 27 novembre !</item>
+    <item suffix="blackfriday2026_boxespreview_body">Découvrez les Boîtes mystères dans la Boutique dès maintenant et dépensez vos Jetons en or à partir du 27 novembre !</item>
+    <item suffix="blackfriday2026_boxespreview_title">Boîtes mystères du Black Friday</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Accomplissez jusqu'à 5 Tâches quotidiennes exclusives par jour pour gagner des Jetons en or : les dernières en rapportent encore plus ! Réinitialisation chaque jour à minuit.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Événement Black Friday débloqué !</item>
+    <item suffix="blackfriday2026_storeinfo">Gagnez des Jetons en or grâce aux Tâches quotidiennes et dépensez-les dans des Boîtes mystères !</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday_shortcutinfo">Promo Black Friday !</item>
     <item suffix="blackfridaydealin">Offre Black Friday :</item>
     <item suffix="blackhistory_24hourexpiry_text">Histoire des Noirs se termine dans {1} h {2} min ! Allez ! Vous avez encore du temps pour finir !</item>
@@ -1574,11 +1583,13 @@ Inscrivez-vous maintenant, ou tapotez la touche Retour pour continuer.</item>
     <item suffix="feb2014_wheel_youwon">Objet placé dans l'Inventaire :</item>
     <item suffix="feds_floatingtext">Adieu à l'Agent fédéral appelé par {0} !</item>
     <item suffix="fedsbutton_systemmessage">Tapoter bouton FBI pour appeler un Agent dans une autre ville. Gagnez un bonus !</item>
+    <item suffix="fedsbutton_tip">Tapoter bouton FBI pour appeler un Agent dans une autre ville.</item>
     <item suffix="fedscleared_systemmessage">Le FBI est parti, votre ville ne craint plus rien. Pour l'instant…</item>
     <item suffix="fedsfull_body">Cette ville grouille d'agents fédéraux ! Revenez plus tard ou appelez le FBI ailleurs !</item>
     <item suffix="fedsfull_title">Trop d'agents fédéraux !</item>
     <item suffix="fedsintown_systemmessage">Un ami a envoyé des agents dans votre ville ! Tapotez-les pour les faire partir.</item>
     <item suffix="fedsinvestigating_systemmessage">Le FBI enquête sur l'immigration illégale.</item>
+    <item suffix="fedsinvestigating_label">Agents FBI restants :</item>
     <item suffix="fedsredirect_systemmessage">Mieux vaut leur indiquer la ville de quelqu'un d'autre.</item>
     <item suffix="fertilizer_plural">Fertilisants</item>
     <item suffix="fertilizer_singular">Fertilisant</item>
@@ -5520,8 +5531,8 @@ Complétez chaque événement pour en révéler une autre !</item>
     <item suffix="stateofdespair_title">État désespéré</item>
     <item suffix="statues">Statues</item>
     <item suffix="statustitletext_name">Attaquer </item>
-    <item suffix="statustitletext_pt2_ptone">Hiver 2014 - Prix Partie 2</item>
-    <item suffix="statustitletext_ptone">Hiver 2014 - Prix Partie 1</item>
+    <item suffix="statustitletext_pt2_ptone">Hiver 2026 - Prix Partie 2</item>
+    <item suffix="statustitletext_ptone">Hiver 2026 - Prix Partie 1</item>
     <item suffix="steaster_promopanel_gilbubble">Il y aura désormais deux jardiniers à Springfield : un écossais et un irlandais. Je ne vois pas comment ça pourrait mal tourner !</item>
     <item suffix="stonecutters_friendaction">Caméras de surveillance</item>
     <item suffix="stonecutters_friendtip">Tapotez sur les bâtiments pour espionner vos amis et gagner des emblèmes !</item>
@@ -8204,7 +8215,7 @@ BRAVO, CONTINUEZ COMME ÇA !</item>
     <item suffix="xmas2014_prizes_pt2_countdown">Attrapez-les tant que vous le pouvez ! Fin de l'événement dans :</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Collectez des cloches chez vos amis !</item>
     <item suffix="xmas2014_spawnselves">Lutins</item>
-    <item suffix="xmas2014_title">Hiver 2014</item>
+    <item suffix="xmas2014_title">Hiver 2026</item>
     <item suffix="xmas2014calender_datelocked">Revenez un autre jour…</item>
     <item suffix="xmas2014calender_dec03">Déblocage : 3 décembre</item>
     <item suffix="xmas2014calender_dec04">Déblocage : 4 décembre</item>
@@ -8227,13 +8238,13 @@ BRAVO, CONTINUEZ COMME ÇA !</item>
     <item suffix="xmas2014guidepanel2_panelone">Tapotez les lutins teufeurs pour les embouteiller, puis "déportez-les" au canon !</item>
     <item suffix="xmas2014guidepanel2_panelthree">Accumulez les cloches de lutin pour glaner de super prix !</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Collectez des engrenages pour optimiser votre canon !</item>
-    <item suffix="xmas2014guidepanel2_tip">Fin de l'événement : 14 janv. Aurez-vous collecté assez de cloches ?</item>
-    <item suffix="xmas2014guidepanel2_title">Hiver 2014 - Guide Partie 2</item>
+    <item suffix="xmas2014guidepanel2_tip">Fin de l'événement : 18 janv. Aurez-vous collecté assez de cloches ?</item>
+    <item suffix="xmas2014guidepanel2_title">Hiver 2026 - Guide Partie 2</item>
     <item suffix="xmas2014guidepanel_panelone">Créez des cadeaux de Noël dans la fabrique de jouets.</item>
     <item suffix="xmas2014guidepanel_panelthree">Gagnez de super cadeaux de Noël que les enfants auront déjà oubliés d'ici la nouvelle année.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Terminez les tâches de la liste pour gagner des prix et cadeaux.</item>
     <item suffix="xmas2014guidepanel_tip">Fin de la Partie 1 : 24 déc. Vos cadeaux seront-ils tous prêts ?</item>
-    <item suffix="xmas2014guidepanel_title">Hiver 2014 - Guide Partie 1</item>
+    <item suffix="xmas2014guidepanel_title">Hiver 2026 - Guide Partie 1</item>
     <item suffix="xmas2014prestige_pt1_footer">Donuts gratuits pour 2 000 cadeaux collectés !</item>
     <item suffix="xmas2014prestige_pt1_title">C'est Noël !</item>
     <item suffix="xmas2014prestige_pt1_topstart">Tapotez pour révéler un, deux ou trois donuts !</item>
@@ -8785,14 +8796,5 @@ BRAVO, CONTINUEZ COMME ÇA !</item>
     <item suffix="zombiecurrency_singular">Cerveau</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Débloque 325 points GAM !</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Événement Black Friday débloqué !</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Accomplissez jusqu'à 5 Tâches quotidiennes exclusives par jour pour gagner des Jetons en or : les dernières en rapportent encore plus ! Réinitialisation chaque jour à minuit.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Boîtes mystères du Black Friday</item>
-    <item suffix="blackfriday2026_boxespreview_body">Découvrez les Boîtes mystères dans la Boutique dès maintenant et dépensez vos Jetons en or à partir du 27 novembre !</item>
-    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Gagnez des Jetons en or grâce aux Tâches quotidiennes et dépensez-les dans des Boîtes mystères !</item>
-    <item suffix="blackfriday2026_boxesavailable_title">Les Boîtes mystères du Black Friday sont là !</item>
-    <item suffix="blackfriday2026_boxesavailable_body">Les Boîtes mystères du Black Friday sont désormais disponibles dans la Boutique ! Dépensez vos Jetons en or à raison d'1 Jeton par boîte jusqu'au 31 décembre.</item>
-    <item suffix="blackfriday2026_boxeslocked">Débloqué le 27 novembre !</item>
   </group>
 </sbtp>

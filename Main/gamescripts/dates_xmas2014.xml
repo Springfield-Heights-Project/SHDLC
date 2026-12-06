@@ -1,193 +1,194 @@
 ﻿<Dates>
-	<Date name="XMASTwentyFourteenPtOneStart" date="2014-01-07 8:00" />
-	<Date name="JingleBellWreckPtThirteenStart" date="2014-12-23 8:00" />
-	<Date name="XMASTwentyFourteenPtOneEnd" date="2014-12-24 17:00" />
-	<Date name="XMASTwentyFourteenPtTwoStart" date="2014-12-24 17:00" />
-	<Date name="XMASTwentyFourteenPtTwoEnd" date="2014-01-18 17:00" />
-	<Date name="XMASTwentyFourteenPlayPtTwoPN" date="2014-12-24 0:00" />
-	<Date name="XMASDayTwentyFourteenStart" date="2014-12-25 8:00" />
-	<Date name="XMASDayTwentyFourteenEnd" date="2014-12-26 8:00" />
-	<Date name="XMASTwentyFourteenPortalTwoUnlock" date="2014-12-03 8:00" />
-	<Date name="XMASTwentyFourteenPtTwoPrizeTrackEnd" date="2015-01-13 17:00" />
-	<Date name="XMASTwentyFourteenNerdEnd" date="2013-12-08 8:00" />
-	<Date name="XMASTwentyFourteenZutroyWarning" date="2014-12-24 2:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPartOneStart" date="2013-12-02 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPartOneThreePanelEnd" date="2013-12-10 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPartOneNotLimitedEnd" date="2013-12-19 7:59" />
-	<Date name="XMASTwentyFourteenMerchandisingPartOneLimitedStart" date="2013-12-19 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPartOneEnd" date="2013-12-24 17:00" />
-	<Date name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAStart" date="2013-12-02 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAEnd" date="2013-12-23 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBStart" date="2013-12-24 17:00" />
-	<Date name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBEnd" date="2014-01-13 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPreXmasVillansStart" date="2013-12-12 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPreXmasVillansEnd" date="2013-12-19 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPreXmasCharactersStart" date="2013-12-19 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPreXmasCharactersEnd" date="2013-12-27 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPartTwoStart" date="2013-12-24 17:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPartTwoOnePanelStart" date="2013-12-26 13:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPartTwoThreePanelStart" date="2013-12-27 18:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPartTwoThreePanelEnd" date="2013-12-29 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPartTwoNotLimitedEnd" date="2014-01-08 7:59" />
-	<Date name="XMASTwentyFourteenMerchandisingPartTwoLimitedStart" date="2014-01-08 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingPartTwoEnd" date="2014-01-13 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingSnowIceStart" date="2013-12-27 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingSnowIceEnd" date="2014-01-02 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingClassicEpisodesStart" date="2014-01-02 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" date="2014-01-09 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingHolidayEndGrabBagStart" date="2014-01-09 8:00" />
-	<Date name="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" date="2014-01-13 8:00" />
+	<Date name="XMASTwentyFourteenPtOneStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenPtOneStart__" />
+	<Date name="JingleBellWreckPtThirteenStart" date="__XMAS2014_GameConfig:Dates:JingleBellWreckPtThirteenStart__" />
+	<Date name="XMASTwentyFourteenPtOneEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenPtOneEnd__" />
+	<Date name="XMASTwentyFourteenPtTwoStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenPtTwoStart__" />
+	<Date name="XMASTwentyFourteenPtTwoEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenPtTwoEnd__" />
+	<Date name="XMAS2014_ShatteredDreamsEnd" date="__XMAS2014_GameConfig:Dates:XMAS2014_ShatteredDreamsEnd__" />
+	<Date name="XMASTwentyFourteenPlayPtTwoPN" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenPlayPtTwoPN__" />
+	<Date name="XMASDayTwentyFourteenStart" date="__XMAS2014_GameConfig:Dates:XMASDayTwentyFourteenStart__" />
+	<Date name="XMASDayTwentyFourteenEnd" date="__XMAS2014_GameConfig:Dates:XMASDayTwentyFourteenEnd__" />
+	<Date name="XMASTwentyFourteenPortalTwoUnlock" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenPortalTwoUnlock__" />
+	<Date name="XMASTwentyFourteenPtTwoPrizeTrackEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenPtTwoPrizeTrackEnd__" />
+	<Date name="XMASTwentyFourteenNerdEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenNerdEnd__" />
+	<Date name="XMASTwentyFourteenZutroyWarning" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenZutroyWarning__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartOneStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartOneStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartOneThreePanelEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartOneThreePanelEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartOneNotLimitedEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartOneNotLimitedEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartOneLimitedStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartOneLimitedStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartOneEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartOneEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingFestiveDecorationsPartAStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingFestiveDecorationsPartAEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingFestiveDecorationsPartBStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingFestiveDecorationsPartBEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingPreXmasVillansStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPreXmasVillansStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingPreXmasVillansEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPreXmasVillansEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingPreXmasCharactersStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPreXmasCharactersStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingPreXmasCharactersEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPreXmasCharactersEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartTwoStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartTwoStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartTwoOnePanelStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartTwoOnePanelStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartTwoThreePanelStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartTwoThreePanelStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartTwoThreePanelEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartTwoThreePanelEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartTwoNotLimitedEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartTwoNotLimitedEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartTwoLimitedStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartTwoLimitedStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingPartTwoEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingPartTwoEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingSnowIceStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingSnowIceStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingSnowIceEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingSnowIceEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingClassicEpisodesStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingClassicEpisodesStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingClassicEpisodesEnd__" />
+	<Date name="XMASTwentyFourteenMerchandisingHolidayEndGrabBagStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingHolidayEndGrabBagStart__" />
+	<Date name="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd__" />
 	<Date name="XMASTwentyFourteen_KingWinter_Start" date="__XMAS2014_GameConfig:Store:XMASTwentyFourteen_KingWinter_Start__" />
 	<Date name="XMASTwentyFourteen_KingWinter_End" date="__XMAS2014_GameConfig:Store:XMASTwentyFourteen_KingWinter_End__" />
 	<Date name="XMASTwentyFourteen_KingWinter_Limited_Start" date="__XMAS2014_GameConfig:Store:XMASTwentyFourteen_KingWinter_Limited_Start__" />
 	<Date name="XMASTwentyFourteen_KingWinter_Limited_End" date="__XMAS2014_GameConfig:Store:XMASTwentyFourteen_KingWinter_Limited_End__" />
-	<Date name="XMASTwentyFourteen_IcePalace_Start" date="2013-12-24 8:00" />
-	<Date name="XMASTwentyFourteen_IcePalace_End" date="2014-01-13 8:00" />
-	<Date name="XMASTwentyFourteenCrossoverStart" date="2013-12-23 18:00" />
-	<Date name="XMASTwentyFourteenXmasDayStart" date="2013-12-25 8:00" />
-	<Date name="XMASTwentyFourteenXmasDayEnd" date="2013-12-26 8:00" />
-	<Date name="XMASTwentyFourteenHolidayDonutPromoThreePanelStart" date="2013-12-24 18:00" />
-	<Date name="XMASTwentyFourteenHolidayDonutPromoThreePanelEnd" date="2013-12-26 18:00" />
-	<Date name="XMASTwentyFourteenHolidayDonutPromoOnePanelEnd" date="2013-12-27 18:00" />
-	<Date name="XMASTwentyFourteenHolidayDonutPromoTeaserPartOneStart" date="2013-12-22 8:00" />
-	<Date name="XMASTwentyFourteenHolidayDonutPromoTeaserPartTwoStart" date="2013-12-23 8:00" />
-	<Date name="XMASTwentyFourteenHolidayDonutPromoTeaserEnd" date="2013-12-24 8:00" />
-	<Date name="XMASTwentyFourteenNewYearsEvePromoStart" date="2013-12-29 8:00" />
-	<Date name="XMASTwentyFourteenNewYearsEvePromoEnd" date="2014-01-05 8:00" />
-	<Date name="XMASTwentyFourteenNewYearsDay" date="2014-01-01 8:00" />
-	<Date name="XMASTwentyFourteenNewYearsDayEnd" date="2014-01-03 8:00" />
-	<Date name="BFHourOne" date="2013-11-28 8:00" />
-	<Date name="BFHourTwo" date="2013-11-28 9:00" />
-	<Date name="BFHourThree" date="2013-11-28 10:00" />
-	<Date name="BFHourFour" date="2013-11-28 11:00" />
-	<Date name="BFHourFive" date="2013-11-28 12:00" />
-	<Date name="BFHourSix" date="2013-11-28 13:00" />
-	<Date name="BFHourSeven" date="2013-11-28 14:00" />
-	<Date name="BFHourEight" date="2013-11-28 15:00" />
-	<Date name="BFHourNine" date="2013-11-28 16:00" />
-	<Date name="BFHourTen" date="2013-11-28 17:00" />
-	<Date name="BFHourEleven" date="2013-11-28 18:00" />
-	<Date name="BFHourTwelve" date="2013-11-28 19:00" />
-	<Date name="BFHourThirteen" date="2013-11-28 20:00" />
-	<Date name="BFHourFourteen" date="2013-11-28 21:00" />
-	<Date name="BFHourFifteen" date="2013-11-28 22:00" />
-	<Date name="BFHourSixteen" date="2013-11-28 23:00" />
-	<Date name="BFHourSeventeen" date="2013-11-29 0:00" />
-	<Date name="BFHourEighteen" date="2013-11-29 1:00" />
-	<Date name="BFHourNineteen" date="2013-11-29 2:00" />
-	<Date name="BFHourTwenty" date="2013-11-29 3:00" />
-	<Date name="BFHourTwentyOne" date="2013-11-29 4:00" />
-	<Date name="BFHourTwentyTwo" date="2013-11-29 5:00" />
-	<Date name="BFHourTwentyThree" date="2013-11-29 6:00" />
-	<Date name="BFHourTwentyFour" date="2013-11-29 7:00" />
-	<Date name="BFHourTwentyFive" date="2013-11-29 8:00" />
-	<Date name="BFHourTwentySix" date="2013-11-29 9:00" />
-	<Date name="BFHourTwentySeven" date="2013-11-29 10:00" />
-	<Date name="BFHourTwentyEight" date="2013-11-29 11:00" />
-	<Date name="BFHourTwentyNine" date="2013-11-29 12:00" />
-	<Date name="BFHourThirty" date="2013-11-29 13:00" />
-	<Date name="BFHourThirtyOne" date="2013-11-29 14:00" />
-	<Date name="BFHourThirtyTwo" date="2013-11-29 15:00" />
-	<Date name="BFHourThirtyThree" date="2013-11-29 16:00" />
-	<Date name="BFHourThirtyFour" date="2013-11-29 17:00" />
-	<Date name="BFHourThirtyFive" date="2013-11-29 18:00" />
-	<Date name="BFHourThirtySix" date="2013-11-29 19:00" />
-	<Date name="BFHourThirtySeven" date="2013-11-29 20:00" />
-	<Date name="BFHourThirtyEight" date="2013-11-29 21:00" />
-	<Date name="BFHourThirtyNine" date="2013-11-29 22:00" />
-	<Date name="BFHourForty" date="2013-11-29 23:00" />
-	<Date name="BFHourFortyOne" date="2013-11-30 0:00" />
-	<Date name="BFHourFortyTwo" date="2013-11-30 1:00" />
-	<Date name="BFHourFortyThree" date="2013-11-30 2:00" />
-	<Date name="BFHourFortyFour" date="2013-11-30 3:00" />
-	<Date name="BFHourFortyFive" date="2013-11-30 4:00" />
-	<Date name="BFHourFortySix" date="2013-11-30 5:00" />
-	<Date name="BFHourFortySeven" date="2013-11-30 6:00" />
-	<Date name="BFHourFortyEight" date="2013-11-30 7:00" />
-	<Date name="BFHourFortyNine" date="2013-11-30 8:00" />
-	<Date name="BFHourFifty" date="2013-11-30 9:00" />
-	<Date name="BFHourFiftyOne" date="2013-11-30 10:00" />
-	<Date name="BFHourFiftyTwo" date="2013-11-30 11:00" />
-	<Date name="BFHourFiftyThree" date="2013-11-30 12:00" />
-	<Date name="BFHourFiftyFour" date="2013-11-30 13:00" />
-	<Date name="BFHourFiftyFive" date="2013-11-30 14:00" />
-	<Date name="BFHourFiftySix" date="2013-11-30 15:00" />
-	<Date name="BFHourFiftySeven" date="2013-11-30 16:00" />
-	<Date name="BFHourFiftyEight" date="2013-11-30 17:00" />
-	<Date name="BFHourFiftyNine" date="2013-11-30 18:00" />
-	<Date name="BFHourSixty" date="2013-11-30 19:00" />
-	<Date name="BFHourSixtyOne" date="2013-11-30 20:00" />
-	<Date name="BFHourSixtyTwo" date="2013-11-30 21:00" />
-	<Date name="BFHourSixtyThree" date="2013-11-30 22:00" />
-	<Date name="BFHourSixtyFour" date="2013-11-30 23:00" />
-	<Date name="BFHourSixtyFive" date="2013-12-01 0:00" />
-	<Date name="BFHourSixtySix" date="2013-12-01 1:00" />
-	<Date name="BFHourSixtySeven" date="2013-12-01 2:00" />
-	<Date name="BFHourSixtyEight" date="2013-12-01 3:00" />
-	<Date name="BFHourSixtyNine" date="2013-12-01 4:00" />
-	<Date name="BFHourSeventy" date="2013-12-01 5:00" />
-	<Date name="BFHourSeventyOne" date="2013-12-01 6:00" />
-	<Date name="BFHourSeventyTwo" date="2013-12-01 7:00" />
-	<Date name="BFHourTwoGrace" date="2013-11-28 9:01" />
-	<Date name="BFHourThreeGrace" date="2013-11-28 10:01" />
-	<Date name="BFHourFourGrace" date="2013-11-28 11:01" />
-	<Date name="BFHourFiveGrace" date="2013-11-28 12:01" />
-	<Date name="BFHourSixGrace" date="2013-11-28 13:01" />
-	<Date name="BFHourSevenGrace" date="2013-11-28 14:01" />
-	<Date name="BFHourEightGrace" date="2013-11-28 15:01" />
-	<Date name="BFHourNineGrace" date="2013-11-28 16:01" />
-	<Date name="BFHourTenGrace" date="2013-11-28 17:01" />
-	<Date name="BFHourElevenGrace" date="2013-11-28 18:01" />
-	<Date name="BFHourTwelveGrace" date="2013-11-28 19:01" />
-	<Date name="BFHourThirteenGrace" date="2013-11-28 20:01" />
-	<Date name="BFHourFourteenGrace" date="2013-11-28 21:01" />
-	<Date name="BFHourFifteenGrace" date="2013-11-28 22:01" />
-	<Date name="BFHourSixteenGrace" date="2013-11-28 23:01" />
-	<Date name="BFHourSeventeenGrace" date="2013-11-29 0:01" />
-	<Date name="BFHourEighteenGrace" date="2013-11-29 1:01" />
-	<Date name="BFHourNineteenGrace" date="2013-11-29 2:01" />
-	<Date name="BFHourTwentyGrace" date="2013-11-29 3:01" />
-	<Date name="BFHourTwentyOneGrace" date="2013-11-29 4:01" />
-	<Date name="BFHourTwentyTwoGrace" date="2013-11-29 5:01" />
-	<Date name="BFHourTwentyThreeGrace" date="2013-11-29 6:01" />
-	<Date name="BFHourTwentyFourGrace" date="2013-11-29 7:01" />
-	<Date name="BFHourTwentyFiveGrace" date="2013-11-29 8:01" />
-	<Date name="BFHourTwentySixGrace" date="2013-11-29 9:01" />
-	<Date name="BFHourTwentySevenGrace" date="2013-11-29 10:01" />
-	<Date name="BFHourTwentyEightGrace" date="2013-11-29 11:01" />
-	<Date name="BFHourTwentyNineGrace" date="2013-11-29 12:01" />
-	<Date name="BFHourThirtyGrace" date="2013-11-29 13:01" />
-	<Date name="BFHourThirtyOneGrace" date="2013-11-29 14:01" />
-	<Date name="BFHourThirtyTwoGrace" date="2013-11-29 15:01" />
-	<Date name="BFHourThirtyThreeGrace" date="2013-11-29 16:01" />
-	<Date name="BFHourThirtyFourGrace" date="2013-11-29 17:01" />
-	<Date name="BFHourThirtyFiveGrace" date="2013-11-29 18:01" />
-	<Date name="BFHourThirtySixGrace" date="2013-11-29 19:01" />
-	<Date name="BFHourThirtySevenGrace" date="2013-11-29 20:01" />
-	<Date name="BFHourFortyGrace" date="2013-11-29 23:01" />
-	<Date name="CMStartDate" date="2013-12-01 8:00" />
-	<Date name="CMHourTwo" date="2013-12-01 9:00" />
-	<Date name="CMHourThree" date="2013-12-01 10:00" />
-	<Date name="CMHourFour" date="2013-12-01 11:00" />
-	<Date name="CMHourFive" date="2013-12-01 12:00" />
-	<Date name="CMHourSix" date="2013-12-01 13:00" />
-	<Date name="CMHourSeven" date="2013-12-01 14:00" />
-	<Date name="CMHourEight" date="2013-12-01 15:00" />
-	<Date name="CMHourNine" date="2013-12-01 16:00" />
-	<Date name="CMHourTen" date="2013-12-01 17:00" />
-	<Date name="CMHourEleven" date="2013-12-01 18:00" />
-	<Date name="CMHourTwelve" date="2013-12-01 19:00" />
-	<Date name="CMHourThirteen" date="2013-12-01 20:00" />
-	<Date name="CMHourFourteen" date="2013-12-01 21:00" />
-	<Date name="CMHourFifteen" date="2013-12-01 22:00" />
-	<Date name="CMHourSixteen" date="2013-12-01 23:00" />
-	<Date name="CMHourSeventeen" date="2013-12-02 0:00" />
-	<Date name="CMHourEighteen" date="2013-12-02 1:00" />
-	<Date name="CMHourNineteen" date="2013-12-02 2:00" />
-	<Date name="CMHourTwenty" date="2013-12-02 3:00" />
-	<Date name="CMHourTwentyOne" date="2013-12-02 4:00" />
-	<Date name="CMHourTwentyTwo" date="2013-12-02 5:00" />
-	<Date name="CMHourTwentyThree" date="2013-12-02 6:00" />
-	<Date name="CMHourTwentyFour" date="2013-12-02 7:00" />
-	<Date name="CMEndDate" date="2013-12-02 16:00" />
+	<Date name="XMASTwentyFourteen_IcePalace_Start" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteen_IcePalace_Start__" />
+	<Date name="XMASTwentyFourteen_IcePalace_End" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteen_IcePalace_End__" />
+	<Date name="XMASTwentyFourteenCrossoverStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenCrossoverStart__" />
+	<Date name="XMASTwentyFourteenXmasDayStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenXmasDayStart__" />
+	<Date name="XMASTwentyFourteenXmasDayEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenXmasDayEnd__" />
+	<Date name="XMASTwentyFourteenHolidayDonutPromoThreePanelStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenHolidayDonutPromoThreePanelStart__" />
+	<Date name="XMASTwentyFourteenHolidayDonutPromoThreePanelEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenHolidayDonutPromoThreePanelEnd__" />
+	<Date name="XMASTwentyFourteenHolidayDonutPromoOnePanelEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenHolidayDonutPromoOnePanelEnd__" />
+	<Date name="XMASTwentyFourteenHolidayDonutPromoTeaserPartOneStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenHolidayDonutPromoTeaserPartOneStart__" />
+	<Date name="XMASTwentyFourteenHolidayDonutPromoTeaserPartTwoStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenHolidayDonutPromoTeaserPartTwoStart__" />
+	<Date name="XMASTwentyFourteenHolidayDonutPromoTeaserEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenHolidayDonutPromoTeaserEnd__" />
+	<Date name="XMASTwentyFourteenNewYearsEvePromoStart" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenNewYearsEvePromoStart__" />
+	<Date name="XMASTwentyFourteenNewYearsEvePromoEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenNewYearsEvePromoEnd__" />
+	<Date name="XMASTwentyFourteenNewYearsDay" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenNewYearsDay__" />
+	<Date name="XMASTwentyFourteenNewYearsDayEnd" date="__XMAS2014_GameConfig:Dates:XMASTwentyFourteenNewYearsDayEnd__" />
+	<Date name="BFHourOne" date="__XMAS2014_GameConfig:Dates:BFHourOne__" />
+	<Date name="BFHourTwo" date="__XMAS2014_GameConfig:Dates:BFHourTwo__" />
+	<Date name="BFHourThree" date="__XMAS2014_GameConfig:Dates:BFHourThree__" />
+	<Date name="BFHourFour" date="__XMAS2014_GameConfig:Dates:BFHourFour__" />
+	<Date name="BFHourFive" date="__XMAS2014_GameConfig:Dates:BFHourFive__" />
+	<Date name="BFHourSix" date="__XMAS2014_GameConfig:Dates:BFHourSix__" />
+	<Date name="BFHourSeven" date="__XMAS2014_GameConfig:Dates:BFHourSeven__" />
+	<Date name="BFHourEight" date="__XMAS2014_GameConfig:Dates:BFHourEight__" />
+	<Date name="BFHourNine" date="__XMAS2014_GameConfig:Dates:BFHourNine__" />
+	<Date name="BFHourTen" date="__XMAS2014_GameConfig:Dates:BFHourTen__" />
+	<Date name="BFHourEleven" date="__XMAS2014_GameConfig:Dates:BFHourEleven__" />
+	<Date name="BFHourTwelve" date="__XMAS2014_GameConfig:Dates:BFHourTwelve__" />
+	<Date name="BFHourThirteen" date="__XMAS2014_GameConfig:Dates:BFHourThirteen__" />
+	<Date name="BFHourFourteen" date="__XMAS2014_GameConfig:Dates:BFHourFourteen__" />
+	<Date name="BFHourFifteen" date="__XMAS2014_GameConfig:Dates:BFHourFifteen__" />
+	<Date name="BFHourSixteen" date="__XMAS2014_GameConfig:Dates:BFHourSixteen__" />
+	<Date name="BFHourSeventeen" date="__XMAS2014_GameConfig:Dates:BFHourSeventeen__" />
+	<Date name="BFHourEighteen" date="__XMAS2014_GameConfig:Dates:BFHourEighteen__" />
+	<Date name="BFHourNineteen" date="__XMAS2014_GameConfig:Dates:BFHourNineteen__" />
+	<Date name="BFHourTwenty" date="__XMAS2014_GameConfig:Dates:BFHourTwenty__" />
+	<Date name="BFHourTwentyOne" date="__XMAS2014_GameConfig:Dates:BFHourTwentyOne__" />
+	<Date name="BFHourTwentyTwo" date="__XMAS2014_GameConfig:Dates:BFHourTwentyTwo__" />
+	<Date name="BFHourTwentyThree" date="__XMAS2014_GameConfig:Dates:BFHourTwentyThree__" />
+	<Date name="BFHourTwentyFour" date="__XMAS2014_GameConfig:Dates:BFHourTwentyFour__" />
+	<Date name="BFHourTwentyFive" date="__XMAS2014_GameConfig:Dates:BFHourTwentyFive__" />
+	<Date name="BFHourTwentySix" date="__XMAS2014_GameConfig:Dates:BFHourTwentySix__" />
+	<Date name="BFHourTwentySeven" date="__XMAS2014_GameConfig:Dates:BFHourTwentySeven__" />
+	<Date name="BFHourTwentyEight" date="__XMAS2014_GameConfig:Dates:BFHourTwentyEight__" />
+	<Date name="BFHourTwentyNine" date="__XMAS2014_GameConfig:Dates:BFHourTwentyNine__" />
+	<Date name="BFHourThirty" date="__XMAS2014_GameConfig:Dates:BFHourThirty__" />
+	<Date name="BFHourThirtyOne" date="__XMAS2014_GameConfig:Dates:BFHourThirtyOne__" />
+	<Date name="BFHourThirtyTwo" date="__XMAS2014_GameConfig:Dates:BFHourThirtyTwo__" />
+	<Date name="BFHourThirtyThree" date="__XMAS2014_GameConfig:Dates:BFHourThirtyThree__" />
+	<Date name="BFHourThirtyFour" date="__XMAS2014_GameConfig:Dates:BFHourThirtyFour__" />
+	<Date name="BFHourThirtyFive" date="__XMAS2014_GameConfig:Dates:BFHourThirtyFive__" />
+	<Date name="BFHourThirtySix" date="__XMAS2014_GameConfig:Dates:BFHourThirtySix__" />
+	<Date name="BFHourThirtySeven" date="__XMAS2014_GameConfig:Dates:BFHourThirtySeven__" />
+	<Date name="BFHourThirtyEight" date="__XMAS2014_GameConfig:Dates:BFHourThirtyEight__" />
+	<Date name="BFHourThirtyNine" date="__XMAS2014_GameConfig:Dates:BFHourThirtyNine__" />
+	<Date name="BFHourForty" date="__XMAS2014_GameConfig:Dates:BFHourForty__" />
+	<Date name="BFHourFortyOne" date="__XMAS2014_GameConfig:Dates:BFHourFortyOne__" />
+	<Date name="BFHourFortyTwo" date="__XMAS2014_GameConfig:Dates:BFHourFortyTwo__" />
+	<Date name="BFHourFortyThree" date="__XMAS2014_GameConfig:Dates:BFHourFortyThree__" />
+	<Date name="BFHourFortyFour" date="__XMAS2014_GameConfig:Dates:BFHourFortyFour__" />
+	<Date name="BFHourFortyFive" date="__XMAS2014_GameConfig:Dates:BFHourFortyFive__" />
+	<Date name="BFHourFortySix" date="__XMAS2014_GameConfig:Dates:BFHourFortySix__" />
+	<Date name="BFHourFortySeven" date="__XMAS2014_GameConfig:Dates:BFHourFortySeven__" />
+	<Date name="BFHourFortyEight" date="__XMAS2014_GameConfig:Dates:BFHourFortyEight__" />
+	<Date name="BFHourFortyNine" date="__XMAS2014_GameConfig:Dates:BFHourFortyNine__" />
+	<Date name="BFHourFifty" date="__XMAS2014_GameConfig:Dates:BFHourFifty__" />
+	<Date name="BFHourFiftyOne" date="__XMAS2014_GameConfig:Dates:BFHourFiftyOne__" />
+	<Date name="BFHourFiftyTwo" date="__XMAS2014_GameConfig:Dates:BFHourFiftyTwo__" />
+	<Date name="BFHourFiftyThree" date="__XMAS2014_GameConfig:Dates:BFHourFiftyThree__" />
+	<Date name="BFHourFiftyFour" date="__XMAS2014_GameConfig:Dates:BFHourFiftyFour__" />
+	<Date name="BFHourFiftyFive" date="__XMAS2014_GameConfig:Dates:BFHourFiftyFive__" />
+	<Date name="BFHourFiftySix" date="__XMAS2014_GameConfig:Dates:BFHourFiftySix__" />
+	<Date name="BFHourFiftySeven" date="__XMAS2014_GameConfig:Dates:BFHourFiftySeven__" />
+	<Date name="BFHourFiftyEight" date="__XMAS2014_GameConfig:Dates:BFHourFiftyEight__" />
+	<Date name="BFHourFiftyNine" date="__XMAS2014_GameConfig:Dates:BFHourFiftyNine__" />
+	<Date name="BFHourSixty" date="__XMAS2014_GameConfig:Dates:BFHourSixty__" />
+	<Date name="BFHourSixtyOne" date="__XMAS2014_GameConfig:Dates:BFHourSixtyOne__" />
+	<Date name="BFHourSixtyTwo" date="__XMAS2014_GameConfig:Dates:BFHourSixtyTwo__" />
+	<Date name="BFHourSixtyThree" date="__XMAS2014_GameConfig:Dates:BFHourSixtyThree__" />
+	<Date name="BFHourSixtyFour" date="__XMAS2014_GameConfig:Dates:BFHourSixtyFour__" />
+	<Date name="BFHourSixtyFive" date="__XMAS2014_GameConfig:Dates:BFHourSixtyFive__" />
+	<Date name="BFHourSixtySix" date="__XMAS2014_GameConfig:Dates:BFHourSixtySix__" />
+	<Date name="BFHourSixtySeven" date="__XMAS2014_GameConfig:Dates:BFHourSixtySeven__" />
+	<Date name="BFHourSixtyEight" date="__XMAS2014_GameConfig:Dates:BFHourSixtyEight__" />
+	<Date name="BFHourSixtyNine" date="__XMAS2014_GameConfig:Dates:BFHourSixtyNine__" />
+	<Date name="BFHourSeventy" date="__XMAS2014_GameConfig:Dates:BFHourSeventy__" />
+	<Date name="BFHourSeventyOne" date="__XMAS2014_GameConfig:Dates:BFHourSeventyOne__" />
+	<Date name="BFHourSeventyTwo" date="__XMAS2014_GameConfig:Dates:BFHourSeventyTwo__" />
+	<Date name="BFHourTwoGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwoGrace__" />
+	<Date name="BFHourThreeGrace" date="__XMAS2014_GameConfig:Dates:BFHourThreeGrace__" />
+	<Date name="BFHourFourGrace" date="__XMAS2014_GameConfig:Dates:BFHourFourGrace__" />
+	<Date name="BFHourFiveGrace" date="__XMAS2014_GameConfig:Dates:BFHourFiveGrace__" />
+	<Date name="BFHourSixGrace" date="__XMAS2014_GameConfig:Dates:BFHourSixGrace__" />
+	<Date name="BFHourSevenGrace" date="__XMAS2014_GameConfig:Dates:BFHourSevenGrace__" />
+	<Date name="BFHourEightGrace" date="__XMAS2014_GameConfig:Dates:BFHourEightGrace__" />
+	<Date name="BFHourNineGrace" date="__XMAS2014_GameConfig:Dates:BFHourNineGrace__" />
+	<Date name="BFHourTenGrace" date="__XMAS2014_GameConfig:Dates:BFHourTenGrace__" />
+	<Date name="BFHourElevenGrace" date="__XMAS2014_GameConfig:Dates:BFHourElevenGrace__" />
+	<Date name="BFHourTwelveGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwelveGrace__" />
+	<Date name="BFHourThirteenGrace" date="__XMAS2014_GameConfig:Dates:BFHourThirteenGrace__" />
+	<Date name="BFHourFourteenGrace" date="__XMAS2014_GameConfig:Dates:BFHourFourteenGrace__" />
+	<Date name="BFHourFifteenGrace" date="__XMAS2014_GameConfig:Dates:BFHourFifteenGrace__" />
+	<Date name="BFHourSixteenGrace" date="__XMAS2014_GameConfig:Dates:BFHourSixteenGrace__" />
+	<Date name="BFHourSeventeenGrace" date="__XMAS2014_GameConfig:Dates:BFHourSeventeenGrace__" />
+	<Date name="BFHourEighteenGrace" date="__XMAS2014_GameConfig:Dates:BFHourEighteenGrace__" />
+	<Date name="BFHourNineteenGrace" date="__XMAS2014_GameConfig:Dates:BFHourNineteenGrace__" />
+	<Date name="BFHourTwentyGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwentyGrace__" />
+	<Date name="BFHourTwentyOneGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwentyOneGrace__" />
+	<Date name="BFHourTwentyTwoGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwentyTwoGrace__" />
+	<Date name="BFHourTwentyThreeGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwentyThreeGrace__" />
+	<Date name="BFHourTwentyFourGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwentyFourGrace__" />
+	<Date name="BFHourTwentyFiveGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwentyFiveGrace__" />
+	<Date name="BFHourTwentySixGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwentySixGrace__" />
+	<Date name="BFHourTwentySevenGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwentySevenGrace__" />
+	<Date name="BFHourTwentyEightGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwentyEightGrace__" />
+	<Date name="BFHourTwentyNineGrace" date="__XMAS2014_GameConfig:Dates:BFHourTwentyNineGrace__" />
+	<Date name="BFHourThirtyGrace" date="__XMAS2014_GameConfig:Dates:BFHourThirtyGrace__" />
+	<Date name="BFHourThirtyOneGrace" date="__XMAS2014_GameConfig:Dates:BFHourThirtyOneGrace__" />
+	<Date name="BFHourThirtyTwoGrace" date="__XMAS2014_GameConfig:Dates:BFHourThirtyTwoGrace__" />
+	<Date name="BFHourThirtyThreeGrace" date="__XMAS2014_GameConfig:Dates:BFHourThirtyThreeGrace__" />
+	<Date name="BFHourThirtyFourGrace" date="__XMAS2014_GameConfig:Dates:BFHourThirtyFourGrace__" />
+	<Date name="BFHourThirtyFiveGrace" date="__XMAS2014_GameConfig:Dates:BFHourThirtyFiveGrace__" />
+	<Date name="BFHourThirtySixGrace" date="__XMAS2014_GameConfig:Dates:BFHourThirtySixGrace__" />
+	<Date name="BFHourThirtySevenGrace" date="__XMAS2014_GameConfig:Dates:BFHourThirtySevenGrace__" />
+	<Date name="BFHourFortyGrace" date="__XMAS2014_GameConfig:Dates:BFHourFortyGrace__" />
+	<Date name="CMStartDate" date="__XMAS2014_GameConfig:Dates:CMStartDate__" />
+	<Date name="CMHourTwo" date="__XMAS2014_GameConfig:Dates:CMHourTwo__" />
+	<Date name="CMHourThree" date="__XMAS2014_GameConfig:Dates:CMHourThree__" />
+	<Date name="CMHourFour" date="__XMAS2014_GameConfig:Dates:CMHourFour__" />
+	<Date name="CMHourFive" date="__XMAS2014_GameConfig:Dates:CMHourFive__" />
+	<Date name="CMHourSix" date="__XMAS2014_GameConfig:Dates:CMHourSix__" />
+	<Date name="CMHourSeven" date="__XMAS2014_GameConfig:Dates:CMHourSeven__" />
+	<Date name="CMHourEight" date="__XMAS2014_GameConfig:Dates:CMHourEight__" />
+	<Date name="CMHourNine" date="__XMAS2014_GameConfig:Dates:CMHourNine__" />
+	<Date name="CMHourTen" date="__XMAS2014_GameConfig:Dates:CMHourTen__" />
+	<Date name="CMHourEleven" date="__XMAS2014_GameConfig:Dates:CMHourEleven__" />
+	<Date name="CMHourTwelve" date="__XMAS2014_GameConfig:Dates:CMHourTwelve__" />
+	<Date name="CMHourThirteen" date="__XMAS2014_GameConfig:Dates:CMHourThirteen__" />
+	<Date name="CMHourFourteen" date="__XMAS2014_GameConfig:Dates:CMHourFourteen__" />
+	<Date name="CMHourFifteen" date="__XMAS2014_GameConfig:Dates:CMHourFifteen__" />
+	<Date name="CMHourSixteen" date="__XMAS2014_GameConfig:Dates:CMHourSixteen__" />
+	<Date name="CMHourSeventeen" date="__XMAS2014_GameConfig:Dates:CMHourSeventeen__" />
+	<Date name="CMHourEighteen" date="__XMAS2014_GameConfig:Dates:CMHourEighteen__" />
+	<Date name="CMHourNineteen" date="__XMAS2014_GameConfig:Dates:CMHourNineteen__" />
+	<Date name="CMHourTwenty" date="__XMAS2014_GameConfig:Dates:CMHourTwenty__" />
+	<Date name="CMHourTwentyOne" date="__XMAS2014_GameConfig:Dates:CMHourTwentyOne__" />
+	<Date name="CMHourTwentyTwo" date="__XMAS2014_GameConfig:Dates:CMHourTwentyTwo__" />
+	<Date name="CMHourTwentyThree" date="__XMAS2014_GameConfig:Dates:CMHourTwentyThree__" />
+	<Date name="CMHourTwentyFour" date="__XMAS2014_GameConfig:Dates:CMHourTwentyFour__" />
+	<Date name="CMEndDate" date="__XMAS2014_GameConfig:Dates:CMEndDate__" />
 </Dates>

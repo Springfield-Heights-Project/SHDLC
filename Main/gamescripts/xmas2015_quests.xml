@@ -2187,6 +2187,7 @@
 			<Requirement type="level" level="26" />
 			<Requirement type="character" name="Ralph" unlockedskin="LittleHelperRalph" />
 			<Requirement type="quest" quest="DoesntHaveLittleHelperRalphPreXMAS2015" />
+			<Requirement type="quest started" quest="SpecialHelper01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper01_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2198,6 +2199,7 @@
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper01_XMAS2015" />
+			<Requirement type="quest started" quest="SpecialHelper02" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper02_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2211,6 +2213,7 @@
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper02_XMAS2015" />
+			<Requirement type="quest started" quest="SpecialHelper03" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper03_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2223,6 +2226,7 @@
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper03_XMAS2015" />
+			<Requirement type="quest started" quest="SpecialHelper04" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper04_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2234,6 +2238,7 @@
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper04_XMAS2015" />
+			<Requirement type="quest started" quest="SpecialHelper05" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper05_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2246,6 +2251,7 @@
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper05_XMAS2015" />
+			<Requirement type="quest started" quest="SpecialHelper06" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper06_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2268,6 +2274,7 @@
 			<Requirement type="level" level="5" />
 			<Requirement type="building" building="ChristmasFloat" />
 			<Requirement type="quest" quest="DoesntHaveChristmasFloatPreXMAS2015" />
+			<Requirement type="quest started" quest="ChristmasFloat" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts_Pt1" name="ChristmasFloat_Start" />
 		<Objectives>
@@ -2279,6 +2286,7 @@
 			<Requirement type="level" level="5" />
 			<Requirement type="building" building="FestiveLightPlunger" />
 			<Requirement type="quest" quest="DoesntHaveFestiveLightPlungerPreXMAS2015" />
+			<Requirement type="quest started" quest="TakingthePlunge" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts_Pt1" name="TakingthePlunge_Start" />
 		<Objectives>
@@ -2292,6 +2300,7 @@
 			<Requirement type="level" level="5" />
 			<Requirement type="building" building="FirstEverChristmasTree" />
 			<Requirement type="quest" quest="DoesntHaveFirstEverChristmasTreePreXMAS2015" />
+			<Requirement type="quest started" quest="FirstEverChristmasTree" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts_Pt1" name="FirstEverChristmasTree_Start" />
 		<Objectives>
@@ -2303,6 +2312,7 @@
 			<Requirement type="level" level="5" />
 			<Requirement type="building" building="NativityScene" />
 			<Requirement type="quest" quest="DoesntHaveNativityScenePreXMAS2015" />
+			<Requirement type="quest started" quest="OurHomeandNativityLand" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts_Pt1" name="OurHomeandNativityLand_Start" triggerType="character" character="Homer" />
 		<Objectives>
@@ -2318,6 +2328,7 @@
 			<Requirement type="level" level="5" />
 			<Requirement type="building" building="TheNorthPole" />
 			<Requirement type="quest" quest="DoesntHaveTheNorthPolePreXMAS2015" />
+			<Requirement type="quest started" quest="TheNorthPole" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts_Pt2" name="TheNorthPole_Start" />
 		<Objectives>
@@ -2330,6 +2341,7 @@
 			<Requirement type="level" level="5" />
 			<Requirement type="characterunlocked" name="AnnualGiftMan" />
 			<Requirement type="quest" quest="DoesntHaveAnnualGiftManPreXMAS2015" />
+			<Requirement type="quest started" quest="AnnualGiftMan" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts_Pt2" name="AnnualGiftMan_Start" triggerType="character" character="AnnualGiftMan" />
 		<Objectives>

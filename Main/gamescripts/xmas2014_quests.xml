@@ -1,4 +1,54 @@
 ﻿<QuestPackage>
+	<MasterList>
+		<DataID id="53000" name="TheTwinMogulsOfNedFlanders01" />
+		<DataID id="53001" name="TheTwinMogulsOfNedFlanders02" />
+		<DataID id="53002" name="TheTwinMogulsOfNedFlanders03" />
+		<DataID id="53003" name="TheTwinMogulsOfNedFlanders04" />
+		<DataID id="53004" name="TheTwinMogulsOfNedFlanders05" />
+		<DataID id="53005" name="BabyBackRibs01" />
+		<DataID id="53006" name="BabyBackRibs02" />
+		<DataID id="53007" name="BabyBackRibs03" />
+		<DataID id="53008" name="BabyBackRibs04" />
+		<DataID id="53009" name="BabyBackRibs05" />
+		<DataID id="53020" name="SpecialHelper01" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53021" name="SpecialHelper02" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53022" name="SpecialHelper03" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53023" name="SpecialHelper04" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53024" name="SpecialHelper05" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53025" name="SpecialHelper06" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53026" name="FrankincenseMyrrhAndDonuts01" onDeprecated="delete" />
+		<DataID id="53027" name="FrankincenseMyrrhAndDonuts02" onDeprecated="delete" />
+		<DataID id="53029" name="NewYearsEve2014Promo" onDeprecated="delete" />
+		<DataID id="53030" name="TheItalianGrenadessance01" />
+		<DataID id="53031" name="TheItalianGrenadessance02" />
+		<DataID id="53032" name="TheItalianGrenadessance03" />
+		<DataID id="53110" name="WhoWantsToBeABillionaire01" />
+		<DataID id="53111" name="WhoWantsToBeABillionaire02" />
+		<DataID id="53112" name="WhoWantsToBeABillionaire03" />
+		<DataID id="53113" name="WhoWantsToBeABillionaire04" />
+		<DataID id="53114" name="WhoWantsToBeABillionaire05" />
+		<DataID id="53115" name="WhoWantsToBeABillionaire06" />
+		<DataID id="53116" name="WhoWantsToBeABillionaire07" />
+		<DataID id="53117" name="WhoWantsToBeABillionaire08" />
+		<DataID id="53120" name="ThePrincessNerd01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53121" name="ThePrincessNerd01Alternate" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53128" name="AwardPrinceMartin" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53129" name="ThePrincessNerd02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53130" name="ThePrincessNerd03" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53131" name="ThePrincessNerd04" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53132" name="ThePrincessNerd05" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53133" name="ThePrincessNerd06" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53134" name="ThePrincessNerd07" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53135" name="ThePrincessNerd08" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+		<DataID id="53140" name="SetCannonLevel" />
+		<DataID id="53190" name="EbenezerBurnsPreXMAS2014False" />
+		<DataID id="53191" name="MrCostingtonPreXMAS2014False" />
+		<DataID id="53192" name="MrPlowPreXMAS2014False" />
+		<DataID id="53193" name="PlowKingPreXMAS2014False" />
+		<DataID id="53194" name="SantaFlandersPreXMAS2014False" />
+		<DataID id="53195" name="SantaHomerPreXMAS2014False" />
+		<DataID id="53199" name="AwardDecoratedLardLadsDonuts" onDeprecated="delete" startDate="XMASDayTwentyFourteenStart" endDate="XMASDayTwentyFourteenEnd" />
+	</MasterList>
 	<Quest id="53000" name="TheTwinMogulsOfNedFlanders01" tags="eventquest" icon="Ned_StupidSexyFlanders">
 		<Requirements>
 			<Requirement type="level" level="5" />
@@ -225,7 +275,10 @@
 	</Quest>
 	<Quest id="53128" name="AwardPrinceMartin" tags="dummy">
 		<Requirements>
-			<Requirement type="time" end="XMASTwentyFourteenPtOneEnd" />
+			<Requirement type="conditional" logic="OR">
+				<Requirement type="quest" quest="JingleBellWreck02" />
+				<Requirement type="time" start="XMASTwentyFourteenPtTwoStart" />
+			</Requirement>
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="AwardPrinceMartin" />
 		<Objectives>
@@ -233,12 +286,17 @@
 		</Objectives>
 	</Quest>
 	<Quest id="53120" name="ThePrincessNerd01" tags="sidequest" icon="Martin_Prince">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="12" />
 			<Requirement type="character" name="Martin" unlockedskin="PrinceMartin" />
 			<Requirement type="quest" quest="FunAtYourExpense" />
 			<Requirement type="time" end="XMASTwentyFourteenNerdEnd" />
+			<Requirement type="conditional" logic="OR">
+				<Requirement type="quest" quest="JingleBellWreck02" />
+				<Requirement type="time" start="XMASTwentyFourteenPtTwoStart" />
+			</Requirement>
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="ThePrincessNerd01_Start" triggerType="character" character="Martin" />
 		<Objectives>
@@ -248,13 +306,18 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53121" name="ThePrincessNerd01Alternate" tags="sidequest" icon="Martin_Prince">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="12" />
 			<Requirement type="character" name="Martin" unlockedskin="PrinceMartin" />
 			<Requirement type="quest" quest="FunAtYourExpense" />
 			<Requirement type="time" start="XMASTwentyFourteenNerdEnd" />
 			<Requirement type="quest started" quest="ThePrincessNerd01" not="true" />
+			<Requirement type="conditional" logic="OR">
+				<Requirement type="quest" quest="JingleBellWreck02" />
+				<Requirement type="time" start="XMASTwentyFourteenPtTwoStart" />
+			</Requirement>
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="ThePrincessNerd01Alternate_Start" triggerType="character" character="Martin" />
 		<Objectives>
@@ -263,7 +326,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53129" name="ThePrincessNerd02" tags="sidequest" icon="Martin_Prince">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="conditional" logic="OR">
 				<Requirement type="quest" quest="ThePrincessNerd01" />
@@ -279,7 +343,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53130" name="ThePrincessNerd03" tags="sidequest" icon="Martin_Prince">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirement type="quest" quest="ThePrincessNerd02" />
 		<StartScript package="XMAS2014_Scripts" name="ThePrincessNerd03_Start" triggerType="character" character="Martin" />
 		<Objectives>
@@ -288,7 +353,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53131" name="ThePrincessNerd04" tags="sidequest" icon="Martin_Prince">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirement type="quest" quest="ThePrincessNerd03" />
 		<StartScript package="XMAS2014_Scripts" name="ThePrincessNerd04_Start" triggerType="character" character="Bart" />
 		<Objectives>
@@ -299,7 +365,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53132" name="ThePrincessNerd05" tags="sidequest" icon="Martin_Prince">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirement type="quest" quest="ThePrincessNerd04" />
 		<StartScript package="XMAS2014_Scripts" name="ThePrincessNerd05_Start" triggerType="character" character="Martin" />
 		<Objectives>
@@ -311,7 +378,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53133" name="ThePrincessNerd06" tags="sidequest" icon="Martin_Prince">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirement type="quest" quest="ThePrincessNerd05" />
 		<StartScript package="XMAS2014_Scripts" name="ThePrincessNerd06_Start" triggerType="character" character="Martin" />
 		<Objectives>
@@ -322,7 +390,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53134" name="ThePrincessNerd07" tags="sidequest" icon="Martin_Prince">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirement type="quest" quest="ThePrincessNerd06" />
 		<StartScript package="XMAS2014_Scripts" name="ThePrincessNerd07_Start" triggerType="character" character="Martin" />
 		<Objectives>
@@ -335,7 +404,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53135" name="ThePrincessNerd08" tags="sidequest" icon="Martin_Prince">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirement type="quest" quest="ThePrincessNerd07" />
 		<StartScript package="XMAS2014_Scripts" name="ThePrincessNerd08_Start" triggerType="character" character="Martin" />
 		<Objectives>
@@ -348,7 +418,8 @@
 		<EndOfQuestline />
 	</Quest>
 	<Quest id="53020" name="SpecialHelper01" tags="eventquest" icon="Ralph_LittleHelper">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="character" name="Ralph" unlockedskin="LittleHelperRalph" />
@@ -360,7 +431,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53021" name="SpecialHelper02" tags="eventquest" icon="Ralph_LittleHelper">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper01" />
@@ -374,7 +446,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53022" name="SpecialHelper03" tags="eventquest" icon="Ralph_LittleHelper">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper02" />
@@ -387,7 +460,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53023" name="SpecialHelper04" tags="eventquest" icon="Ralph_LittleHelper">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper03" />
@@ -399,7 +473,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53024" name="SpecialHelper05" tags="eventquest" icon="Ralph_LittleHelper">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper04" />
@@ -412,7 +487,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53025" name="SpecialHelper06" tags="eventquest" icon="Ralph_LittleHelper">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper05" />
@@ -426,7 +502,8 @@
 		<EndOfQuestline />
 	</Quest>
 	<Quest id="53026" name="FrankincenseMyrrhAndDonuts01" tags="teaserquest" icon="Donut">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="5" />
 			<Requirement type="quest" quest="MyPad" />
@@ -440,7 +517,8 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="53027" name="FrankincenseMyrrhAndDonuts02" tags="teaserquest" icon="Donut">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="level" level="5" />
 			<Requirement type="quest" quest="MyPad" />
@@ -466,7 +544,8 @@
 		<EndScript package="XMAS2014_Scripts" name="NewYearsEve2014Promo_End" />
 	</Quest>
 	<Quest id="53030" name="TheItalianGrenadessance01" tags="mainquest" icon="Giuseppe">
-		<Priority types="LimitedTime" />
+		<Priority custom="101" />
+		<SidebarBadge type="LimitedTime" />
 		<Requirements>
 			<Requirement type="characterunlocked" name="Giuseppe" />
 			<Requirement type="time" start="XMASTwentyFourteenNewYearsEvePromoStart" end="XMASTwentyFourteenNewYearsEvePromoEnd" />

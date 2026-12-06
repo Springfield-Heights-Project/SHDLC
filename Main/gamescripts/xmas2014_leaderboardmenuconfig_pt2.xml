@@ -1,6 +1,10 @@
 ﻿<Attributes>
 	<LeaderboardMenu>
 		<Attribute name="titleText" value="UI_XMAS2014_Leaderboard_titleText" localise="true" />
+		<Attribute name="tabAvatar" value="ICO_XMAS2014_Leaderboard.rgb" /><!-- the tabbed leaderboard of newer game builds needs these -->
+		<Attribute name="tabAvatarHL" value="ICO_XMAS2014_Leaderboard.rgb" />
+		<Attribute name="tabInCircle" value="ICO_LeaderboardCircle_LG.rgb" />
+		<Attribute name="tabInCircleHL" value="ICO_LeaderboardCircle_LG.rgb" />
 		<Attribute name="bodyText" value="UI_XMAS2014_Leaderboard_bodyText" localise="true" />
 		<Attribute name="infoText" value=" " localise="false" />
 		<Attribute name="playerText" value="UI_XMAS2014_Leaderboard_playerText" localise="true" />
@@ -11,6 +15,7 @@
 		<Attribute name="addFriendsText" value="UI_XMAS2014_Leaderboard_addFriendsText" localise="true" />
 		<Attribute name="anonymousNameText" value="UI_XMAS2014_Leaderboard_anonymousNameText" localise="true" />
 		<Attribute name="gremAlienBigDisplayIcon" value="ICO_XMAS2014_ElfBottleUnlock.rgb" />
+		<Attribute name="bigDisplayIcon" value="ICO_XMAS2014_ElfBottleUnlock.rgb" />
 		<Attribute name="friendButtonColour" value="0d8cceff" />
 		<Attribute name="highlightPlayerTextColour" value="ecca11ff" />
 		<Attribute name="playerButtonColour" value="31f3d5ff" />
@@ -25,7 +30,7 @@
 		<Attribute name="friendsNameRankScoreEntryTextFontSize" value="eFont_Small" />
 		<Attribute name="playerNameRankScoreEntryTextFontSize" value="eFont_SmallBold" />
 		<Attribute name="infoBottomTextFontSize" value="eFont_Small" />
-		<Attribute name="scoreInfoLeftTextFontSize" value="eFont_Small" />
+		<Attribute name="scoreInfoLeftTextFontSize" value="eFont_XS" /><!-- eFont_Small nearly overflowed the panel -->
 		<Attribute name="getEggsButtonTextFontSize" value="eFont_NormalBold" />
 		<Attribute name="playerRankScoreHeadingTextFontSize" value="eFont_NormalBold" />
 		<Attribute name="addFriendsButtonTextFontSize" value="eFont_NormalBold" />

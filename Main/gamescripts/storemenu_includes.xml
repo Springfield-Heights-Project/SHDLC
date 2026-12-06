@@ -106,6 +106,12 @@
       <Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Visible" />
     </Include>
 
+    <!-- XMAS2014 -->
+    <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Categories">
+      <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Objects" />
+
   </TempStores>
 
 
@@ -177,6 +183,12 @@
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
     </Include>
  
+    <!-- XMAS2014 -->
+    <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:InitialBuildings" />
+    <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Buildings">
+      <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+    </Include>
+
 	</Buildings>
 
 
@@ -281,6 +293,11 @@
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
     </Include>
 
+    <!-- XMAS2014 -->
+    <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Characters">
+      <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+    </Include>
+
 	</Characters>
 
 
@@ -357,6 +374,11 @@
     <!-- Thanksgiving2015 -->
     <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Decorations">
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+    </Include>
+
+    <!-- XMAS2014 -->
+    <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Decorations">
+      <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
     </Include>
 
 	</Decorations>
@@ -492,6 +514,12 @@
     <ObjectSet name="ShatteredDreamsMysteryBox_StrangeCity" />
     <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Premium">
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+    </Include>
+
+    <!-- XMAS2014 -->
+    <ObjectSet name="XMAS2014_ShatteredDreamsMysteryBox_Xmas" />
+    <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Premium">
+      <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
     </Include>
 
 	</Premium>

@@ -455,6 +455,15 @@ Wahre Erfüllung!</item>
     <item suffix="blackfriday2021_title">Black Friday 2021</item>
     <item suffix="blackfriday2022_title">Black Friday 2022</item>
     <item suffix="blackfriday2023_title">Black Friday 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">Die Black-Friday-Überraschungsboxen sind jetzt im Shop erhältlich! Gib deine Gold-Marken bis zum 31. Dezember für 1 Marke pro Box aus.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black-Friday-Überraschungsboxen sind da!</item>
+    <item suffix="blackfriday2026_boxeslocked">Wird am 27. November freigeschaltet!</item>
+    <item suffix="blackfriday2026_boxespreview_body">Sieh dir die Überraschungsboxen jetzt schon im Shop an und gib deine Gold-Marken ab dem 27. November aus!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black-Friday-Überraschungsboxen</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Schließe täglich bis zu 5 exklusive Tagesaufgaben ab, um Gold-Marken zu verdienen – spätere bringen noch mehr! Sie werden jeden Tag um Mitternacht zurückgesetzt.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black-Friday-Event freigeschaltet!</item>
+    <item suffix="blackfriday2026_storeinfo">Verdiene Gold-Marken durch Tagesaufgaben und gib sie für Überraschungsboxen aus!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday_shortcutinfo">Cyber Sale-Aktion!</item>
     <item suffix="blackfridaydealin">Cyber Sale-Deal in:</item>
     <item suffix="blackhistory_24hourexpiry_text">Black History endet in {1} h und {2} min! Beeilung! Du kannst es noch rechtzeitig schaffen!</item>
@@ -1572,11 +1581,13 @@ Melde dich jetzt an oder drücke den Zurück-Pfeil, um fortzufahren.</item>
     <item suffix="feb2014_wheel_youwon">Gegenstand in Inventar platziert:</item>
     <item suffix="feds_floatingtext">Bye-Bye, von {0} gerufener Bundesagent</item>
     <item suffix="fedsbutton_systemmessage">Der Agenten-Button schickt Agenten in eine Freund-Stadt! Das bringt Bonuswährung!</item>
+    <item suffix="fedsbutton_tip">Der Agenten-Button schickt Agenten in eine Freund-Stadt!</item>
     <item suffix="fedscleared_systemmessage">Alle Agenten vertrieben, deine Stadt ist sicher. Vorerst …</item>
     <item suffix="fedsfull_body">Die Stadt ist voller Agenten! Komm später wieder oder schicke Agenten in eine andere Stadt.</item>
     <item suffix="fedsfull_title">Zu viele Agenten!</item>
     <item suffix="fedsintown_systemmessage">Ein Freund hat Agenten in dein Springfield geschickt! Antippen, um sie zu entf.!</item>
     <item suffix="fedsinvestigating_systemmessage">Agenten untersuchen illegale Einwanderung.</item>
+    <item suffix="fedsinvestigating_label">Agenten übrig:</item>
     <item suffix="fedsredirect_systemmessage">Lenke sie lieber in die Stadt eines anderen Spielers um.</item>
     <item suffix="fertilizer_plural">Dünger</item>
     <item suffix="fertilizer_singular">Dünger</item>
@@ -5471,8 +5482,8 @@ Dies ist eine inoffizielle Übersetzung der GNU Library General Public License i
     <item suffix="stateofdespair_title">Verzweiflungsstaat</item>
     <item suffix="statues">Statuen</item>
     <item suffix="statustitletext_name">Angreifen</item>
-    <item suffix="statustitletext_pt2_ptone">Winter 2014 Teil 2 Preise</item>
-    <item suffix="statustitletext_ptone">Winter 2014 Teil 1 Preise</item>
+    <item suffix="statustitletext_pt2_ptone">Winter 2026 Teil 2 Preise</item>
+    <item suffix="statustitletext_ptone">Winter 2026 Teil 1 Preise</item>
     <item suffix="steaster_promopanel_gilbubble">Dieser irische Raufbold hat nur Vereinigung im Sinn. Was könnte daran schiefgehen?</item>
     <item suffix="stonecutters_friendaction">Spionagekameras</item>
     <item suffix="stonecutters_friendtip">Tippe Gebäude an, um deine Freunde auszuspionieren und Embleme zu erhalten!</item>
@@ -8153,7 +8164,7 @@ STEIG EINFACH IMMER WEITER AUF</item>
     <item suffix="xmas2014_prizes_pt2_countdown">Jetzt holen, solange es geht! Aktion endet in</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Sammle Glocken von deinen Freunden ein!</item>
     <item suffix="xmas2014_spawnselves">Erzeugt Elfen</item>
-    <item suffix="xmas2014_title">Winter 2014</item>
+    <item suffix="xmas2014_title">Winter 2026</item>
     <item suffix="xmas2014calender_datelocked">Versuche es an einem späteren Tag</item>
     <item suffix="xmas2014calender_dec03">Am 3. Dezember freigeschaltet</item>
     <item suffix="xmas2014calender_dec04">Am 4. Dezember freigeschaltet</item>
@@ -8176,13 +8187,13 @@ STEIG EINFACH IMMER WEITER AUF</item>
     <item suffix="xmas2014guidepanel2_panelone">Tippe Elfen an, um sie in Flaschen zu stecken, und verschieße sie mit der Kanone!</item>
     <item suffix="xmas2014guidepanel2_panelthree">Sammle Elfglocken, um fantastische Preise zu gewinnen!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Sammle Zahnräder, damit deine Kanone mehr Feuerkraft bekommt!</item>
-    <item suffix="xmas2014guidepanel2_tip">Event endet am 14. Januar 2014. Sammelst du rechtzeitig genug Elfglocken?</item>
-    <item suffix="xmas2014guidepanel2_title">Winter 2014 Teil 2 Anleitung</item>
+    <item suffix="xmas2014guidepanel2_tip">Event endet am 18. Januar 2027. Sammelst du rechtzeitig genug Elfglocken?</item>
+    <item suffix="xmas2014guidepanel2_title">Winter 2026 Teil 2 Anleitung</item>
     <item suffix="xmas2014guidepanel_panelone">Stelle Weihnachtsmann-Geschenke in der Spielzeugwerkstatt her.</item>
     <item suffix="xmas2014guidepanel_panelthree">Gewinne Preise: hilf dem Weihnachtsmann, Kindern Geschenke zu machen, die sie eh bald vergessen.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Erledige Aufgaben auf der Liste für Preise und mehr Geschenke.</item>
-    <item suffix="xmas2014guidepanel_tip">Teil 1 endet am 24. Dezember 2014. Sind alle Geschenke rechtzeitig fertig?</item>
-    <item suffix="xmas2014guidepanel_title">Winter 2014 Teil 1 Anleitung</item>
+    <item suffix="xmas2014guidepanel_tip">Teil 1 endet am 24. Dezember 2026. Sind alle Geschenke rechtzeitig fertig?</item>
+    <item suffix="xmas2014guidepanel_title">Winter 2026 Teil 1 Anleitung</item>
     <item suffix="xmas2014prestige_pt1_footer">Gratis-Donuts für je 2000 gesammelte Geschenke!</item>
     <item suffix="xmas2014prestige_pt1_title">Es ist Weihnachten!</item>
     <item suffix="xmas2014prestige_pt1_topstart">Antippen, um 1, 2 oder 3 Donuts zu erhalten!</item>
@@ -8734,14 +8745,5 @@ STEIG EINFACH IMMER WEITER AUF</item>
     <item suffix="zombiecurrency_singular">Hirn</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Bringt 325 MSG-Punkte ein</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Black-Friday-Event freigeschaltet!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Schließe täglich bis zu 5 exklusive Tagesaufgaben ab, um Gold-Marken zu verdienen – spätere bringen noch mehr! Sie werden jeden Tag um Mitternacht zurückgesetzt.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Black-Friday-Überraschungsboxen</item>
-    <item suffix="blackfriday2026_boxespreview_body">Sieh dir die Überraschungsboxen jetzt schon im Shop an und gib deine Gold-Marken ab dem 27. November aus!</item>
-    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Verdiene Gold-Marken durch Tagesaufgaben und gib sie für Überraschungsboxen aus!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">Black-Friday-Überraschungsboxen sind da!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">Die Black-Friday-Überraschungsboxen sind jetzt im Shop erhältlich! Gib deine Gold-Marken bis zum 31. Dezember für 1 Marke pro Box aus.</item>
-    <item suffix="blackfriday2026_boxeslocked">Wird am 27. November freigeschaltet!</item>
   </group>
 </sbtp>

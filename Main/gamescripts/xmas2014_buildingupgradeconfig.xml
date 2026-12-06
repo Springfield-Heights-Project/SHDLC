@@ -7,15 +7,146 @@
 		</Attribute>
 		<Attribute name="levelTextLine1" value="JOB_MarkingUpPrices_name" localise="true" />
 	</KwikEMartMenu>
-	<ElfCannonLevelUpMenu>
+	<ElfCannonLevelUpMenu><!-- the 2014 game drove this upgrade itself; rebuilt on XMAS2015's HotSquisheeStationLevelUpMenu -->
 		<Attribute name="enabled" value="true" />
-		<Attribute name="displayOnly" value="true" />
+		<Attribute>
+			<Requirement type="players land" not="true" />
+			<Attribute name="enabled" value="false" />
+		</Attribute>
+		<Attribute name="maxLevel" value="10000" />
 		<Attribute name="currentLevel" formula="Object::ElfCannonLevel+1" />
+		<Attribute name="nextLevel" formula="Object::ElfCannonLevel+2" />
 		<Attribute name="useObjectVariable" value="Object::ElfCannonLevel" />
+		<Attribute name="closeMenuAfterUpgrade" value="false" />
 		<Attribute name="levelTextLine1" value="UI_upgradePanelCastleLvL_title" localise="true" parameters="levelTextLine1">
 			<AttributeSet name="levelTextLine1">
 				<Attribute name="0" pointer="currentLevel" />
 			</AttributeSet>
+		</Attribute>
+		<Attribute name="levelTextLine2" value="UI_CannonStats_ElvesPerShot" localise="true" parameters="levelTextLine2">
+			<AttributeSet name="levelTextLine2">
+				<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonFireAmount')" />
+			</AttributeSet>
+		</Attribute>
+		<Attribute name="levelTextLine3" value="UI_CannonStats_BellsPerElf" localise="true" parameters="levelTextLine3">
+			<AttributeSet name="levelTextLine3">
+				<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonBerriesPerLevel')" />
+			</AttributeSet>
+		</Attribute>
+		<Attribute name="levelTextLine4" value="UI_CannonStats_Cooldown" localise="true" parameters="levelTextLine4">
+			<AttributeSet name="levelTextLine4">
+				<Attribute name="0" formula="System::evaluate('Selector::XMAS2014_CanonHoursToFirePerLevel')" />
+				<Attribute name="1" formula="System::evaluate('Selector::XMAS2014_CanonMinutesToFirePerLevel')" />
+			</AttributeSet>
+		</Attribute>
+		<Attribute name="maxLevelText" value="UI_maxLevelText_name" />
+		<Attribute name="turnOnGetMoreUI" value="false" />
+		<Attribute name="turnOnTopUpUI" value="true" />
+		<Attribute name="topUpConfigNextLevel" formula="Object::ElfCannonLevel+2" />
+		<Attribute name="topUpConfigTitleText" value="UI_ElfCannon_TopUpConfigTitleText" localise="true" />
+		<Attribute name="topUpConfigBodyText" value="UI_ElfCannon_TopUpConfigBodyText" localise="true" />
+		<Attribute name="topUpConfigBodyImage" value="ICO_XMAS2014_CannonGear_LG" />
+		<Attribute name="levelUpCurrencyBarType" value="CurrencyBar" />
+		<Attribute name="headerCurrencies">
+			<AttributeSet>
+				<Attribute name="currency" value="GunPowder" />
+			</AttributeSet>
+			<AttributeSet>
+				<Attribute name="currency" value="donuts" />
+			</AttributeSet>
+		</Attribute>
+		<Attribute name="GetMoreText" value="GEN_GetMore" />
+		<Attribute name="GetMoreTextFontSize" value="eFont_XSBold" />
+		<Attribute name="CurrencyBarFontSize" value="eFont_SmallBold" />
+		<Attribute name="levelUpImage" value="ICO_XMAS2014_ElfBottleMax_LG" />
+		<Attribute name="getMoreTitle" value="BLD_ElfCannonControl_name" localise="true" />
+		<Attribute>
+			<Requirement type="formula" formula="lessThan(Object::ElfCannonLevel,19)" />
+			<Cost GunPowder="System::evaluate('Selector::XMAS2014_CannonLevelUpCostPerLevel')" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="greaterThan(Object::ElfCannonLevel,18)" />
+			<Cost GunPowder="2.5*(Object::ElfCannonLevel+1)*(Object::ElfCannonLevel+2)" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==0" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForCooldownMin" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==1" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElfBerries" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==2" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElvesPerBlast" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==3" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForCooldownMin" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==4" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElfBerries" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==5" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElvesPerBlast" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==6" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForCooldown" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==7" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElfBerries" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==8" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedToTen" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==9" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElvesPerBlast" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==10" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForCooldownMin" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==11" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElfBerries" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==12" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElvesPerBlast" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==13" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForCooldownMin" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==14" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElfBerries" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==15" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForCooldown" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==16" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElfBerries" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==17" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedForElfBerries" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="Object::ElfCannonLevel==18" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedToTwenty" />
+		</Attribute>
+		<Attribute>
+			<Requirement type="formula" formula="greaterThan(Object::ElfCannonLevel,18)" />
+			<Attribute name="onLevelUpgradeScript" value="XMAS2014_UpgradeScripts:OnElfCannonUpgradedAfterTwenty" />
 		</Attribute>
 	</ElfCannonLevelUpMenu>
 </Attributes>

@@ -1563,11 +1563,11 @@
 			<DataID id="8217" name="YouCanTryNSaveButYouWont" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
 			<DataID id="8218" name="FunzoMania" onDeprecated="delete" />
 			<DataID id="8219" name="CapitalizingOnAnInvestment" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
-			<DataID id="8220" name="HoTraining" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="8221" name="SantasOnTheJob" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="8222" name="SlipperySanta" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="8223" name="AVeryBadIdea" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="8224" name="HardlyASilentNight" onDeprecated="delete" enabled="FLAG_XMAS2014" />
+			<DataID id="8220" name="HoTraining" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="8221" name="SantasOnTheJob" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="8222" name="SlipperySanta" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="8223" name="AVeryBadIdea" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="8224" name="HardlyASilentNight" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
 			<DataID id="8225" name="SantasLittleHelper" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
 			<DataID id="8226" name="Christmas04" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
 			<DataID id="8227" name="Christmas05" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
@@ -1585,11 +1585,11 @@
 			<DataID id="8239" name="BartTheNutcracker" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
 			<DataID id="8240" name="SugarPlumCookie" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
 			<DataID id="8241" name="MoeBeerMoeProblems" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
-			<DataID id="8242" name="AVeryBadIdea2" onDeprecated="delete" enabled="FLAG_XMAS2014" />
+			<DataID id="8242" name="AVeryBadIdea2" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
 			<DataID id="8244" name="Christmas16" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
 			<DataID id="8245" name="MysteryStocking" onDeprecated="delete" startDate="StockingStartDate" endDate="StockingEndDate" />
 			<DataID id="8246" name="ChristmasDummy" onDeprecated="delete" startDate="ChristmasStartDate" endDate="ChristmasEndDate" />
-			<DataID id="8247" name="HoTrainingB" onDeprecated="delete" enabled="FLAG_XMAS2014" />
+			<DataID id="8247" name="HoTrainingB" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
 		</Package>
 		<Package name="Quests_Valentines" rangeFrom="8251" rangeTo="8300">
 			<DataID id="8251" name="ValentinesDay01" onDeprecated="delete" startDate="ValentineStartDate" endDate="ValentineEndDate" />
@@ -2183,16 +2183,16 @@
 		</Package>
 		<Package name="XMAS2013_Quests" rangeFrom="16000" rangeTo="16999">
 			<DataID id="16000" name="ElfHomeTutorial" onDeprecated="delete" enabled="FLAG_XMAS2013" />
-			<DataID id="16001" name="FlandersDualColoredDreamcoat01" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="16002" name="FlandersDualColoredDreamcoat02" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="16003" name="FlandersDualColoredDreamcoat03" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="16004" name="FlandersDualColoredDreamcoat04" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="16005" name="FlandersDualColoredDreamcoat05" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="16006" name="AHolidayHymn01" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="16007" name="AHolidayHymn02" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="16008" name="AHolidayHymn03" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="16009" name="AHolidayHymn04" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="16010" name="AHolidayHymn05" onDeprecated="delete" enabled="FLAG_XMAS2014" />
+			<DataID id="16001" name="FlandersDualColoredDreamcoat01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="16002" name="FlandersDualColoredDreamcoat02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="16003" name="FlandersDualColoredDreamcoat03" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="16004" name="FlandersDualColoredDreamcoat04" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="16005" name="FlandersDualColoredDreamcoat05" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="16006" name="AHolidayHymn01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="16007" name="AHolidayHymn02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="16008" name="AHolidayHymn03" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="16009" name="AHolidayHymn04" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<DataID id="16010" name="AHolidayHymn05" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtTwoEnd" />
 			<DataID id="16011" name="HowMrSimpsonStoleChristmas01" />
 			<DataID id="16012" name="HowMrSimpsonStoleChristmas02" />
 			<DataID id="16013" name="HowMrSimpsonStoleChristmas03" />
@@ -3156,199 +3156,16 @@
 			<DataID id="52999" name="PromoBlackFridayQuest" status="deprecated" onDeprecated="delete" endDate="CMStartDate" />
 		</Package>
 		<Package name="XMAS2014_Quests" rangeFrom="53000" rangeTo="53199">
-			<DataID id="53000" name="TheTwinMogulsOfNedFlanders01" />
-			<DataID id="53001" name="TheTwinMogulsOfNedFlanders02" />
-			<DataID id="53002" name="TheTwinMogulsOfNedFlanders03" />
-			<DataID id="53003" name="TheTwinMogulsOfNedFlanders04" />
-			<DataID id="53004" name="TheTwinMogulsOfNedFlanders05" />
-			<DataID id="53005" name="BabyBackRibs01" />
-			<DataID id="53006" name="BabyBackRibs02" />
-			<DataID id="53007" name="BabyBackRibs03" />
-			<DataID id="53008" name="BabyBackRibs04" />
-			<DataID id="53009" name="BabyBackRibs05" />
-			<DataID id="53020" name="SpecialHelper01" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53021" name="SpecialHelper02" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53022" name="SpecialHelper03" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53023" name="SpecialHelper04" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53024" name="SpecialHelper05" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53025" name="SpecialHelper06" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53026" name="FrankincenseMyrrhAndDonuts01" />
-			<DataID id="53027" name="FrankincenseMyrrhAndDonuts02" />
-			<DataID id="53029" name="NewYearsEve2014Promo" />
-			<DataID id="53030" name="TheItalianGrenadessance01" />
-			<DataID id="53031" name="TheItalianGrenadessance02" />
-			<DataID id="53032" name="TheItalianGrenadessance03" />
-			<DataID id="53110" name="WhoWantsToBeABillionaire01" />
-			<DataID id="53111" name="WhoWantsToBeABillionaire02" />
-			<DataID id="53112" name="WhoWantsToBeABillionaire03" />
-			<DataID id="53113" name="WhoWantsToBeABillionaire04" />
-			<DataID id="53114" name="WhoWantsToBeABillionaire05" />
-			<DataID id="53115" name="WhoWantsToBeABillionaire06" />
-			<DataID id="53116" name="WhoWantsToBeABillionaire07" />
-			<DataID id="53117" name="WhoWantsToBeABillionaire08" />
-			<DataID id="53120" name="ThePrincessNerd01" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53121" name="ThePrincessNerd01Alternate" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53128" name="AwardPrinceMartin" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53129" name="ThePrincessNerd02" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53130" name="ThePrincessNerd03" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53131" name="ThePrincessNerd04" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53132" name="ThePrincessNerd05" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53133" name="ThePrincessNerd06" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53134" name="ThePrincessNerd07" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53135" name="ThePrincessNerd08" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53140" name="SetCannonLevel" />
-			<DataID id="53190" name="EbenezerBurnsPreXMAS2014False" />
-			<DataID id="53191" name="MrCostingtonPreXMAS2014False" />
-			<DataID id="53192" name="MrPlowPreXMAS2014False" />
-			<DataID id="53193" name="PlowKingPreXMAS2014False" />
-			<DataID id="53194" name="SantaFlandersPreXMAS2014False" />
-			<DataID id="53195" name="SantaHomerPreXMAS2014False" />
-			<DataID id="53199" name="AwardDecoratedLardLadsDonuts" onDeprecated="delete" startDate="XMASDayTwentyFourteenStart" endDate="XMASDayTwentyFourteenEnd" />
+			<Include path="XMAS2014_Quests.xml:QuestPackage:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Quests_Pt1" rangeFrom="53200" rangeTo="53699">
-			<DataID id="53200" name="JingleBellWreck01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53201" name="JingleBellWreck02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53202" name="JingleBellWreck03" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53203" name="JingleBellWreck04" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53204" name="JingleBellWreck05" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53205" name="JingleBellWreck06" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53206" name="JingleBellWreck07" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53207" name="JingleBellWreck08" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53208" name="JingleBellWreck09" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53209" name="JingleBellWreck10" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53210" name="JingleBellWreck11" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53211" name="JingleBellWreck12" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53212" name="JingleBellWreck13" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53213" name="JingleBellWreck14" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53214" name="JingleBellWreck15" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53215" name="SantasList01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53216" name="SantasList02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53217" name="SantasList03" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53218" name="SantasList04" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53219" name="SantasList05" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53220" name="SantasList06" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53222" name="RedirectingFeds" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53223" name="PixiePlight" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53224" name="GreenIsGoodGreenWorks01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53225" name="GreenIsGoodGreenWorks02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53301" name="FirstFedsFound" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53302" name="XMAS2014PrestigeCycle_Pt1" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53303" name="XMAS2014_Pt1_DailyBonusElfCheck" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53400" name="ChristmasFloat" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53402" name="APunchBelowtheBell" onDeprecated="delete" />
-			<DataID id="53403" name="ThisGodBroughtToYouBy" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53404" name="TakingthePlunge" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53405" name="FirstEverChristmasTree" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53406" name="BadToTheBone" />
-			<DataID id="53407" name="OurHomeandNativityLand" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53408" name="FrostyTheHitman" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53409" name="Part1_PrizeTrackComplete" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53410" name="GhostofChristmasPast" />
-			<DataID id="53499" name="IsJingleBellWreck01Started" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53500" name="IsJingleBellWreck01Complete" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+			<Include path="XMAS2014_Quests_Pt1.xml:QuestPackage:MasterList" />
 		</Package>
 		<Package name="XMAS2014_QuestLotQuests_Pt1" rangeFrom="53700" rangeTo="53799">
-			<DataID id="53700" name="SantaTask00a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53701" name="SantaTask00b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53702" name="SantaTask00c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53703" name="SantaTask01a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53704" name="SantaTask01b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53705" name="SantaTask01c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53706" name="SantaTask02a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53707" name="SantaTask02b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53708" name="SantaTask02c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53709" name="SantaTask03a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53710" name="SantaTask03b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53711" name="SantaTask03c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53712" name="SantaTask04a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53713" name="SantaTask04b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53714" name="SantaTask04c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53715" name="SantaTask05a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53716" name="SantaTask05b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53717" name="SantaTask05c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53718" name="SantaTask06a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53719" name="SantaTask06b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53720" name="SantaTask06c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53721" name="SantaTask07a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53722" name="SantaTask07b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53723" name="SantaTask07c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53724" name="SantaTask08a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53725" name="SantaTask08b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53726" name="SantaTask08c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53727" name="SantaTask09a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53728" name="SantaTask09b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53729" name="SantaTask09c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53730" name="SantaTask10a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53731" name="SantaTask10b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53732" name="SantaTask10c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53733" name="SantaTask11a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53734" name="SantaTask11b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53735" name="SantaTask11c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53736" name="SantaTask12a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53737" name="SantaTask12b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53738" name="SantaTask12c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53739" name="SantaTask13a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53740" name="SantaTask13b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53741" name="SantaTask13c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53742" name="SantaTask14a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53743" name="SantaTask14b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53744" name="SantaTask14c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53745" name="SantaTask15a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53746" name="SantaTask15b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53747" name="SantaTask15c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53748" name="SantaTask16a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53749" name="SantaTask16b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53750" name="SantaTask16c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53751" name="SantaTask17a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53752" name="SantaTask17b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53753" name="SantaTask17c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53754" name="SantaTask18a" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53755" name="SantaTask18b" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="53756" name="SantaTask18c" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+			<Include path="XMAS2014_QuestLotQuests_Pt1.xml:QuestPackage:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Quests_Pt2" rangeFrom="53800" rangeTo="53949">
-			<DataID id="53813" name="BetterOnesElf01" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53814" name="BetterOnesElf02" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53815" name="BetterOnesElf03" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53816" name="BetterOnesElf04" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53817" name="DeleteSanta" />
-			<DataID id="53818" name="BellBonus" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53820" name="AnnualGiftMan" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53821" name="ElfBottler" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53822" name="AVeryBreweryChristmasPt1" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53823" name="AVeryBreweryChristmasPt2" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53829" name="TheNorthPole" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53830" name="AllSequelsArentEqual" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53831" name="CabooseontheLoose" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53832" name="TropicalIslandNofari" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="53833" name="BestNewYearsDayEver01" onDeprecated="delete" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
-			<DataID id="53834" name="BestNewYearsDayEver02" onDeprecated="delete" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
-			<DataID id="53835" name="BestNewYearsDayEver03" onDeprecated="delete" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
-			<DataID id="53836" name="BestNewYearsDayEver04" onDeprecated="delete" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
-			<DataID id="53837" name="DrNoEl" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53838" name="BestNewYearsDayEver05" onDeprecated="delete" startDate="XMASTwentyFourteenNewYearsDay" endDate="XMASTwentyFourteenNewYearsDayEnd" />
-			<DataID id="53849" name="AVeryBreweryChristmasPt1Reward" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53900" name="ProjectAfterParty01" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53901" name="ProjectAfterParty01_Alt" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53902" name="ChristmasWasHere" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53903" name="ProjectAfterParty02" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53905" name="ProjectAfterParty03" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53906" name="OCannonbaum01" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53907" name="OCannonbaum02" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53908" name="OCannonbaum03" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53909" name="OCannonbaum04" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53910" name="ProjectAfterParty04" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53911" name="ProjectAfterParty05" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53912" name="ProjectAfterParty06" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53913" name="ProjectAfterParty07" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53914" name="ProjectAfterParty08" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53915" name="ProjectAfterParty09" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53916" name="ProjectAfterParty10" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53917" name="ProjectAfterParty11" />
-			<DataID id="53918" name="ProjectAfterParty12" />
-			<DataID id="53919" name="ProjectAfterParty13" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="53920" name="ProjectAfterParty11EndDummy" />
-			<DataID id="53921" name="ProjectAfterParty12EndDummy" />
+			<Include path="XMAS2014_Quests_Pt2.xml:QuestPackage:MasterList" />
 		</Package>
 		<Package name="MoneyMountain_Quests" rangeFrom="53950" rangeTo="53999">
 			<DataID id="53950" name="RollingInIt" />

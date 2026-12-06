@@ -456,6 +456,15 @@ Now this is fulfillment!</item>
     <item suffix="blackfriday2021_title">Black Friday 2021</item>
     <item suffix="blackfriday2022_title">Black Friday 2022</item>
     <item suffix="blackfriday2023_title">Black Friday 2023</item>
+    <item suffix="blackfriday2026_boxesavailable_body">The Black Friday Mystery Boxes are now available in the Store! Spend your Golden Tokens for 1 Token per box until December 31.</item>
+    <item suffix="blackfriday2026_boxesavailable_title">Black Friday Mystery Boxes Are Here!</item>
+    <item suffix="blackfriday2026_boxeslocked">Unlocks November 27!</item>
+    <item suffix="blackfriday2026_boxespreview_body">Preview the Mystery Boxes in the Store now, and spend your Golden Tokens starting November 27!</item>
+    <item suffix="blackfriday2026_boxespreview_title">Black Friday Mystery Boxes</item>
+    <item suffix="blackfriday2026_eventunlocked_body">Complete up to 5 exclusive Daily Tasks each day to earn Golden Tokens—later tasks award even more! Tasks reset daily at midnight.</item>
+    <item suffix="blackfriday2026_eventunlocked_title">Black Friday Event Unlocked!</item>
+    <item suffix="blackfriday2026_storeinfo">Earn Golden Tokens from Daily Tasks and spend them on Mystery Boxes!</item>
+    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
     <item suffix="blackfriday_shortcutinfo">Black Friday Promotion!</item>
     <item suffix="blackfridaydealin">Black Friday Deal in:</item>
     <item suffix="blackhistory_24hourexpiry_text">Black History is ending in {1}:{2}! Pick up the pace! You've still got time to finish!</item>
@@ -1576,11 +1585,13 @@ Sign up now, or press the back arrow to continue.</item>
     <item suffix="feb2014_wheel_youwon">Item placed in Inventory:</item>
     <item suffix="feds_floatingtext">Bye Bye Federal Agent Called by {0}</item>
     <item suffix="fedsbutton_systemmessage">Use the Fed button to call a Fed in your friend's town! Feds earn bonus currency!</item>
+    <item suffix="fedsbutton_tip">Use the Fed button to call a Fed in your friend's town!</item>
     <item suffix="fedscleared_systemmessage">All Feds have been driven away, your town is safe. For now…</item>
     <item suffix="fedsfull_body">This town is currently heaving with Feds! Come back later or call Feds in someone elses town.</item>
     <item suffix="fedsfull_title">Too Many Feds!</item>
     <item suffix="fedsintown_systemmessage">A friend has sent feds to investigate your Springfield! Tap them to remove them!</item>
     <item suffix="fedsinvestigating_systemmessage">Feds are investigating illegal immigration.</item>
+    <item suffix="fedsinvestigating_label">Feds Left:</item>
     <item suffix="fedsredirect_systemmessage">Better redirect them to someone else's town.</item>
     <item suffix="fertilizer_plural">Fertilizer</item>
     <item suffix="fertilizer_singular">Fertilizer</item>
@@ -5525,8 +5536,8 @@ current quest and earn its reward.</item>
     <item suffix="stateofdespair_title">State of Despair</item>
     <item suffix="statues">Statues</item>
     <item suffix="statustitletext_name">Attack {Object::LocalisedName}</item>
-    <item suffix="statustitletext_pt2_ptone">Winter 2014 Part 2 Prizes</item>
-    <item suffix="statustitletext_ptone">Winter 2014 Part 1 Prizes</item>
+    <item suffix="statustitletext_pt2_ptone">Winter 2026 Part 2 Prizes</item>
+    <item suffix="statustitletext_ptone">Winter 2026 Part 1 Prizes</item>
     <item suffix="steaster_promopanel_gilbubble">This Irish brawler is all about unification. How could this go wrong?</item>
     <item suffix="stonecutters_friendaction">Spy Cameras</item>
     <item suffix="stonecutters_friendtip">Tap on buildings to Spy on Your friends and earn Emblems!</item>
@@ -8247,7 +8258,7 @@ KEEP UPGRADING MINDLESSLY FOREVER</item>
     <item suffix="xmas2014_prizes_pt2_countdown">Get them while you can! Ends in</item>
     <item suffix="xmas2014_pt2_friendmaphelp_text">Collect bells from your friends!</item>
     <item suffix="xmas2014_spawnselves">Spawns Elves</item>
-    <item suffix="xmas2014_title">Winter 2014</item>
+    <item suffix="xmas2014_title">Winter 2026</item>
     <item suffix="xmas2014calender_datelocked">Check again on a later day</item>
     <item suffix="xmas2014calender_dec03">Unlocks December 3</item>
     <item suffix="xmas2014calender_dec04">Unlocks December 4</item>
@@ -8270,13 +8281,13 @@ KEEP UPGRADING MINDLESSLY FOREVER</item>
     <item suffix="xmas2014guidepanel2_panelone">Tap partying elves to capture them in bottles, then ‘deport’ them using the cannon!</item>
     <item suffix="xmas2014guidepanel2_panelthree">Accumulate Elf Bells to win amazing prizes!</item>
     <item suffix="xmas2014guidepanel2_paneltwo">Collect Cogwheels to upgrade your cannon for more fire power!</item>
-    <item suffix="xmas2014guidepanel2_tip">Event ends on January 14th, 2014. Can you collect enough Elf Bells in time?</item>
-    <item suffix="xmas2014guidepanel2_title">Winter 2014 Part 2 Guide</item>
+    <item suffix="xmas2014guidepanel2_tip">Event ends on January 18th, 2027. Can you collect enough Elf Bells in time?</item>
+    <item suffix="xmas2014guidepanel2_title">Winter 2026 Part 2 Guide</item>
     <item suffix="xmas2014guidepanel_panelone">Make Presents for Santa in the Toy Workshop.</item>
     <item suffix="xmas2014guidepanel_panelthree">Win amazing prizes for helping Santa give children giant piles of toys that they will forget by New Year’s.</item>
     <item suffix="xmas2014guidepanel_paneltwo">Finish tasks on Santa's list for prizes and more presents.</item>
-    <item suffix="xmas2014guidepanel_tip">Part 1 ends on December 24th, 2014. Can you make all the presents in time?</item>
-    <item suffix="xmas2014guidepanel_title">Winter 2014 Part 1 Guide</item>
+    <item suffix="xmas2014guidepanel_tip">Part 1 ends on December 24th, 2026. Can you make all the presents in time?</item>
+    <item suffix="xmas2014guidepanel_title">Winter 2026 Part 1 Guide</item>
     <item suffix="xmas2014prestige_pt1_footer">Free Donuts for every 2000 Presents collected!</item>
     <item suffix="xmas2014prestige_pt1_title">It's Christmas!</item>
     <item suffix="xmas2014prestige_pt1_topstart">Tap to reveal one, two or three donuts!</item>
@@ -8828,14 +8839,5 @@ KEEP UPGRADING MINDLESSLY FOREVER</item>
     <item suffix="zombiecurrency_singular">Brain</item>
     <item suffix="zombies">Zombies</item>
     <item suffix="zombiesandwich_excitingtext">Awards 325 MAG Points</item>
-    <item suffix="blackfriday2026_eventunlocked_title">Black Friday Event Unlocked!</item>
-    <item suffix="blackfriday2026_eventunlocked_body">Complete up to 5 exclusive Daily Tasks each day to earn Golden Tokens—later tasks award even more! Tasks reset daily at midnight.</item>
-    <item suffix="blackfriday2026_boxespreview_title">Black Friday Mystery Boxes</item>
-    <item suffix="blackfriday2026_boxespreview_body">Preview the Mystery Boxes in the Store now, and spend your Golden Tokens starting November 27!</item>
-    <item suffix="blackfriday2026_storetitle">Black Friday 2026</item>
-    <item suffix="blackfriday2026_storeinfo">Earn Golden Tokens from Daily Tasks and spend them on Mystery Boxes!</item>
-    <item suffix="blackfriday2026_boxesavailable_title">Black Friday Mystery Boxes Are Here!</item>
-    <item suffix="blackfriday2026_boxesavailable_body">The Black Friday Mystery Boxes are now available in the Store! Spend your Golden Tokens for 1 Token per box until December 31.</item>
-    <item suffix="blackfriday2026_boxeslocked">Unlocks November 27!</item>
   </group>
 </sbtp>

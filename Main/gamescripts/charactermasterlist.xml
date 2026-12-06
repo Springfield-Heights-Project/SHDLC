@@ -458,20 +458,13 @@
 			<DataID id="43001" name="PromoGil_CyberMonday" status="deprecated" onDeprecated="delete" />
 		</Package>
 		<Package name="XMAS2014_Characters" rangeFrom="44000" rangeTo="44099">
-			<DataID id="44000" name="Xmas2014_Santa" />
-			<DataID id="44001" name="Zutroy" />
-			<DataID id="44002" name="KingWinter" />
-			<DataID id="44050" name="AnnualGiftMan" />
-			<DataID id="44051" name="BonestormSanta" />
-			<DataID id="44052" name="FrostyTheHitman" />
+			<Include path="XMAS2014_Characters.xml:Characters:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Characters_Pt1" rangeFrom="44100" rangeTo="44499">
-			<DataID id="44100" name="Xmas014_Elf" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="44101" name="FederalAgent" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="44102" name="Xmas014_DummyElf" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+			<Include path="XMAS2014_Characters_Pt1.xml:Characters:MasterList" />
 		</Package>
 		<Package name="XMAS2014_Characters_Pt2" rangeFrom="44500" rangeTo="44999">
-			<DataID id="44500" name="Xmas014_BadElf" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" endDate="XMASTwentyFourteenPtTwoEnd" />
+			<Include path="XMAS2014_Characters_Pt2.xml:Characters:MasterList" />
 		</Package>
 		<Package name="Janey_Characters" rangeFrom="42000" rangeTo="42999">
 			<DataID id="42000" name="Janey" />

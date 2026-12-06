@@ -291,17 +291,13 @@
 			<DataID id="4181" name="PromoCyberMonday_SpecialEvent" status="deprecated" onDeprecated="delete" startDate="CMStartDate" endDate="CMEndDate" />
 		</Package>
 		<Package name="XMAS2014_SpecialEvents" rangeFrom="4190" rangeTo="4192">
-			<DataID id="4190" name="XMAS2014" status="deprecated" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="4191" name="XMAS2014_Merchandising" status="deprecated" onDeprecated="delete" enabled="FLAG_XMAS2014" />
-			<DataID id="4192" name="NewYearsEve2014_Merchandising" status="deprecated" onDeprecated="delete" enabled="FLAG_XMAS2014" />
+			<Include path="XMAS2014_SpecialEvents.xml:SpecialEvents:MasterList" />
 		</Package>
 		<Package name="XMAS2014_SpecialEvents_Pt1" rangeFrom="4193" rangeTo="4196">
-			<DataID id="4193" name="XMAS2014_Pt1" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
-			<DataID id="4194" name="XMAS2014_Crossover" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenCrossoverStart" endDate="XMASTwentyFourteenPtOneEnd" />
+			<Include path="XMAS2014_SpecialEvents_Pt1.xml:SpecialEvents:MasterList" />
 		</Package>
 		<Package name="XMAS2014_SpecialEvents_Pt2" rangeFrom="4197" rangeTo="4199">
-			<DataID id="4197" name="XMAS2014_Pt2" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
-			<DataID id="4198" name="XMAS2014_Pt2_BadElvesSpawning" status="deprecated" onDeprecated="delete" startDate="XMASTwentyFourteenPtTwoStart" enabled="FLAG_XMAS2014" />
+			<Include path="XMAS2014_SpecialEvents_Pt2.xml:SpecialEvents:MasterList" />
 		</Package>
 		<Package name="ElonMusk_SpecialEvents" rangeFrom="4270" rangeTo="4271">
 			<DataID id="4270" name="ElonMusk" status="deprecated" onDeprecated="delete" endDate="ElonMusk_HardEndDate" />

@@ -512,6 +512,7 @@
 		<Group name="Yokels" />
 		<Group name="LARPers" />
 		<Group name="Preppers" />
+		<Group name="XMAS2014_Elves" />
 	</CharacterGroupNames>
 	<ConsumableGroupNames>
 		<Group name="EasterBoxes" />

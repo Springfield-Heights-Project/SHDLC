@@ -78,6 +78,18 @@
 			<Sound sound="sfx_EA_TSTO_ambient_holiday_oneshot.caf" />
 		</Action>
 	</WindSound>
+	<GoToHubPrizeTrack>
+		<Action type="gotoState" state="GameState_HubPrizeTrack" forceState="true">
+			<Extras>
+				<Attribute name="helpButtonScript" value="XMAS2014_Scripts:LaunchGuidePanel" />
+				<Attribute name="specialEvent" value="XMAS2014" />
+				<Attribute name="exitButtonScript" value="MiscScripts:GoToInGame" />
+			</Extras>
+		</Action>
+	</GoToHubPrizeTrack>
+	<PartTwoPrizeTrackTab ignoreHUD="true">
+		<Action type="notification" title="UI_XMAS2014_title" button="UI_OK" text="UI_prizeTrackInFutureText_PTONE" tooltip="UI_Superheroes2_PrizeTrack_Future_toolTip" icon="ico_xmas2014_trophy" darken="true" />
+	</PartTwoPrizeTrackTab>
 	<LaunchGuidePanel>
 		<Action type="gotoState" state="GameState_SpecialEventGuide" extras="XMAS2014_GameConfig:GuidePanelGoToExtras" />
 	</LaunchGuidePanel>
@@ -89,6 +101,7 @@
 				<Requirement type="time" end="XMASTwentyFourteenPtOneEnd" />
 			</Requirements>
 			<True>
+				<Action type="reparseBuildMenu" />
 				<Action type="recommendation" recType="Event" eventName="SET_Winter2014_name" name="XMAS2014ScriptObject" />
 			</True>
 			<False>
@@ -102,6 +115,7 @@
 						<Requirement type="time" end="XMASTwentyFourteenPtTwoEnd" />
 					</Requirements>
 					<True>
+						<Action type="reparseBuildMenu" />
 						<Action type="recommendation" recType="Event" eventName="SET_Winter2014_name" name="XMAS2014ScriptObject_Pt2" />
 					</True>
 				</Action>
@@ -525,12 +539,13 @@
 				</Requirement>
 			</Requirements>
 			<True>
+				<Action type="reparseBuildMenu" />
 				<Action type="recommendation" recType="Event" eventName="EVENT_NewYears2014_name" name="NewYearsEve2014PromoScriptObject" />
 			</True>
 		</Action>
 	</NewYearsEve2014Promo_End>
 	<EnterNewYearsEve2014PromoCategory>
-		<Action type="focusOnMenuItem" menuCategory="NewYearsEve2014Promo" />
+		<Action type="focusOnMenuItem" itemName="CrateOfFireworks" menuCategory="XMAS2014" />
 	</EnterNewYearsEve2014PromoCategory>
 	<TheItalianGrenadessance01_Start>
 		<Action type="dialogue" character="Giuseppe" text="QST_TheItalianGrenadessance01_3_dlg_Start_1_Giuseppe" revealSpeed="medium" />

@@ -2579,7 +2579,7 @@
     <item suffix="dyn_undermaintenance_name">正在进行维护</item>
     <item suffix="err_invalidtoken_body">该帐户已登录另一设备。</item>
     <item suffix="err_invalidtoken_name">无法保存</item>
-    <item suffix="event_newyears2014_name">2015 新年</item>
+    <item suffix="event_newyears2014_name">2027 新年</item>
     <item suffix="evt_shootingdownufo02_3_dlg_start_1_kang">阻止它！我们的飞船只能再挨两次那样的袭击！</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_1_kang">疼、疼、疼！我觉得有条触手缠绕住了。</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_2_frink">太准了！我在仓库里放了一把新镭射枪。</item>
@@ -3219,7 +3219,7 @@
     <item suffix="set_werewolves_name">狼人</item>
     <item suffix="set_whackingday_name">《屠蛇节》</item>
     <item suffix="set_whentheboughbreaks_name">爬得高，摔得惨</item>
-    <item suffix="set_winter2014_name">2014年冬季</item>
+    <item suffix="set_winter2014_name">2026年冬季</item>
     <item suffix="set_winter2015_name">2015年冬季</item>
     <item suffix="set_winter2016_name">2016年冬季</item>
     <item suffix="set_winter2017_name">2017年冬季</item>

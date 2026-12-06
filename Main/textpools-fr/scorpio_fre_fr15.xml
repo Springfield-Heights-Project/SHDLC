@@ -2580,7 +2580,7 @@
     <item suffix="dyn_undermaintenance_name">Maintenance en cours</item>
     <item suffix="err_invalidtoken_body">Ce compte est déjà connecté sur un autre appareil.</item>
     <item suffix="err_invalidtoken_name">Échec sauvegarde</item>
-    <item suffix="event_newyears2014_name">Nouvel An 2015</item>
+    <item suffix="event_newyears2014_name">Nouvel An 2027</item>
     <item suffix="evt_shootingdownufo02_3_dlg_start_1_kang">Arrêtez ! Notre vaisseau ne pourra guère encaisser plus de deux autres coups !</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_1_kang">Aïe. OUILLE ! Je crois que je me suis tordu un tentacule.</item>
     <item suffix="evt_shootingdownufo03_3_dlg_start_2_frink">Dans le mille ! J’ai un nouveau pistolet laser en réserve pour vous.</item>
@@ -3220,7 +3220,7 @@ d'espace de stockage pour fonctionner.</item>
     <item suffix="set_werewolves_name">Loups-garous</item>
     <item suffix="set_whackingday_name">Jour de la Raclée</item>
     <item suffix="set_whentheboughbreaks_name">Histoires de bébés</item>
-    <item suffix="set_winter2014_name">Hiver 2014</item>
+    <item suffix="set_winter2014_name">Hiver 2026</item>
     <item suffix="set_winter2015_name">Hiver 2015</item>
     <item suffix="set_winter2016_name">Hiver 2016</item>
     <item suffix="set_winter2017_name">Fêtes 2017</item>

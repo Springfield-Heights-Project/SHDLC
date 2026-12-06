@@ -189,6 +189,10 @@
 			<Requirement type="quest" quest="SantaHomerPreXMAS2014False" />
 			<Requirement type="item" item="Bowlarama" checkInventoryOnly="false" />
 			<Requirement type="quest started" quest="HoTrainingB" not="true" />
+			<Requirement type="conditional" logic="OR">
+				<Requirement type="quest" quest="JingleBellWreck02" />
+				<Requirement type="time" start="XMASTwentyFourteenPtTwoStart" />
+			</Requirement>
 		</Requirements>
 		<StartScript package="Quests_Christmas_Scripts" name="HoTraining_Start" triggerType="character" character="Homer" />
 		<Objectives>
@@ -206,6 +210,10 @@
 			<Requirement type="quest" quest="SantaHomerPreXMAS2014False" />
 			<Requirement type="item" item="Bowlarama" checkInventoryOnly="false" not="true" />
 			<Requirement type="quest started" quest="HoTraining" not="true" />
+			<Requirement type="conditional" logic="OR">
+				<Requirement type="quest" quest="JingleBellWreck02" />
+				<Requirement type="time" start="XMASTwentyFourteenPtTwoStart" />
+			</Requirement>
 		</Requirements>
 		<StartScript package="Quests_Christmas_Scripts" name="HoTraining_Start" triggerType="character" character="Homer" />
 		<Objectives>
