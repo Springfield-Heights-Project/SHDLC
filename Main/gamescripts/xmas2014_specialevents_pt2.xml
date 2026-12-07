@@ -385,6 +385,12 @@
 				<OnEvent onObject="${NAME}" event="BuildingVandalized" user="remote">
 					<Script name="OnFriendTouchesElfCannon" package="XMAS2014_Scripts_Pt2" />
 				</OnEvent>
+				<TouchIcon value="Indicator_XMAS2014_Spark.rgb" removeOnTouch="false" touchBuildingOnTouch="true"><!-- the ready spark the retired minigame showed: while the cannon has shots left; tapping it taps the cannon -->
+					<Requirements>
+						<Requirement type="players land" />
+						<Requirement type="formula" formula="lessThan(User::getVariable('timesToFire'), 3)" />
+					</Requirements>
+				</TouchIcon>
 			</Building>
 		</Buildings>
 		<Variable name="XMAS2014ToolStunner" value="false" />
