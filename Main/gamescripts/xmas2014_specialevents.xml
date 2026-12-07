@@ -123,6 +123,23 @@
 			</PrizeList>
 		</PrizeLists>
 		<Jobs>
+			<!-- Santa Flanders' Dreamcoat jobs only unlock for the XMAS2015 copies of the quests: also unlock them for this event's -->
+			<Job name="GetSlightlyTooReligiousAsSanta">
+				<Requirements>
+					<Requirement type="conditional" logic="OR">
+						<Requirement type="active quest" quest="FlandersDualColoredDreamcoat01" />
+						<Requirement type="active quest" quest="FlandersDualColoredDreamcoat01_XMAS2015" />
+					</Requirement>
+				</Requirements>
+			</Job>
+			<Job name="DeliverATooReligiousSermon">
+				<Requirements>
+					<Requirement type="conditional" logic="OR">
+						<Requirement type="active quest" quest="FlandersDualColoredDreamcoat02" />
+						<Requirement type="active quest" quest="FlandersDualColoredDreamcoat02_XMAS2015" />
+					</Requirement>
+				</Requirements>
+			</Job>
 			<Job name="PayTooMuchForAComicBook">
 				<Requirements>
 					<Requirement type="active quest" quest="WhoWantsToBeABillionaire03" />
