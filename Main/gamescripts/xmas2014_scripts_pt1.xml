@@ -184,6 +184,10 @@
 	<DummySetSkin04 parallel="true">
 		<Action type="program"><Program><![CDATA[#program; Character::setSkin(Script::getObjectInstance(), 'DummyLittleElf04');]]></Program></Action>
 	</DummySetSkin04>
+	<ElfMakeToysDoneQuestEnd parallel="true" ignoreHUD="true"><!-- end of the ElfMakeToysDone01-04 quests: after the victory pose, start every idle elf's job -->
+		<Action type="delay" time="4" />
+		<Action type="runScript" script="StartIdleElves" package="XMAS2014_Scripts_Pt1" />
+	</ElfMakeToysDoneQuestEnd>
 	<StartIdleElves parallel="true">
 		<Action type="runScriptOnAll" character="Xmas014_Elf" script="ElfStartMakeToysIfIdle" package="XMAS2014_Scripts_Pt1" />
 	</StartIdleElves>

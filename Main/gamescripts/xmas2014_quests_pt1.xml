@@ -40,6 +40,10 @@
 		<DataID id="53410" name="GhostofChristmasPast" />
 		<DataID id="53499" name="IsJingleBellWreck01Started" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
 		<DataID id="53500" name="IsJingleBellWreck01Complete" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53510" name="ElfMakeToysDone01" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53511" name="ElfMakeToysDone02" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53512" name="ElfMakeToysDone03" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
+		<DataID id="53513" name="ElfMakeToysDone04" onDeprecated="delete" startDate="XMASTwentyFourteenPtOneStart" endDate="XMASTwentyFourteenPtOneEnd" />
 	</MasterList>
 	<Quest id="53200" name="JingleBellWreck01" tags="eventquest" icon="Santa">
 		<Priority custom="101" />
@@ -594,5 +598,42 @@
 		<Objectives>
 			<Objective type="none" />
 		</Objectives>
+	</Quest>
+	<!-- hidden repeatable quests: each time an elf's Make Toys job is collected (also by the IRS radius collection, which skips the job's OnJobCompleteScript), restart every idle elf -->
+	<Quest id="53510" name="ElfMakeToysDone01" tags="dummy" repeatable="true" start_waits_idle="false" end_waits_idle="false">
+		<Requirements>
+			<Requirement type="variable" variable="XMAS2014_Pt1" />
+		</Requirements>
+		<Objectives>
+			<Objective type="complete job" job="MakeToysXmas2014" quantity="1" progress="quest" />
+		</Objectives>
+		<EndScript package="XMAS2014_Scripts_Pt1" name="ElfMakeToysDoneQuestEnd" />
+	</Quest>
+	<Quest id="53511" name="ElfMakeToysDone02" tags="dummy" repeatable="true" start_waits_idle="false" end_waits_idle="false">
+		<Requirements>
+			<Requirement type="variable" variable="XMAS2014_Pt1" />
+		</Requirements>
+		<Objectives>
+			<Objective type="complete job" job="MakeToysXmas2014_Elf02" quantity="1" progress="quest" />
+		</Objectives>
+		<EndScript package="XMAS2014_Scripts_Pt1" name="ElfMakeToysDoneQuestEnd" />
+	</Quest>
+	<Quest id="53512" name="ElfMakeToysDone03" tags="dummy" repeatable="true" start_waits_idle="false" end_waits_idle="false">
+		<Requirements>
+			<Requirement type="variable" variable="XMAS2014_Pt1" />
+		</Requirements>
+		<Objectives>
+			<Objective type="complete job" job="MakeToysXmas2014_Elf03" quantity="1" progress="quest" />
+		</Objectives>
+		<EndScript package="XMAS2014_Scripts_Pt1" name="ElfMakeToysDoneQuestEnd" />
+	</Quest>
+	<Quest id="53513" name="ElfMakeToysDone04" tags="dummy" repeatable="true" start_waits_idle="false" end_waits_idle="false">
+		<Requirements>
+			<Requirement type="variable" variable="XMAS2014_Pt1" />
+		</Requirements>
+		<Objectives>
+			<Objective type="complete job" job="MakeToysXmas2014_Elf04" quantity="1" progress="quest" />
+		</Objectives>
+		<EndScript package="XMAS2014_Scripts_Pt1" name="ElfMakeToysDoneQuestEnd" />
 	</Quest>
 </QuestPackage>
