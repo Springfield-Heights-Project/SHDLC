@@ -603,6 +603,7 @@
 	<Quest id="53510" name="ElfMakeToysDone01" tags="dummy" repeatable="true" start_waits_idle="false" end_waits_idle="false">
 		<Requirements>
 			<Requirement type="variable" variable="XMAS2014_Pt1" />
+			<Requirement type="character" name="Xmas014_Elf" allowProxies="false" /><!-- only once the town has elves -->
 		</Requirements>
 		<Objectives>
 			<Objective type="complete job" job="MakeToysXmas2014" quantity="1" progress="quest" />
@@ -612,6 +613,7 @@
 	<Quest id="53511" name="ElfMakeToysDone02" tags="dummy" repeatable="true" start_waits_idle="false" end_waits_idle="false">
 		<Requirements>
 			<Requirement type="variable" variable="XMAS2014_Pt1" />
+			<Requirement type="character" name="Xmas014_Elf" allowProxies="false" /><!-- only once the town has elves -->
 		</Requirements>
 		<Objectives>
 			<Objective type="complete job" job="MakeToysXmas2014_Elf02" quantity="1" progress="quest" />
@@ -621,6 +623,7 @@
 	<Quest id="53512" name="ElfMakeToysDone03" tags="dummy" repeatable="true" start_waits_idle="false" end_waits_idle="false">
 		<Requirements>
 			<Requirement type="variable" variable="XMAS2014_Pt1" />
+			<Requirement type="character" name="Xmas014_Elf" allowProxies="false" /><!-- only once the town has elves -->
 		</Requirements>
 		<Objectives>
 			<Objective type="complete job" job="MakeToysXmas2014_Elf03" quantity="1" progress="quest" />
@@ -630,6 +633,7 @@
 	<Quest id="53513" name="ElfMakeToysDone04" tags="dummy" repeatable="true" start_waits_idle="false" end_waits_idle="false">
 		<Requirements>
 			<Requirement type="variable" variable="XMAS2014_Pt1" />
+			<Requirement type="character" name="Xmas014_Elf" allowProxies="false" /><!-- only once the town has elves -->
 		</Requirements>
 		<Objectives>
 			<Objective type="complete job" job="MakeToysXmas2014_Elf04" quantity="1" progress="quest" />
