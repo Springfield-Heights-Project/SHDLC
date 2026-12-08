@@ -2,9 +2,9 @@
 	<MasterList>
 		<DataID id="285000" name="StrangleBart" />
 		<DataID id="285001" name="StrangleBart_dual" />
-		<DataID id="285002" name="GoBuyDonuts" />
-		<DataID id="285003" name="ReturnHome" />
-		<DataID id="285004" name="GetFreeDonuts" />
+		<DataID id="285002" name="GoBuyDonuts" status="deprecated" onDeprecated="delete" />
+		<DataID id="285003" name="ReturnHome" status="deprecated" onDeprecated="delete" />
+		<DataID id="285004" name="GetFreeDonuts" status="deprecated" onDeprecated="delete" />
 		<DataID id="285005" name="VisitTheWebsite" status="deprecated" onDeprecated="delete" />
 		<DataID id="285006" name="PlayTheWordDo" />
 		<DataID id="285007" name="PlayTheWordId" />
