@@ -6,9 +6,9 @@
 		<DataID id="207009" name="THOH2018_PickaxePack3" />
 		<DataID id="207010" name="THOH2018_EventLevelUp" />
 		<DataID id="207011" name="SpookyShrubPackReward" />
-		<DataID id="207012" name="THOH2018_SocialLicense" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207013" name="THOH2018_SocialLicense2" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207014" name="THOH2018_SocialLicense3" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207012" name="THOH2018_SocialLicense" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207013" name="THOH2018_SocialLicense2" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207014" name="THOH2018_SocialLicense3" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207015" name="OldRuinsLandUnlock" />
 		<DataID id="207300" name="CountGrampa" />
 		<DataID id="207301" name="WereMilhouse" />

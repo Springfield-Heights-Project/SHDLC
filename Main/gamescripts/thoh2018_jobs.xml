@@ -1,16 +1,16 @@
 ﻿<Jobs>
 	<MasterList>
-		<DataID id="207000" name="IgnoreCountDracula" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207001" name="FailToScareSpringfielders" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207002" name="FendOffVampires" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207003" name="BeUnimpressed" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207004" name="WerewolfTryToTerrifySpringfielders" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207005" name="SpinHerDefeatInPositiveTerms" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207006" name="FleeFromMummies" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207007" name="InvestigatePharoahsCurses" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207008" name="ShopForAncientTablets" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207009" name="GetDistractedByBazaarFood" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207010" name="ShowWomenhetTheMummyAroundSpringfield" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207000" name="IgnoreCountDracula" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207001" name="FailToScareSpringfielders" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207002" name="FendOffVampires" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207003" name="BeUnimpressed" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207004" name="WerewolfTryToTerrifySpringfielders" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207005" name="SpinHerDefeatInPositiveTerms" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207006" name="FleeFromMummies" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207007" name="InvestigatePharoahsCurses" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207008" name="ShopForAncientTablets" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207009" name="GetDistractedByBazaarFood" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207010" name="ShowWomenhetTheMummyAroundSpringfield" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207011" name="SneakInAQuickSnack" />
 		<DataID id="207012" name="IntroduceHerself" />
 		<DataID id="207013" name="ChangeHeartsAndMinds" />
@@ -138,29 +138,29 @@
 		<DataID id="207135" name="OrderDogSirloin" />
 		<DataID id="207136" name="HaveABazaarExperience" />
 		<DataID id="207137" name="GambleWithAnAncientCurse" />
-		<DataID id="207138" name="ShowWomenhetTheMummyAroundSpringfield_dual" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207138" name="ShowWomenhetTheMummyAroundSpringfield_dual" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207139" name="SneakOutToTongueKissPointWithMarge_dual" />
-		<DataID id="207140" name="MangleAPickaxeShape_Temp" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207141" name="HandForgePickaxe_Temp" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207142" name="BorrowLisasPickaxe_Temp" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207143" name="RecycleOldPickaxe_Temp" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207144" name="MistakeACrowbarForAPickaxe_Temp" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207145" name="MangleAPickaxeShape" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207146" name="HandForgePickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207147" name="BorrowLisasPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207148" name="RecycleOldPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207149" name="MistakeACrowbarForAPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207150" name="SharpenARoughPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207151" name="InsistThePickaxeIsAMattock" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207152" name="HaveAPickaxeDelivered" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207153" name="WhineForAPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207154" name="RecoverConfiscatedPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207155" name="CommandRatsToStealAPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207156" name="TradeBartsSoulForAPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207157" name="ThreatenAPickaxeOffOfSomeone" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207158" name="BringInRecoveredPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207159" name="SlowlyStealAPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207160" name="UnHexAPickaxe" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207140" name="MangleAPickaxeShape_Temp" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207141" name="HandForgePickaxe_Temp" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207142" name="BorrowLisasPickaxe_Temp" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207143" name="RecycleOldPickaxe_Temp" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207144" name="MistakeACrowbarForAPickaxe_Temp" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207145" name="MangleAPickaxeShape" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207146" name="HandForgePickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207147" name="BorrowLisasPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207148" name="RecycleOldPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207149" name="MistakeACrowbarForAPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207150" name="SharpenARoughPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207151" name="InsistThePickaxeIsAMattock" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207152" name="HaveAPickaxeDelivered" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207153" name="WhineForAPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207154" name="RecoverConfiscatedPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207155" name="CommandRatsToStealAPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207156" name="TradeBartsSoulForAPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207157" name="ThreatenAPickaxeOffOfSomeone" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207158" name="BringInRecoveredPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207159" name="SlowlyStealAPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207160" name="UnHexAPickaxe" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207161" name="PlaySaxophone_Lisa" />
 		<DataID id="207162" name="GoToHell" />
 		<DataID id="207163" name="GoToHell_Homer" />
@@ -182,13 +182,13 @@
 		<DataID id="207510" name="IncomeTax_CursedTomb" />
 		<DataID id="207511" name="IncomeTax_VoodooHexesAndCurses" />
 		<DataID id="207515" name="IncomeTax_MonstersCastle" />
-		<DataID id="207516" name="DictatingLostSouls" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207516" name="DictatingLostSouls" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207517" name="IncomeTax_TransylvaniaCottage" />
 		<DataID id="207518" name="IncomeTax_TransylvaniaChalet" />
 		<DataID id="207519" name="IncomeTax_MudbrickHovel" />
-		<DataID id="207600" name="CreateMonsterMinions_Countess" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207601" name="CreateMonsterMinions_SheWolf" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207602" name="CreateMonsterMinions_MrsMummy" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207600" name="CreateMonsterMinions_Countess" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207601" name="CreateMonsterMinions_SheWolf" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207602" name="CreateMonsterMinions_MrsMummy" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 	</MasterList>
 	<Job id="207600" name="CreateMonsterMinions_Countess" textpoolName="JOB_CreateMonsterMinions_name" time="4h" animated="true" temp="true" OnJobBeginScript="THOH2018_Scripts:UpdateConvertTarget_Countess" OnJobDoneScript="THOH2018_Scripts:CountessConvertComplete_SetDefaultMovement">
 		<AnimationRemap Front_Walk="CountessDracula_Change_Hearts_And_Minds_Front_Walk" Back_Walk="CountessDracula_Change_Hearts_And_Minds_Back_Walk" Idle="CountessDracula_Change_Hearts_And_Minds_Idle" Idle_Blink="CountessDracula_Change_Hearts_And_Minds_Idle" />

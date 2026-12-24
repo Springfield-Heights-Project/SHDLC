@@ -1,0 +1,247 @@
+<StoreMenuIncludes>
+  <AutoIncludes>
+    <ObjectSetTHOH2018_MonstersCastle>
+      <ObjectSet name="THOH2018_MonstersCastle" />
+    </ObjectSetTHOH2018_MonstersCastle>
+    <ObjectSetTHOH2018_LastChance_MonstersCastle>
+      <ObjectSet name="THOH2018_LastChance_MonstersCastle" />
+    </ObjectSetTHOH2018_LastChance_MonstersCastle>
+    <ObjectSetTHOH2018_VoodooHexesCurses>
+      <ObjectSet name="THOH2018_VoodooHexesCurses" />
+    </ObjectSetTHOH2018_VoodooHexesCurses>
+    <ObjectSetTHOH2018_LastChance_VoodooHexesCurses>
+      <ObjectSet name="THOH2018_LastChance_VoodooHexesCurses" />
+    </ObjectSetTHOH2018_LastChance_VoodooHexesCurses>
+    <ObjectSetTHOH2018_CursedTomb>
+      <ObjectSet name="THOH2018_CursedTomb" />
+    </ObjectSetTHOH2018_CursedTomb>
+    <ObjectSetTHOH2018_LastChance_CursedTomb>
+      <ObjectSet name="THOH2018_LastChance_CursedTomb" />
+    </ObjectSetTHOH2018_LastChance_CursedTomb>
+    <ObjectSetTHOH2018_SpringfieldCursedForest>
+      <ObjectSet name="THOH2018_SpringfieldCursedForest" />
+    </ObjectSetTHOH2018_SpringfieldCursedForest>
+    <ObjectSetTHOH2018_LastChance_SpringfieldCursedForest>
+      <ObjectSet name="THOH2018_LastChance_SpringfieldCursedForest" />
+    </ObjectSetTHOH2018_LastChance_SpringfieldCursedForest>
+    <ObjectSetTHOH2018_HowlHill>
+      <ObjectSet name="THOH2018_HowlHill" />
+    </ObjectSetTHOH2018_HowlHill>
+    <ObjectSetTHOH2018_LastChance_HowlHill>
+      <ObjectSet name="THOH2018_LastChance_HowlHill" />
+    </ObjectSetTHOH2018_LastChance_HowlHill>
+    <ObjectSetTHOH2018_TweenLitInc>
+      <ObjectSet name="THOH2018_TweenLitInc" />
+    </ObjectSetTHOH2018_TweenLitInc>
+    <ObjectSetTHOH2018_LastChance_TweenLitInc>
+      <ObjectSet name="THOH2018_LastChance_TweenLitInc" />
+    </ObjectSetTHOH2018_LastChance_TweenLitInc>
+    <ObjectSetTHOH2018_WitchTHOH2018>
+      <ObjectSet name="THOH2018_WitchTHOH2018" />
+    </ObjectSetTHOH2018_WitchTHOH2018>
+    <ObjectSetTHOH2018_CursedShip>
+      <ObjectSet name="THOH2018_CursedShip" />
+    </ObjectSetTHOH2018_CursedShip>
+    <ObjectSetTHOH2018_LastChance_CursedShip>
+      <ObjectSet name="THOH2018_LastChance_CursedShip" />
+    </ObjectSetTHOH2018_LastChance_CursedShip>
+    <ObjectSetTHOH2018_ScaryDock>
+      <ObjectSet name="THOH2018_ScaryDock" />
+    </ObjectSetTHOH2018_ScaryDock>
+    <ObjectSetTHOH2018_BurnsCoffin>
+      <ObjectSet name="THOH2018_BurnsCoffin" />
+    </ObjectSetTHOH2018_BurnsCoffin>
+    <ObjectSetTHOH2018_SpringfieldHistoricalSociety>
+      <ObjectSet name="THOH2018_SpringfieldHistoricalSociety" />
+    </ObjectSetTHOH2018_SpringfieldHistoricalSociety>
+    <ObjectSetTHOH2018_CemetaryPlot>
+      <ObjectSet name="THOH2018_CemetaryPlot" />
+    </ObjectSetTHOH2018_CemetaryPlot>
+    <ObjectSetTHOH2018_HelterSkeleter>
+      <ObjectSet name="THOH2018_HelterSkeleter" />
+    </ObjectSetTHOH2018_HelterSkeleter>
+    <ObjectSetTHOH2018_PetCemetary>
+      <ObjectSet name="THOH2018_PetCemetary" />
+    </ObjectSetTHOH2018_PetCemetary>
+    <ObjectSetTHOH2018_CountBurnsCastle>
+      <ObjectSet name="THOH2018_CountBurnsCastle" />
+    </ObjectSetTHOH2018_CountBurnsCastle>
+    <ObjectSetTHOH2018_EgyptianPyramid>
+      <ObjectSet name="THOH2018_EgyptianPyramid" />
+    </ObjectSetTHOH2018_EgyptianPyramid>
+    <ObjectSetTHOH2018_TutsnTotsElementary>
+      <ObjectSet name="THOH2018_TutsnTotsElementary" />
+    </ObjectSetTHOH2018_TutsnTotsElementary>
+    <ObjectSetTHOH2018_OldRuins>
+      <ObjectSet name="THOH2018_OldRuins" />
+    </ObjectSetTHOH2018_OldRuins>
+    <ObjectSetTHOH2018_FlandersTome>
+      <ObjectSet name="THOH2018_FlandersTome" />
+    </ObjectSetTHOH2018_FlandersTome>
+    <ObjectSetTHOH2018_TongueKissPoint>
+      <ObjectSet name="THOH2018_TongueKissPoint" />
+    </ObjectSetTHOH2018_TongueKissPoint>
+    <ObjectSetTHOH2018_LastChance_TongueKissPoint>
+      <ObjectSet name="THOH2018_LastChance_TongueKissPoint" />
+    </ObjectSetTHOH2018_LastChance_TongueKissPoint>
+    <ObjectSetTHOH2018_SpookyGorge>
+      <ObjectSet name="THOH2018_SpookyGorge" />
+    </ObjectSetTHOH2018_SpookyGorge>
+    <ObjectSetTHOH2018_LastChance_SpookyGorge>
+      <ObjectSet name="THOH2018_LastChance_SpookyGorge" />
+    </ObjectSetTHOH2018_LastChance_SpookyGorge>
+    <ObjectSetTHOH2018_TownSquare>
+      <ObjectSet name="THOH2018_TownSquare" />
+    </ObjectSetTHOH2018_TownSquare>
+    <ObjectSetTHOH2018_CobblestoneRoad>
+      <ObjectSet name="THOH2018_CobblestoneRoad" />
+    </ObjectSetTHOH2018_CobblestoneRoad>
+    <ObjectSetTHOH2018_CobblestoneWall>
+      <ObjectSet name="THOH2018_CobblestoneWall" />
+    </ObjectSetTHOH2018_CobblestoneWall>
+    <ObjectSetTHOH2018_RuinedWall>
+      <ObjectSet name="THOH2018_RuinedWall" />
+    </ObjectSetTHOH2018_RuinedWall>
+    <ObjectSetTHOH2018_Sphinx>
+      <ObjectSet name="THOH2018_Sphinx" />
+    </ObjectSetTHOH2018_Sphinx>
+    <ObjectSetTHOH2018_OrbOfIsis>
+      <ObjectSet name="THOH2018_OrbOfIsis" />
+    </ObjectSetTHOH2018_OrbOfIsis>
+    <ObjectSetTHOH2018_BananaLeafWindmill>
+      <ObjectSet name="THOH2018_BananaLeafWindmill" />
+    </ObjectSetTHOH2018_BananaLeafWindmill>
+    <ObjectSetTHOH2018_AncientRuins>
+      <ObjectSet name="THOH2018_AncientRuins" />
+    </ObjectSetTHOH2018_AncientRuins>
+    <ObjectSetTHOH2018_TentacleTree>
+      <ObjectSet name="THOH2018_TentacleTree" />
+    </ObjectSetTHOH2018_TentacleTree>
+    <ObjectSetTHOH2018_GhostZapper>
+      <ObjectSet name="THOH2018_GhostZapper" />
+    </ObjectSetTHOH2018_GhostZapper>
+    <ObjectSetTHOH2018_GhostPirateAirship>
+      <ObjectSet name="THOH2018_GhostPirateAirship" />
+    </ObjectSetTHOH2018_GhostPirateAirship>
+    <ObjectSetTHOH2018_WailingWall>
+      <ObjectSet name="THOH2018_WailingWall" />
+    </ObjectSetTHOH2018_WailingWall>
+    <ObjectSetTHOH2018_Freakmobile>
+      <ObjectSet name="THOH2018_Freakmobile" />
+    </ObjectSetTHOH2018_Freakmobile>
+    <ObjectSetTHOH2018_JackOLantern>
+      <ObjectSet name="THOH2018_JackOLantern" />
+    </ObjectSetTHOH2018_JackOLantern>
+    <ObjectSetTHOH2018_DeadTree>
+      <ObjectSet name="THOH2018_DeadTree" />
+    </ObjectSetTHOH2018_DeadTree>
+    <ObjectSetTHOH2018_SpookyTree>
+      <ObjectSet name="THOH2018_SpookyTree" />
+    </ObjectSetTHOH2018_SpookyTree>
+    <ObjectSetTHOH2018_PumpkinPatch>
+      <ObjectSet name="THOH2018_PumpkinPatch" />
+    </ObjectSetTHOH2018_PumpkinPatch>
+    <ObjectSetTHOH2018_MagicalMysteryBox>
+      <ObjectSet name="THOH2018_MagicalMysteryBox" />
+    </ObjectSetTHOH2018_MagicalMysteryBox>
+    <ObjectSetTHOH2018_MysteryJackOLantern>
+      <ObjectSet name="THOH2018_MysteryJackOLantern" />
+    </ObjectSetTHOH2018_MysteryJackOLantern>
+    <ObjectSetTHOH2018_TreehouseOfHorrorMysteryBox>
+      <ObjectSet name="THOH2018_TreehouseOfHorrorMysteryBox" />
+    </ObjectSetTHOH2018_TreehouseOfHorrorMysteryBox>
+    <ObjectSetTHOH2018_SocialLicense>
+      <ObjectSet name="THOH2018_SocialLicense" />
+    </ObjectSetTHOH2018_SocialLicense>
+    <ObjectSetTHOH2018_SocialLicense2>
+      <ObjectSet name="THOH2018_SocialLicense2" />
+    </ObjectSetTHOH2018_SocialLicense2>
+    <ObjectSetTHOH2018_SocialLicense3>
+      <ObjectSet name="THOH2018_SocialLicense3" />
+    </ObjectSetTHOH2018_SocialLicense3>
+  </AutoIncludes>
+  <Categories>
+    <Category name="THOH2018_Category" title="UI_THOH2018_Title" icon="ICO_MHUD_THOH2018_Store" emptyText="UI_StoreEmpty" sortList="false" newestFirst="false" eventCategory="true">
+      <Requirements>
+        <Requirement type="time" end="THOH2018_EndDate" triggerEvent="true" />
+        <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+      <Object id="207537" name="LittleDune" type="building" />
+      <ObjectSet name="THOH2018_PetCemetary" />
+      <ObjectSet name="THOH2018_WitchTHOH2018" />
+      <Object id="207511" name="BigBone" type="building" />
+      <Object id="207012" name="TransylvaniaCottage" type="building" />
+      <Object id="207013" name="TransylvaniaChalet" type="building" />
+      <ObjectSet name="THOH2018_TreehouseOfHorrorMysteryBox" />
+      <ObjectSet name="THOH2018_MagicalMysteryBox" />
+      <Object id="207512" name="BonePile" type="building" />
+      <ObjectSet name="THOH2018_BananaLeafWindmill" />
+      <ObjectSet name="THOH2018_CobblestoneWall" />
+      <ObjectSet name="THOH2018_RuinedWall" />
+      <ObjectSet name="THOH2018_WailingWall" />
+      <ObjectSet name="THOH2018_CountBurnsCastle" />
+      <ObjectSet name="THOH2018_TongueKissPoint" />
+      <ObjectSet name="THOH2018_LastChance_TongueKissPoint" />
+      <ObjectSet name="THOH2018_SpookyGorge" />
+      <ObjectSet name="THOH2018_LastChance_SpookyGorge" />
+      <Object id="207507" name="SummoningCircle" type="building" />
+      <Object id="207506" name="OrnateRuinWall" type="building" />
+      <ObjectSet name="THOH2018_DeadTree" />
+      <ObjectSet name="THOH2018_OldRuins" />
+      <ObjectSet name="THOH2018_AncientRuins" />
+      <Object id="207009" name="AncientDig" type="building" />
+      <Object id="207505" name="StoneArch" type="building" />
+      <ObjectSet name="THOH2018_JackOLantern" />
+      <ObjectSet name="THOH2018_MysteryJackOLantern" />
+      <ObjectSet name="THOH2018_FlandersTome" />
+      <ObjectSet name="THOH2018_SpookyTree" />
+      <ObjectSet name="THOH2018_TentacleTree" />
+      <Object id="207523" name="HugeTree" type="building" />
+      <Object id="207522" name="VultureTree" type="building" />
+      <ObjectSet name="THOH2018_CobblestoneRoad" />
+      <ObjectSet name="THOH2018_ScaryDock" />
+      <ObjectSet name="THOH2018_TweenLitInc" />
+      <ObjectSet name="THOH2018_LastChance_TweenLitInc" />
+      <Object id="207517" name="StoneGate" type="building" />
+      <ObjectSet name="THOH2018_MonstersCastle" />
+      <ObjectSet name="THOH2018_LastChance_MonstersCastle" />
+      <ObjectSet name="THOH2018_SpringfieldCursedForest" />
+      <ObjectSet name="THOH2018_LastChance_SpringfieldCursedForest" />
+      <Object id="207500" name="MobCrowd" type="building" />
+      <ObjectSet name="THOH2018_EgyptianPyramid" />
+      <ObjectSet name="THOH2018_CemetaryPlot" />
+      <Object id="207503" name="SpookyShrub" type="building" />
+      <Object id="207504" name="SpookyShrub2" type="building" />
+      <Object id="207014" name="MudbrickHovel" type="building" />
+      <ObjectSet name="THOH2018_Freakmobile" />
+      <ObjectSet name="THOH2018_TutsnTotsElementary" />
+      <Object id="207521" name="SandstoneStatue" type="building" />
+      <ObjectSet name="THOH2018_TownSquare" />
+      <ObjectSet name="THOH2018_OrbOfIsis" />
+      <ObjectSet name="THOH2018_VoodooHexesCurses" />
+      <ObjectSet name="THOH2018_LastChance_VoodooHexesCurses" />
+      <ObjectSet name="THOH2018_Sphinx" />
+      <ObjectSet name="THOH2018_SpringfieldHistoricalSociety" />
+      <Object id="207513" name="RicketyBridge" type="building" />
+      <Object id="207510" name="HauntedCrossroads" type="building" />
+      <ObjectSet name="THOH2018_CursedTomb" />
+      <ObjectSet name="THOH2018_LastChance_CursedTomb" />
+      <Object id="207514" name="OfferingStone" type="building" />
+      <ObjectSet name="THOH2018_BurnsCoffin" />
+      <Object id="207518" name="Pottery" type="building" />
+      <ObjectSet name="THOH2018_GhostZapper" />
+      <Object id="207520" name="LargeDune" type="building" />
+      <ObjectSet name="THOH2018_HowlHill" />
+      <ObjectSet name="THOH2018_LastChance_HowlHill" />
+      <ObjectSet name="THOH2018_CursedShip" />
+      <ObjectSet name="THOH2018_LastChance_CursedShip" />
+      <ObjectSet name="THOH2018_GhostPirateAirship" />
+      <ObjectSet name="THOH2018_HelterSkeleter" />
+      <ObjectSet name="THOH2018_PumpkinPatch" />
+      <ScriptObject name="TheDevilGilPromo" />
+      <ObjectSet name="THOH2018_SocialLicense" />
+      <ObjectSet name="THOH2018_SocialLicense2" />
+      <ObjectSet name="THOH2018_SocialLicense3" />
+    </Category>
+  </Categories>
+</StoreMenuIncludes>

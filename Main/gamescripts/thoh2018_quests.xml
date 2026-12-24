@@ -1,14 +1,14 @@
 ﻿<Quests>
 	<MasterList>
-		<DataID id="207000" name="RuffWelcome_1" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207001" name="RuffWelcome_2" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207002" name="RuffWelcome_3" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207003" name="RuffWelcome_4" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207004" name="RuffWelcome_5" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207005" name="MoreCurses_4" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207006" name="MoreCurses_5" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207007" name="MoreCurses_6" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207008" name="WhateverWerewolves" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207000" name="RuffWelcome_1" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207001" name="RuffWelcome_2" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207002" name="RuffWelcome_3" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207003" name="RuffWelcome_4" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207004" name="RuffWelcome_5" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207005" name="MoreCurses_4" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207006" name="MoreCurses_5" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207007" name="MoreCurses_6" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207008" name="WhateverWerewolves" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207009" name="DevilsDue_1" />
 		<DataID id="207010" name="DevilsDue_2" />
 		<DataID id="207011" name="DevilsDue_3" />
@@ -98,73 +98,73 @@
 		<DataID id="207095" name="StoneGate" />
 		<DataID id="207096" name="Bazaar" />
 		<DataID id="207097" name="GrandPyramid" />
-		<DataID id="207098" name="BitingBack_1" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207099" name="BitingBack_2" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207100" name="BitingBack_3" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207101" name="BitingBack_4" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207102" name="BitingBack_5" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207103" name="BitingBack_6" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207104" name="BitingBack_7" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207105" name="BitingBack_8" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207106" name="MoreCurses_1" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207107" name="MoreCurses_2" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207108" name="MoreCurses_3" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207109" name="WhateverVampires" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207110" name="ItsAWrap_1" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207111" name="ItsAWrap_2" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207112" name="ItsAWrap_3" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207113" name="ItsAWrap_4" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207114" name="ItsAWrap_5" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207115" name="MoreCurses_7" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207116" name="MoreCurses_8" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207117" name="MoreCurses_9" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207118" name="WhateverMummies" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207200" name="BitingBack_1_NoCountDracula" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207201" name="THOH2018_ShowEventGuide" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207202" name="THOH2018_ShowOldRuinsGuide" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207203" name="THOH2018_ShowFlandersTomeGuide" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207204" name="RuffWelcome_1_NoWerewolf" onDeprecated="retain" endDate="THOH2018_EndDate" />
-		<DataID id="207206" name="THOH2018_ShowArrangementBonusGuide" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207098" name="BitingBack_1" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207099" name="BitingBack_2" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207100" name="BitingBack_3" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207101" name="BitingBack_4" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207102" name="BitingBack_5" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207103" name="BitingBack_6" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207104" name="BitingBack_7" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207105" name="BitingBack_8" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207106" name="MoreCurses_1" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207107" name="MoreCurses_2" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207108" name="MoreCurses_3" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207109" name="WhateverVampires" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207110" name="ItsAWrap_1" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207111" name="ItsAWrap_2" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207112" name="ItsAWrap_3" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207113" name="ItsAWrap_4" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207114" name="ItsAWrap_5" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207115" name="MoreCurses_7" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207116" name="MoreCurses_8" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207117" name="MoreCurses_9" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207118" name="WhateverMummies" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207200" name="BitingBack_1_NoCountDracula" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207201" name="THOH2018_ShowEventGuide" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207202" name="THOH2018_ShowOldRuinsGuide" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207203" name="THOH2018_ShowFlandersTomeGuide" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207204" name="RuffWelcome_1_NoWerewolf" onDeprecated="retain" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207206" name="THOH2018_ShowArrangementBonusGuide" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207300" name="TheDevilGilPromo_CreateGil" onDeprecated="delete" startDate="THOH2018_TheDevil_IN" endDate="THOH2018_TheDevil_OUT" />
 		<DataID id="207301" name="TheDevilGilPromoStart" onDeprecated="delete" startDate="THOH2018_TheDevil_IN" endDate="THOH2018_TheDevil_OUT" />
 		<DataID id="207302" name="TheDevilGilPromoPurchased" onDeprecated="delete" startDate="THOH2018_TheDevil_IN" endDate="THOH2018_TheDevil_OUT" />
 		<DataID id="207303" name="TheDevilGilPromoCancelled" onDeprecated="delete" startDate="THOH2018_TheDevil_IN" endDate="THOH2018_TheDevil_OUT" />
 		<DataID id="207304" name="TheDevilGilPromo_KillGil" onDeprecated="delete" startDate="THOH2018_TheDevil_OUT" />
-		<DataID id="207400" name="THOH2018_CraftingLevel02" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207401" name="THOH2018_CraftingLevel03" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207402" name="THOH2018_CraftingLevel04" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207403" name="THOH2018_CraftingLevel05" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207404" name="THOH2018_CraftingLevel06" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207405" name="THOH2018_CraftingLevel07" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207406" name="THOH2018_CraftingLevel08" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207407" name="THOH2018_CraftingLevel09" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207408" name="THOH2018_CraftingLevel10" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207600" name="THOH2018_RecommendStore" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207601" name="THOH2018_RecommendOnePanel" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207400" name="THOH2018_CraftingLevel02" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207401" name="THOH2018_CraftingLevel03" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207402" name="THOH2018_CraftingLevel04" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207403" name="THOH2018_CraftingLevel05" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207404" name="THOH2018_CraftingLevel06" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207405" name="THOH2018_CraftingLevel07" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207406" name="THOH2018_CraftingLevel08" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207407" name="THOH2018_CraftingLevel09" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207408" name="THOH2018_CraftingLevel10" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207600" name="THOH2018_RecommendStore" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207601" name="THOH2018_RecommendOnePanel" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207650" name="AutoConsumeWizardLisaSkin" />
-		<DataID id="207651" name="THOH2018_Store_MysteryJackOLantern" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207652" name="THOH2018_Store_MonstersCastle" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207653" name="THOH2018_Store_VoodooHexesCurses" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207654" name="THOH2018_Store_CursedTomb" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207655" name="THOH2018_Store_SpringfieldCursedForest" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207656" name="THOH2018_Store_TweenLitInc" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207657" name="THOH2018_Store_TongueKissPoint" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207658" name="THOH2018_Store_TruckloadOf300Donuts" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207659" name="THOH2018_Store_LastChance" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207651" name="THOH2018_Store_MysteryJackOLantern" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207652" name="THOH2018_Store_MonstersCastle" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207653" name="THOH2018_Store_VoodooHexesCurses" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207654" name="THOH2018_Store_CursedTomb" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207655" name="THOH2018_Store_SpringfieldCursedForest" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207656" name="THOH2018_Store_TweenLitInc" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207657" name="THOH2018_Store_TongueKissPoint" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207658" name="THOH2018_Store_TruckloadOf300Donuts" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207659" name="THOH2018_Store_LastChance" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207700" name="AutoApply_CountGrampaSkin" />
 		<DataID id="207701" name="AutoApply_WereMilhouseSkin" />
 		<DataID id="207702" name="AutoApply_MummyWiggumSkin" />
-		<DataID id="207800" name="Unlocked_Countess" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207801" name="Unlocked_SheWolf" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207802" name="Unlocked_MrsMummy" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207803" name="Spawn_Countess" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207804" name="Spawn_SheWolf" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207805" name="Spawn_MrsMummy" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207800" name="Unlocked_Countess" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207801" name="Unlocked_SheWolf" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207802" name="Unlocked_MrsMummy" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207803" name="Spawn_Countess" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207804" name="Spawn_SheWolf" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207805" name="Spawn_MrsMummy" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207900" name="FixKrustylandEntrance" />
-		<DataID id="207901" name="THOH2018_DCS_ClearMonsterMinions" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207902" name="THOH2018_DCS_PickaxeJobs" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207903" name="THOH2018_DCS_ClearMonsterMinionsFriendsTown" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207904" name="THOH2018_DCS_CompleteDigs" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207901" name="THOH2018_DCS_ClearMonsterMinions" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207902" name="THOH2018_DCS_PickaxeJobs" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207903" name="THOH2018_DCS_ClearMonsterMinionsFriendsTown" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207904" name="THOH2018_DCS_CompleteDigs" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207905" name="ClearMonsterNPCs" />
 		<DataID id="207906" name="THOH2018_DigSiteAwardItem" />
 		<DataID id="207907" name="MonsterMinionIntro" />

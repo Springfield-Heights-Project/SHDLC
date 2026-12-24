@@ -26,7 +26,7 @@
 		<RatingElem shopping="10" />
 		<BSv2 name="FortuneTellerTent" overrideFootprintFile="bwbuildstates" overrideFootprintTiles="boardwalk|boardwalkedge|pier|pieredge|pavement|dirtpavement" overrideFlatFootprint="false" />
 		<Group name="Shop" />
-		<Cost donuts="20" />
+		<Cost money="0" />
 		<SoundKit event="BuildingTouched" name="TTT_PharaohTent_Tap" />
 	</Building>
 </Buildings>

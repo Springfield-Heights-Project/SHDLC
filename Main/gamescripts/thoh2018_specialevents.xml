@@ -1,12 +1,12 @@
 ﻿<SpecialEvents>
 	<MasterList>
-		<DataID id="207000" name="THOH2018_Event" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207001" name="THOH2018_Act1" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207002" name="THOH2018_Act2" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207003" name="THOH2018_Act3" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207004" name="THOH2018_ArrangementMode" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207005" name="THOH2018_EventLevel" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207006" name="THOH2018_DigSite" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207000" name="THOH2018_Event" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207001" name="THOH2018_Act1" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207002" name="THOH2018_Act2" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207003" name="THOH2018_Act3" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207004" name="THOH2018_ArrangementMode" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207005" name="THOH2018_EventLevel" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207006" name="THOH2018_DigSite" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 	</MasterList>
 	<SpecialEvent id="207000" name="THOH2018_Event">
 		<Variable name="THOH2018_Store_Unlocked" value="0" />
@@ -60,6 +60,7 @@
 		</LandInfos>
 		<Buildings override="true">
 			<Building name="HolyForge">
+				<Cost money="__THOH2018_GameConfig:PremiumCosts:HolyForge__" />
 				<Job removeTaxJob="true" />
 				<ScriptTrigger title="" description="QST_BitingBack_4_2_obj_2" buttonLabel="UI_Start" buttonColor="b73affff" allowedInFriendLand="false" customAudio="true">
 					<Requirements>
@@ -2350,6 +2351,7 @@
 		</PrizeLists>
 		<Buildings override="true">
 			<Building name="FlandersFamilyTome" toolTip="UI_THOH2018_FlandersTome_tooltip">
+				<Cost money="__THOH2018_GameConfig:PremiumCosts:FlandersFamilyTome__" />
 				<Sell allowed="false" storeoverride="false" />
 				<TouchIcon value="Indicator_THOH2018_Flanders.rgb" removeOnTouch="false" touchBuildingOnTouch="true">
 					<Requirements>

@@ -4,15 +4,15 @@
 		<DataID id="207001" name="WereMilhouse" />
 		<DataID id="207002" name="MummyWiggum" />
 		<DataID id="207003" name="OldRuins02" />
-		<DataID id="207091" name="MummyMinion_Large" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207092" name="MummyMinion_Medium" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207093" name="MummyMinion_Small" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207094" name="VampireMinion_Large" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207095" name="VampireMinion_Medium" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207096" name="VampireMinion_Small" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207097" name="WerewolfMinion_Large" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207098" name="WerewolfMinion_Medium" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207099" name="WerewolfMinion_Small" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207091" name="MummyMinion_Large" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207092" name="MummyMinion_Medium" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207093" name="MummyMinion_Small" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207094" name="VampireMinion_Large" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207095" name="VampireMinion_Medium" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207096" name="VampireMinion_Small" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207097" name="WerewolfMinion_Large" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207098" name="WerewolfMinion_Medium" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207099" name="WerewolfMinion_Small" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 	</MasterList>
 	<Skin id="207000" name="CountGrampa" character="Grampa" avatar="Abe_CountGrandpa" unlockXP="25">
 		<UnlockSound type="heyYou" />

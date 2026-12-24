@@ -1,6 +1,6 @@
 ﻿<Quests>
 	<MasterList>
-		<DataID id="210000" name="HeadsShouldersKneesAndDohs_1" onDeprecated="retain" endDate="THOH2018TieIn_EndDate" />
+		<DataID id="210000" name="HeadsShouldersKneesAndDohs_1" onDeprecated="retain" startDate="THOH2018TieIn_StartDate" endDate="THOH2018TieIn_EndDate" />
 		<DataID id="210001" name="HeadsShouldersKneesAndDohs_2" />
 		<DataID id="210002" name="HeadsShouldersKneesAndDohs_3" />
 		<DataID id="210003" name="HeadsShouldersKneesAndDohs_4" />

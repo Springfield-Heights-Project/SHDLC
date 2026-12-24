@@ -90,13 +90,14 @@
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Thanksgiving2015 -->
+    <!-- Thanksgiving2015
     <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Categories">
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
     </Include>
     <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Objects">
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
     <!-- BlackFriday2026 -->
     <Include path="StoreMenu_Temp_BlackFriday2026.xml:StoreMenuIncludes:Categories">
@@ -106,11 +107,32 @@
       <Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Visible" />
     </Include>
 
-    <!-- XMAS2014 -->
+    <!-- XMAS2014
     <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Categories">
       <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
     </Include>
     <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Objects" />
+    -->
+
+    <!-- THOH2018 -->
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Categories">
+      <Requirements>
+        <Requirement type="reqList" location="THOH2018_Requirements:Event_Active" />
+        <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+      </Requirements>
+    </Include>
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Objects">
+      <Requirements>
+        <Requirement type="reqList" location="THOH2018_Requirements:Event_Active" />
+        <Requirement type="quest started" quest="BitingBack_2" />
+      </Requirements>
+    </Include>
+    <Include path="StoreMenu_Temp_THOH2018Teaser.xml:StoreMenuIncludes:Objects">
+      <Requirement type="time" start="THOH2018Teaser_StartDate" end="THOH2018Teaser_EndDate" />
+    </Include>
+    <Include path="StoreMenu_Temp_THOH2018TieIn.xml:StoreMenuIncludes:Objects">
+      <Requirement type="reqList" location="THOH2018TieIn_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
   </TempStores>
 
@@ -178,15 +200,26 @@
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Thanksgiving2015 -->
+    <!-- Thanksgiving2015
     <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Buildings">
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
  
-    <!-- XMAS2014 -->
+    <!-- XMAS2014
     <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:InitialBuildings" />
     <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Buildings">
       <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    -->
+
+    <!-- THOH2018 -->
+    <ObjectSet name="THOH2018_HolyForge" />
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Buildings">
+      <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    <Include path="StoreMenu_Temp_THOH2018Teaser.xml:StoreMenuIncludes:Buildings">
+      <Requirement type="time" start="THOH2018Teaser_StartDate" end="THOH2018Teaser_EndDate" />
     </Include>
 
 	</Buildings>
@@ -225,6 +258,11 @@
     <Include path="StoreMenu_Temp_WhoShotMrBurns.xml:StoreMenuIncludes:Businesses">
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
     </Include-->
+
+    <!-- THOH2018 -->
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Businesses">
+      <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
 	</Businesses>
 
@@ -288,14 +326,27 @@
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Thanksgiving2015 -->
+    <!-- Thanksgiving2015
     <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Characters">
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
-    <!-- XMAS2014 -->
+    <!-- XMAS2014
     <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Characters">
       <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    -->
+
+    <!-- THOH2018 -->
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Characters">
+      <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    <Include path="StoreMenu_Temp_THOH2018Teaser.xml:StoreMenuIncludes:Characters">
+      <Requirement type="time" start="THOH2018Teaser_StartDate" end="THOH2018Teaser_EndDate" />
+    </Include>
+    <Include path="StoreMenu_Temp_THOH2018TieIn.xml:StoreMenuIncludes:Characters">
+      <Requirement type="reqList" location="THOH2018TieIn_Requirements:StoreCategory_Unlocked" />
     </Include>
 
 	</Characters>
@@ -308,6 +359,11 @@
       <Requirement type="reqList" location="ThemePark2018_Requirements:StoreCategory_Unlocked" />
     </Include>
     -->
+
+    <!-- THOH2018 -->
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Currency">
+      <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
 	</Currency>
 
@@ -371,14 +427,26 @@
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Thanksgiving2015 -->
+    <!-- Thanksgiving2015
     <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Decorations">
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
-    <!-- XMAS2014 -->
+    <!-- XMAS2014
     <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Decorations">
       <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    -->
+
+    <!-- THOH2018 -->
+    <ObjectSet name="THOH2018_OldRuins" />
+    <ObjectSet name="THOH2018_FlandersTome" />
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Decorations">
+      <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    <Include path="StoreMenu_Temp_THOH2018TieIn.xml:StoreMenuIncludes:Decorations">
+      <Requirement type="reqList" location="THOH2018TieIn_Requirements:StoreCategory_Unlocked" />
     </Include>
 
 	</Decorations>
@@ -450,6 +518,11 @@
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
+    <!-- THOH2018 -->
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Miscellany">
+      <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+    </Include>
+
   </Miscellany>
 
 
@@ -510,16 +583,29 @@
       <Requirement type="reqList" location="SpringfieldGames_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Thanksgiving2015 -->
+    <!-- Thanksgiving2015
     <ObjectSet name="ShatteredDreamsMysteryBox_StrangeCity" />
     <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Premium">
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
-    <!-- XMAS2014 -->
+    <!-- XMAS2014
     <ObjectSet name="XMAS2014_ShatteredDreamsMysteryBox_Xmas" />
     <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Premium">
       <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    -->
+
+    <!-- THOH2018 -->
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Premium">
+      <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    <Include path="StoreMenu_Temp_THOH2018Teaser.xml:StoreMenuIncludes:Premium">
+      <Requirement type="time" start="THOH2018Teaser_StartDate" end="THOH2018Teaser_EndDate" />
+    </Include>
+    <Include path="StoreMenu_Temp_THOH2018TieIn.xml:StoreMenuIncludes:Premium">
+      <Requirement type="reqList" location="THOH2018TieIn_Requirements:StoreCategory_Unlocked" />
     </Include>
 
 	</Premium>
@@ -532,6 +618,11 @@
       <Requirement type="reqList" location="ThemePark2018_Requirements:StoreCategory_Unlocked" />
     </Include>
     -->
+
+    <!-- THOH2018 -->
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:TownBuildings">
+      <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+    </Include>
 
 	</TownBuildings>
 
@@ -565,9 +656,18 @@
       <Requirement type="reqList" location="Easter2014_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- Thanksgiving2015 -->
+    <!-- Thanksgiving2015
     <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Nature">
       <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    -->
+
+    <!-- THOH2018 -->
+    <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Nature">
+      <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+    </Include>
+    <Include path="StoreMenu_Temp_THOH2018TieIn.xml:StoreMenuIncludes:Nature">
+      <Requirement type="reqList" location="THOH2018TieIn_Requirements:StoreCategory_Unlocked" />
     </Include>
 
   </Nature>

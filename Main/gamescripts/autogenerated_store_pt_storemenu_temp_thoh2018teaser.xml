@@ -1,0 +1,10 @@
+<StoreMenuIncludes>
+  <AutoIncludes>
+    <ObjectSetTHOH2018Teaser_FortuneTeller>
+      <ObjectSet name="THOH2018Teaser_FortuneTeller" />
+    </ObjectSetTHOH2018Teaser_FortuneTeller>
+    <ObjectSetTHOH2018Teaser_FortuneTellerTent>
+      <ObjectSet name="THOH2018Teaser_FortuneTellerTent" />
+    </ObjectSetTHOH2018Teaser_FortuneTellerTent>
+  </AutoIncludes>
+</StoreMenuIncludes>

@@ -1,59 +1,59 @@
 ﻿<Attributes>
   <Dates>
-		<Attribute name="XMASTwentyFourteenPtOneStart" value="2026-12-05 08:00" />
-		<Attribute name="XMAS2014_ShatteredDreamsEnd" value="2027-01-25 17:00" /><!-- the Xmas Shattered Dreams box stays a week after Part 2, like Thanksgiving 2015's -->
-		<Attribute name="JingleBellWreckPtThirteenStart" value="2026-12-22 08:00" />
-		<Attribute name="XMASTwentyFourteenPtOneEnd" value="2026-12-24 17:00" />
-		<Attribute name="XMASTwentyFourteenPtTwoStart" value="2026-12-24 17:00" />
-		<Attribute name="XMASTwentyFourteenPtTwoEnd" value="2027-01-18 17:00" />
-		<Attribute name="XMASTwentyFourteenPlayPtTwoPN" value="2026-12-24 00:00" />
-		<Attribute name="XMASDayTwentyFourteenStart" value="2026-12-25 08:00" />
-		<Attribute name="XMASDayTwentyFourteenEnd" value="2026-12-26 08:00" />
-		<Attribute name="XMASTwentyFourteenPortalTwoUnlock" value="2026-12-06 08:00" />
-		<Attribute name="XMASTwentyFourteenPtTwoPrizeTrackEnd" value="2027-01-13 17:00" />
-		<Attribute name="XMASTwentyFourteenNerdEnd" value="2026-12-11 08:00" />
-		<Attribute name="XMASTwentyFourteenZutroyWarning" value="2026-12-24 02:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartOneStart" value="2026-12-05 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartOneThreePanelEnd" value="2026-12-10 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartOneNotLimitedEnd" value="2026-12-19 07:59" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartOneLimitedStart" value="2026-12-19 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartOneEnd" value="2026-12-24 17:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAStart" value="2026-12-05 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAEnd" value="2026-12-23 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBStart" value="2026-12-24 17:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBEnd" value="2027-01-13 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasVillansStart" value="2026-12-12 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasVillansEnd" value="2026-12-19 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasCharactersStart" value="2026-12-19 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasCharactersEnd" value="2026-12-27 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoStart" value="2026-12-24 17:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoOnePanelStart" value="2026-12-26 13:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoThreePanelStart" value="2026-12-27 18:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoThreePanelEnd" value="2026-12-29 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoNotLimitedEnd" value="2027-01-08 07:59" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoLimitedStart" value="2027-01-08 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoEnd" value="2027-01-13 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingSnowIceStart" value="2026-12-27 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingSnowIceEnd" value="2027-01-02 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingClassicEpisodesStart" value="2027-01-02 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" value="2027-01-09 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingHolidayEndGrabBagStart" value="2027-01-09 08:00" />
-		<Attribute name="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" value="2027-01-13 08:00" />
-		<Attribute name="XMASTwentyFourteen_IcePalace_Start" value="2026-12-11 08:00" />
-		<Attribute name="XMASTwentyFourteen_IcePalace_End" value="2027-01-13 08:00" />
-		<Attribute name="XMASTwentyFourteenCrossoverStart" value="2026-12-23 18:00" />
-		<Attribute name="XMASTwentyFourteenXmasDayStart" value="2026-12-25 08:00" />
-		<Attribute name="XMASTwentyFourteenXmasDayEnd" value="2026-12-26 08:00" />
-		<Attribute name="XMASTwentyFourteenHolidayDonutPromoThreePanelStart" value="2026-12-24 18:00" />
-		<Attribute name="XMASTwentyFourteenHolidayDonutPromoThreePanelEnd" value="2026-12-26 18:00" />
-		<Attribute name="XMASTwentyFourteenHolidayDonutPromoOnePanelEnd" value="2026-12-27 18:00" />
-		<Attribute name="XMASTwentyFourteenHolidayDonutPromoTeaserPartOneStart" value="2026-12-22 08:00" />
-		<Attribute name="XMASTwentyFourteenHolidayDonutPromoTeaserPartTwoStart" value="2026-12-23 08:00" />
-		<Attribute name="XMASTwentyFourteenHolidayDonutPromoTeaserEnd" value="2026-12-24 08:00" />
-		<Attribute name="XMASTwentyFourteenNewYearsEvePromoStart" value="2026-12-29 08:00" />
-		<Attribute name="XMASTwentyFourteenNewYearsEvePromoEnd" value="2027-01-05 08:00" />
-		<Attribute name="XMASTwentyFourteenNewYearsDay" value="2027-01-01 08:00" />
-		<Attribute name="XMASTwentyFourteenNewYearsDayEnd" value="2027-01-03 08:00" />
+		<Attribute name="XMASTwentyFourteenPtOneStart" value="2029-12-05 08:00" />
+		<Attribute name="XMAS2014_ShatteredDreamsEnd" value="2030-01-25 17:00" /><!-- the Xmas Shattered Dreams box stays a week after Part 2, like Thanksgiving 2015's -->
+		<Attribute name="JingleBellWreckPtThirteenStart" value="2029-12-22 08:00" />
+		<Attribute name="XMASTwentyFourteenPtOneEnd" value="2029-12-24 17:00" />
+		<Attribute name="XMASTwentyFourteenPtTwoStart" value="2029-12-24 17:00" />
+		<Attribute name="XMASTwentyFourteenPtTwoEnd" value="2030-01-18 17:00" />
+		<Attribute name="XMASTwentyFourteenPlayPtTwoPN" value="2029-12-24 00:00" />
+		<Attribute name="XMASDayTwentyFourteenStart" value="2029-12-25 08:00" />
+		<Attribute name="XMASDayTwentyFourteenEnd" value="2029-12-26 08:00" />
+		<Attribute name="XMASTwentyFourteenPortalTwoUnlock" value="2029-12-06 08:00" />
+		<Attribute name="XMASTwentyFourteenPtTwoPrizeTrackEnd" value="2030-01-13 17:00" />
+		<Attribute name="XMASTwentyFourteenNerdEnd" value="2029-12-11 08:00" />
+		<Attribute name="XMASTwentyFourteenZutroyWarning" value="2029-12-24 02:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartOneStart" value="2029-12-05 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartOneThreePanelEnd" value="2029-12-10 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartOneNotLimitedEnd" value="2029-12-19 07:59" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartOneLimitedStart" value="2029-12-19 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartOneEnd" value="2029-12-24 17:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAStart" value="2029-12-05 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartAEnd" value="2029-12-23 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBStart" value="2029-12-24 17:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingFestiveDecorationsPartBEnd" value="2030-01-13 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasVillansStart" value="2029-12-12 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasVillansEnd" value="2029-12-19 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasCharactersStart" value="2029-12-19 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPreXmasCharactersEnd" value="2029-12-27 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoStart" value="2029-12-24 17:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoOnePanelStart" value="2029-12-26 13:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoThreePanelStart" value="2029-12-27 18:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoThreePanelEnd" value="2029-12-29 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoNotLimitedEnd" value="2030-01-08 07:59" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoLimitedStart" value="2030-01-08 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingPartTwoEnd" value="2030-01-13 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingSnowIceStart" value="2029-12-27 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingSnowIceEnd" value="2030-01-02 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingClassicEpisodesStart" value="2030-01-02 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingClassicEpisodesEnd" value="2030-01-09 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingHolidayEndGrabBagStart" value="2030-01-09 08:00" />
+		<Attribute name="XMASTwentyFourteenMerchandisingHolidayEndGrabBagEnd" value="2030-01-13 08:00" />
+		<Attribute name="XMASTwentyFourteen_IcePalace_Start" value="2029-12-11 08:00" />
+		<Attribute name="XMASTwentyFourteen_IcePalace_End" value="2030-01-13 08:00" />
+		<Attribute name="XMASTwentyFourteenCrossoverStart" value="2029-12-23 18:00" />
+		<Attribute name="XMASTwentyFourteenXmasDayStart" value="2029-12-25 08:00" />
+		<Attribute name="XMASTwentyFourteenXmasDayEnd" value="2029-12-26 08:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoThreePanelStart" value="2029-12-24 18:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoThreePanelEnd" value="2029-12-26 18:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoOnePanelEnd" value="2029-12-27 18:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoTeaserPartOneStart" value="2029-12-22 08:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoTeaserPartTwoStart" value="2029-12-23 08:00" />
+		<Attribute name="XMASTwentyFourteenHolidayDonutPromoTeaserEnd" value="2029-12-24 08:00" />
+		<Attribute name="XMASTwentyFourteenNewYearsEvePromoStart" value="2029-12-29 08:00" />
+		<Attribute name="XMASTwentyFourteenNewYearsEvePromoEnd" value="2030-01-05 08:00" />
+		<Attribute name="XMASTwentyFourteenNewYearsDay" value="2030-01-01 08:00" />
+		<Attribute name="XMASTwentyFourteenNewYearsDayEnd" value="2030-01-03 08:00" />
 		<Attribute name="BFHourOne" value="2013-11-28 08:00" />
 		<Attribute name="BFHourTwo" value="2013-11-28 09:00" />
 		<Attribute name="BFHourThree" value="2013-11-28 10:00" />
@@ -259,10 +259,10 @@
 		<Attribute name="RushRateItem8" value="13" />
 	</Part2Prizes>
 	<Store>
-		<Attribute name="XMASTwentyFourteen_KingWinter_Start" value="2026-12-05 08:00" />
-		<Attribute name="XMASTwentyFourteen_KingWinter_End" value="2026-12-19 08:00" />
-		<Attribute name="XMASTwentyFourteen_KingWinter_Limited_Start" value="2026-12-19 08:00" />
-		<Attribute name="XMASTwentyFourteen_KingWinter_Limited_End" value="2026-12-24 08:00" />
+		<Attribute name="XMASTwentyFourteen_KingWinter_Start" value="2029-12-05 08:00" />
+		<Attribute name="XMASTwentyFourteen_KingWinter_End" value="2029-12-19 08:00" />
+		<Attribute name="XMASTwentyFourteen_KingWinter_Limited_Start" value="2029-12-19 08:00" />
+		<Attribute name="XMASTwentyFourteen_KingWinter_Limited_End" value="2029-12-24 08:00" />
 		<Attribute name="XMASTwentyFourteen_KingWinter_Enabled" value="1" />
 	</Store>
 	<ElfPortalDailyChallenges>
