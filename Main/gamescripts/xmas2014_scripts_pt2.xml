@@ -678,7 +678,8 @@
 		<Action type="dialogue" character="Bart" text="QST_ProjectAfterParty12_3_dlg_Start_1_Bart" revealSpeed="medium" />
 		<Action type="dialogue" character="Skinner" text="QST_ProjectAfterParty12_3_dlg_Start_2_Skinner" revealSpeed="medium" />
 		<Action type="dialogue" character="Bart" text="QST_ProjectAfterParty12_3_dlg_Start_3_Bart" revealSpeed="medium" />
-		<Action type="setVariable" boolVariable="ProjectAfterParty12Active" boolValue="true" /><!-- set after the dialogue: setting it first reveals Bart's EatCafeteriaPudding job mid-dialogue and soft-locks the start -->
+		<!-- DIAGNOSTIC: setVariable commented out to confirm it is what soft-locks the start
+		<Action type="setVariable" boolVariable="ProjectAfterParty12Active" boolValue="true" /> -->
 	</ProjectAfterParty12_Start>
 	<ProjectAfterParty12EndDummy_Start ignoreHUD="true" parallel="true">
 		<Action type="setVariable" boolVariable="ProjectAfterParty12Active" boolValue="false" />
