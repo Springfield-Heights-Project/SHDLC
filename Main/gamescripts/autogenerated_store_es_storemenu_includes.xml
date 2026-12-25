@@ -9,5 +9,8 @@
     <ObjectSetTHOH2018_FlandersTome>
       <ObjectSet name="THOH2018_FlandersTome" />
     </ObjectSetTHOH2018_FlandersTome>
+    <ObjectSetXMAS2014_ShatteredDreamsMysteryBox_Xmas>
+      <ObjectSet name="XMAS2014_ShatteredDreamsMysteryBox_Xmas" />
+    </ObjectSetXMAS2014_ShatteredDreamsMysteryBox_Xmas>
   </AutoIncludes>
 </StoreMenuIncludes>
