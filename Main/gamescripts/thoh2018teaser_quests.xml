@@ -1,15 +1,15 @@
 ﻿<Quests>
 	<MasterList>
-		<DataID id="209000" name="FortuneFavorsTheBald_1" onDeprecated="delete" endDate="THOH2018Teaser_EndDate" />
-		<DataID id="209001" name="FortuneFavorsTheBald_2" onDeprecated="delete" endDate="THOH2018Teaser_EndDate" />
-		<DataID id="209002" name="FortuneFavorsTheBald_3" onDeprecated="delete" endDate="THOH2018Teaser_EndDate" />
-		<DataID id="209003" name="FortuneFavorsTheBald_4" onDeprecated="delete" endDate="THOH2018Teaser_EndDate" />
+		<DataID id="209000" name="FortuneFavorsTheBald_1" onDeprecated="delete" startDate="THOH2018Teaser_StartDate" endDate="THOH2018Teaser_EndDate" />
+		<DataID id="209001" name="FortuneFavorsTheBald_2" onDeprecated="delete" startDate="THOH2018Teaser_StartDate" endDate="THOH2018Teaser_EndDate" />
+		<DataID id="209002" name="FortuneFavorsTheBald_3" onDeprecated="delete" startDate="THOH2018Teaser_StartDate" endDate="THOH2018Teaser_EndDate" />
+		<DataID id="209003" name="FortuneFavorsTheBald_4" onDeprecated="delete" startDate="THOH2018Teaser_StartDate" endDate="THOH2018Teaser_EndDate" />
 		<DataID id="209004" name="MissFortunate_1" />
 		<DataID id="209005" name="MissFortunate_2" />
 		<DataID id="209006" name="MissFortunate_3" />
 		<DataID id="209007" name="MissFortunate_4" />
 		<DataID id="209008" name="MissFortunate_5" />
-		<DataID id="209010" name="FortuneFavorsTheBald_2_NoTeller" onDeprecated="delete" endDate="THOH2018Teaser_EndDate" />
+		<DataID id="209010" name="FortuneFavorsTheBald_2_NoTeller" onDeprecated="delete" startDate="THOH2018Teaser_StartDate" endDate="THOH2018Teaser_EndDate" />
 		<DataID id="209011" name="MissFortunate_5_NoFrink" />
 	</MasterList>
 	<Quest id="209000" name="FortuneFavorsTheBald_1" tags="mainquest" icon="FortuneTellerTent">

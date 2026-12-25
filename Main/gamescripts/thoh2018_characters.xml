@@ -16,9 +16,9 @@
 		<DataID id="207013" name="CountessDraculaNPC" />
 		<DataID id="207014" name="SheWolfNPC" />
 		<DataID id="207015" name="MrsMummyNPC" />
-		<DataID id="207100" name="GenericSF_Small" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207101" name="GenericSF_Medium" onDeprecated="delete" endDate="THOH2018_EndDate" />
-		<DataID id="207102" name="GenericSF_Large" onDeprecated="delete" endDate="THOH2018_EndDate" />
+		<DataID id="207100" name="GenericSF_Small" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207101" name="GenericSF_Medium" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
+		<DataID id="207102" name="GenericSF_Large" onDeprecated="delete" startDate="THOH2018_StartDate" endDate="THOH2018_EndDate" />
 		<DataID id="207500" name="Cloakie" />
 		<DataID id="207501" name="Wearywolf" />
 		<DataID id="207502" name="Shuffles" />

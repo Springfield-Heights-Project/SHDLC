@@ -1,8 +1,14 @@
 <StoreMenuIncludes>
   <AutoIncludes>
-    <ObjectSetShatteredDreamsMysteryBox_StrangeCity>
-      <ObjectSet name="ShatteredDreamsMysteryBox_StrangeCity" />
-    </ObjectSetShatteredDreamsMysteryBox_StrangeCity>
+    <ObjectSetTHOH2018_HolyForge>
+      <ObjectSet name="THOH2018_HolyForge" />
+    </ObjectSetTHOH2018_HolyForge>
+    <ObjectSetTHOH2018_OldRuins>
+      <ObjectSet name="THOH2018_OldRuins" />
+    </ObjectSetTHOH2018_OldRuins>
+    <ObjectSetTHOH2018_FlandersTome>
+      <ObjectSet name="THOH2018_FlandersTome" />
+    </ObjectSetTHOH2018_FlandersTome>
     <ObjectSetXMAS2014_ShatteredDreamsMysteryBox_Xmas>
       <ObjectSet name="XMAS2014_ShatteredDreamsMysteryBox_Xmas" />
     </ObjectSetXMAS2014_ShatteredDreamsMysteryBox_Xmas>

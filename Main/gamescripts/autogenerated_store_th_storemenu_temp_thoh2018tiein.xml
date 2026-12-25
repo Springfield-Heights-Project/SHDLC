@@ -1,0 +1,10 @@
+<StoreMenuIncludes>
+  <AutoIncludes>
+    <ObjectSetTHOH2018TieIn_Xylem>
+      <ObjectSet name="THOH2018TieIn_Xylem" />
+    </ObjectSetTHOH2018TieIn_Xylem>
+    <ObjectSetTHOH2018TieIn_PodPatch>
+      <ObjectSet name="THOH2018TieIn_PodPatch" />
+    </ObjectSetTHOH2018TieIn_PodPatch>
+  </AutoIncludes>
+</StoreMenuIncludes>

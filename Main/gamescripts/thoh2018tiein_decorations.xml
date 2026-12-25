@@ -27,7 +27,7 @@
 		</OnEvent>
 		<RatingElem environment="100" />
 		<BSv2 name="PodPatch" overrideFootprintFile="bwbuildstates" overrideFootprintTiles="boardwalk|boardwalkedge|pier|pieredge" overrideFlatFootprint="false" />
-		<Cost donuts="20" />
+		<Cost money="0" />
 		<ActiveAnimationController name="Neutral" />
 		<NeutralAnimationController name="PodPatchActiveInOutNeutral_Toggle" />
 	</Building>

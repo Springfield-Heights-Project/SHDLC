@@ -674,7 +674,7 @@
 	<ProjectAfterParty11EndDummy_Start ignoreHUD="true" parallel="true">
 		<Action type="setVariable" boolVariable="ProjectAfterParty11Active" boolValue="false" />
 	</ProjectAfterParty11EndDummy_Start>
-	<ProjectAfterParty12_Start ignoreHUD="true" parallel="true">
+	<ProjectAfterParty12_Start><!-- dropped EA's parallel/ignoreHUD: a parallel+ignoreHUD start script that plays dialogue soft-locks on the 4.69 binary (the dialogue never gets a UI). Party11/Party13 work and are normal blocking starts. -->
 		<Action type="setVariable" boolVariable="ProjectAfterParty12Active" boolValue="true" />
 		<Action type="dialogue" character="Bart" text="QST_ProjectAfterParty12_3_dlg_Start_1_Bart" revealSpeed="medium" />
 		<Action type="dialogue" character="Skinner" text="QST_ProjectAfterParty12_3_dlg_Start_2_Skinner" revealSpeed="medium" />

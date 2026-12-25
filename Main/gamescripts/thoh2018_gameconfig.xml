@@ -131,6 +131,8 @@
 		</Attribute>
 	</TappableCraftReward>
 	<PremiumCosts cache="true">
+		<Attribute name="HolyForge" value="0" />
+		<Attribute name="FlandersFamilyTome" value="0" />
 		<Attribute name="Hellscape" value="165" />
 		<Attribute name="MonstersCastle" value="185" />
 		<Attribute name="VoodooHexesCurses" value="145" />
@@ -219,7 +221,10 @@
 		</Attribute>
 	</Crafting_Targets>
 	<DigSite>
-		<Attribute name="PickaxeRequiredStartAmount" value="0" />
+		<Attribute name="PickaxeRequiredStartAmount" value="99999" />
+		<Attribute name="PickaxeRequiredStartAmount" value="0">
+			<Requirement type="reqList" location="THOH2018_Requirements:Event_Active" not="true" />
+		</Attribute>
 		<Attribute name="PickaxeMax" value="50" />
 		<Attribute name="Bonus" value="THOH2018_ExcavationSitePayoutMultiplier" />
 		<Attribute name="CraftingCurrency" value="THOH2018_CurrencyCrafting" />

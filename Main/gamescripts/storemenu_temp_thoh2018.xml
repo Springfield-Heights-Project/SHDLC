@@ -26,6 +26,7 @@
 			<ObjectSet name="THOH2018_LastChance_HowlHill" />
 			<ObjectSet name="THOH2018_TweenLitInc" />
 			<ObjectSet name="THOH2018_LastChance_TweenLitInc" />
+			<ObjectSet name="THOH2018_WitchTHOH2018" />
 			<ObjectSet name="THOH2018_CursedShip" />
 			<ObjectSet name="THOH2018_LastChance_CursedShip" />
 			<ObjectSet name="THOH2018_TongueKissPoint" />
@@ -405,6 +406,13 @@
 			</Requirements>
 			<Object id="122503" name="AncientRuins" type="building" limitedTime="true" limitedTimeEndDate="THOH2018_AncientRuins_OUT"></Object>
 		</ObjectSet>
+		<ObjectSet name="THOH2018_WitchTHOH2018"><!-- originally a real-money donut pack -->
+			<Requirements>
+				<Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
+				<Requirement type="time" start="THOH2018_TruckloadOf300Donuts_IN" end="THOH2018_TruckloadOf300Donuts_OUT" />
+			</Requirements>
+			<Object id="207010" name="WitchTHOH2018" type="character" limitedTime="true" limitedTimeEndDate="THOH2018_TruckloadOf300Donuts_OUT"></Object>
+		</ObjectSet>
 		<ObjectSet name="THOH2018_HelterSkeleter">
 			<Requirements>
 				<Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
@@ -518,6 +526,7 @@
 		<ObjectSet name="THOH2018_LastChance_HowlHill" />
 		<ObjectSet name="THOH2018_TweenLitInc" />
 		<ObjectSet name="THOH2018_LastChance_TweenLitInc" />
+		<ObjectSet name="THOH2018_WitchTHOH2018" />
 		<ObjectSet name="THOH2018_CursedShip" />
 		<ObjectSet name="THOH2018_LastChance_CursedShip" />
 		<ObjectSet name="THOH2018_ScaryDock" />
@@ -609,6 +618,7 @@
 		<ObjectSet name="THOH2018_LastChance_HowlHill" />
 		<ObjectSet name="THOH2018_TweenLitInc" />
 		<ObjectSet name="THOH2018_LastChance_TweenLitInc" />
+		<ObjectSet name="THOH2018_WitchTHOH2018" />
 		<ObjectSet name="THOH2018_CursedShip" />
 		<ObjectSet name="THOH2018_LastChance_CursedShip" />
 		<ObjectSet name="THOH2018_TongueKissPoint" />

@@ -2088,7 +2088,7 @@
 			<True>
 				<Action type="reparseBuildMenu" />
 				<Action type="notificationLarge" title="CHA_WitchTHOH2018_name" text="UNK_TruckloadOf300Donuts_upsell_desc" icon="ICO_PRIZ_THOH2018_TruckloadOf300Donuts_LG" button="UI_OK" />
-				<Action type="focusOnMenuItem" storeCurrencyType="donuts" storeCurrencyAmount="300" />
+				<Action type="focusOnMenuItem" itemName="WitchTHOH2018" menuCategory="THOH2018_Category" />
 			</True>
 		</Action>
 	</StoreNotification_TruckloadOf300Donuts>

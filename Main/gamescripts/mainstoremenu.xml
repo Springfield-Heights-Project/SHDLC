@@ -136,14 +136,6 @@
     <Requirement type="variable" variable="Rommelwood_Complete" />
   </Include>
 
-    <!-- Thanksgiving2015 -->
-    <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Categories">
-      <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
-    </Include>
-    <Include path="StoreMenu_Temp_Thanksgiving2015.xml:StoreMenuIncludes:Objects">
-      <Requirement type="reqList" location="Thanksgiving2015_Requirements:StoreCategory_Unlocked" />
-    </Include>
-
     <!-- BlackFriday2026 -->
     <Include path="StoreMenu_Temp_BlackFriday2026.xml:StoreMenuIncludes:Categories">
       <Requirement type="reqList" location="BlackFriday2026_Requirements:StoreCategory_Visible" />

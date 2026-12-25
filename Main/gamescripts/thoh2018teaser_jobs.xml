@@ -5,8 +5,12 @@
 		<DataID id="209002" name="CleanTarotCards" />
 		<DataID id="209003" name="MakeAKillingInSportsBetting" />
 		<DataID id="209004" name="PredictIncorrectElectionResults" />
+		<DataID id="209005" name="FearForTheFuture" onDeprecated="delete" startDate="THOH2018Teaser_StartDate" endDate="THOH2018Teaser_EndDate" />
+		<DataID id="209006" name="HaveHisFortuneTold" onDeprecated="delete" startDate="THOH2018Teaser_StartDate" endDate="THOH2018Teaser_EndDate" />
+		<DataID id="209007" name="HaveHisTrueFortuneTold" onDeprecated="delete" startDate="THOH2018Teaser_StartDate" endDate="THOH2018Teaser_EndDate" />
 		<DataID id="209008" name="DealWithSlowBusiness" />
 		<DataID id="209009" name="GoOnATropicalVacation" />
+		<DataID id="209010" name="MutterDarkly" onDeprecated="delete" startDate="THOH2018Teaser_StartDate" endDate="THOH2018Teaser_EndDate" />
 		<DataID id="209500" name="PrintFortuneCookies" />
 	</MasterList>
 	<Job id="209000" name="TellFortunes" time="1h">
@@ -67,6 +71,36 @@
 		</Location>
 		<Character name="FortuneTeller" good="false" premiumJob="true" />
 	</Job>
+	<Job id="209005" name="FearForTheFuture" time="4h" temp="true">
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="FortuneFavorsTheBald_2" />
+			<Requirement type="active quest" quest="FortuneFavorsTheBald_2_NoTeller" />
+		</Requirement>
+		<VisibilityRequirements>
+			<Requirement type="conditional" logic="OR">
+				<Requirement type="active quest" quest="FortuneFavorsTheBald_2" />
+				<Requirement type="active quest" quest="FortuneFavorsTheBald_2_NoTeller" />
+			</Requirement>
+		</VisibilityRequirements>
+		<Location name="FortuneTellerTent" />
+		<Character name="Homer" good="false" />
+	</Job>
+	<Job id="209006" name="HaveHisFortuneTold" time="4h" temp="true">
+		<Requirement type="active quest" quest="FortuneFavorsTheBald_3" />
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="FortuneFavorsTheBald_3" />
+		</VisibilityRequirements>
+		<Location name="FortuneTellerTent" />
+		<Character name="Krusty" good="true" />
+	</Job>
+	<Job id="209007" name="HaveHisTrueFortuneTold" time="4h" temp="true">
+		<Requirement type="active quest" quest="FortuneFavorsTheBald_4" />
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="FortuneFavorsTheBald_4" />
+		</VisibilityRequirements>
+		<Location name="FortuneTellerTent" />
+		<Character name="Krusty" good="false" />
+	</Job>
 	<Job id="209008" name="DealWithSlowBusiness" time="4h" temp="true">
 		<Requirement type="active quest" quest="MissFortunate_3" />
 		<VisibilityRequirements>
@@ -95,5 +129,16 @@
 		</Location>
 		<Character name="FortuneTeller" good="false" premiumJob="true" />
 		<Character name="Frink" good="false" premiumJob="true" />
+	</Job>
+	<Job id="209010" name="MutterDarkly" time="1h" temp="true">
+		<Requirement type="active quest" quest="FortuneFavorsTheBald_2" />
+		<VisibilityRequirements>
+			<Requirement type="active quest" quest="FortuneFavorsTheBald_2" />
+		</VisibilityRequirements>
+		<Location>
+			<Building name="FortuneTellerTent" />
+			<Building name="BrownHouse" />
+		</Location>
+		<Character name="FortuneTeller" good="false" premiumJob="true" />
 	</Job>
 </Jobs>
