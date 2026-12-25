@@ -684,9 +684,9 @@
 		<Action type="setVariable" boolVariable="ProjectAfterParty12Active" boolValue="false" />
 	</ProjectAfterParty12EndDummy_Start>
 	<ProjectAfterParty13_Start>
+		<Action type="setVariable" boolVariable="ProjectAfterParty13Started" boolValue="true" />
 		<Action type="dialogue" character="Skinner" text="QST_ProjectAfterParty13_3_dlg_Start_1_Skinner" revealSpeed="medium" />
 		<Action type="dialogue" character="Bart" text="QST_ProjectAfterParty13_3_dlg_Start_2_Bart" revealSpeed="medium" />
-		<Action type="setVariable" boolVariable="ProjectAfterParty13Started" boolValue="true" /><!-- set after the dialogue: setting it first (as EA did) reveals Bart's jobs mid-dialogue and soft-locks the start -->
 	</ProjectAfterParty13_Start>
 	<ProjectAfterParty13_End><!-- 6 Shattered Dreams tokens and the Xmas box, like Thanksgiving 2015's last quest -->
 		<Action type="notificationLarge" title="CON_ShatteredDreamsMysteryBox_name" button="UI_OK" text="UI_ShatteredDreams_notif" icon="ICO_STOR_Single_ShatteredDreams_MysteryBox" />
