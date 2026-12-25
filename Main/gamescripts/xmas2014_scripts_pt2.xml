@@ -683,7 +683,7 @@
 	<ProjectAfterParty12EndDummy_Start ignoreHUD="true" parallel="true">
 		<Action type="setVariable" boolVariable="ProjectAfterParty12Active" boolValue="false" />
 	</ProjectAfterParty12EndDummy_Start>
-	<ProjectAfterParty13_Start>
+	<ProjectAfterParty13_Start ignoreHUD="true" parallel="true"><!-- like ProjectAfterParty12_Start: Bart triggers this, so a HUD-blocking start script soft-locks when setVariable reveals Bart's jobs mid-dialogue -->
 		<Action type="setVariable" boolVariable="ProjectAfterParty13Started" boolValue="true" />
 		<Action type="dialogue" character="Skinner" text="QST_ProjectAfterParty13_3_dlg_Start_1_Skinner" revealSpeed="medium" />
 		<Action type="dialogue" character="Bart" text="QST_ProjectAfterParty13_3_dlg_Start_2_Bart" revealSpeed="medium" />
