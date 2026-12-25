@@ -113,7 +113,7 @@
     </Include>
     <Include path="StoreMenu_Temp_XMAS2014.xml:StoreMenuIncludes:Objects" />
 
-    <!-- THOH2018 -->
+    <!-- THOH2018
     <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Categories">
       <Requirements>
         <Requirement type="reqList" location="THOH2018_Requirements:Event_Active" />
@@ -132,6 +132,7 @@
     <Include path="StoreMenu_Temp_THOH2018TieIn.xml:StoreMenuIncludes:Objects">
       <Requirement type="reqList" location="THOH2018TieIn_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
   </TempStores>
 
@@ -211,7 +212,7 @@
       <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
     </Include>
 
-    <!-- THOH2018 -->
+    <!-- THOH2018
     <ObjectSet name="THOH2018_HolyForge" />
     <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Buildings">
       <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
@@ -219,6 +220,7 @@
     <Include path="StoreMenu_Temp_THOH2018Teaser.xml:StoreMenuIncludes:Buildings">
       <Requirement type="time" start="THOH2018Teaser_StartDate" end="THOH2018Teaser_EndDate" />
     </Include>
+    -->
 
 	</Buildings>
 
@@ -257,10 +259,11 @@
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- THOH2018 -->
+    <!-- THOH2018
     <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Businesses">
       <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
 	</Businesses>
 
@@ -335,7 +338,7 @@
       <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
     </Include>
 
-    <!-- THOH2018 -->
+    <!-- THOH2018
     <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Characters">
       <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
     </Include>
@@ -345,6 +348,7 @@
     <Include path="StoreMenu_Temp_THOH2018TieIn.xml:StoreMenuIncludes:Characters">
       <Requirement type="reqList" location="THOH2018TieIn_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
 	</Characters>
 
@@ -357,10 +361,11 @@
     </Include>
     -->
 
-    <!-- THOH2018 -->
+    <!-- THOH2018
     <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Currency">
       <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
 	</Currency>
 
@@ -435,7 +440,7 @@
       <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
     </Include>
 
-    <!-- THOH2018 -->
+    <!-- THOH2018
     <ObjectSet name="THOH2018_OldRuins" />
     <ObjectSet name="THOH2018_FlandersTome" />
     <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Decorations">
@@ -444,6 +449,7 @@
     <Include path="StoreMenu_Temp_THOH2018TieIn.xml:StoreMenuIncludes:Decorations">
       <Requirement type="reqList" location="THOH2018TieIn_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
 	</Decorations>
 
@@ -514,10 +520,11 @@
       <Requirement type="reqList" location="WhoShotMrBurns_Requirements:StoreCategory_Unlocked" />
     </Include-->
 
-    <!-- THOH2018 -->
+    <!-- THOH2018
     <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Miscellany">
       <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
   </Miscellany>
 
@@ -592,7 +599,7 @@
       <Requirement type="reqList" location="XMAS2014_Requirements:StoreCategory_Unlocked" />
     </Include>
 
-    <!-- THOH2018 -->
+    <!-- THOH2018
     <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Premium">
       <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
     </Include>
@@ -602,6 +609,7 @@
     <Include path="StoreMenu_Temp_THOH2018TieIn.xml:StoreMenuIncludes:Premium">
       <Requirement type="reqList" location="THOH2018TieIn_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
 	</Premium>
 
@@ -614,10 +622,11 @@
     </Include>
     -->
 
-    <!-- THOH2018 -->
+    <!-- THOH2018
     <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:TownBuildings">
       <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
 	</TownBuildings>
 
@@ -657,13 +666,14 @@
     </Include>
     -->
 
-    <!-- THOH2018 -->
+    <!-- THOH2018
     <Include path="StoreMenu_Temp_THOH2018.xml:StoreMenuIncludes:Nature">
       <Requirement type="reqList" location="THOH2018_Requirements:StoreCategory_Unlocked" />
     </Include>
     <Include path="StoreMenu_Temp_THOH2018TieIn.xml:StoreMenuIncludes:Nature">
       <Requirement type="reqList" location="THOH2018TieIn_Requirements:StoreCategory_Unlocked" />
     </Include>
+    -->
 
   </Nature>
 
