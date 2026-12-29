@@ -68,7 +68,7 @@ python3 -m pip install tstosbtp@git+https://github.com/al1sant0s/tstosbtp
 
 - `tstodlc` packs folders and installs them on the server; it also updates the server's index.
 - `tstosort` generates the alphabetical store files for each language.
-- `tstosbtp` converts textpools between `.sbtp`/`.btp` and XML. It is only needed to read EA's original texts. It deletes the originals unless `-k` is given, so use it on a copy.
+- `tstosbtp` converts textpools between `.sbtp`/`.btp` and XML. Use it to read EA's original texts, and **after every edit to a `Main/textpools-*` XML file**: `tstodlc` packs the existing `.sbtp` files and does not rebuild them, so without this step the game keeps the old text. Rebuild with `tstosbtp -r -k <folder>`, then run `tstodlc`. It deletes the files it converts unless `-k` is given. Git ignores the `.sbtp` files, so everyone who compiles the repo has to rebuild them after pulling text changes.
 - Gamescripts repo: https://github.com/Springfield-Heights-Project/SHDLC
 - Game server: https://github.com/al1sant0s/springfield. Its latest release has setup programs for Windows and macOS.
 - Ready-made asset DLCs, updated from time to time: https://archive.org/download/season-spring
