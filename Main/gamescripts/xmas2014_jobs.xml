@@ -230,12 +230,18 @@
 		<Character name="Ralph" skin="LittleHelperRalph" good="true" premiumJob="true" />
 	</Job>
 	<Job id="45020" name="HugSanta" time="1h" temp="true">
-		<Requirement type="active quest" quest="SpecialHelper06_XMAS2015" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="SpecialHelper06" />
+			<Requirement type="active quest" quest="SpecialHelper06_XMAS2015" />
+		</Requirement>
 		<Location name="WiggumHouse" />
 		<Character name="Ralph" skin="LittleHelperRalph" good="true" premiumJob="true" />
 	</Job>
 	<Job id="45021" name="GetTested" time="12h" temp="true">
-		<Requirement type="active quest" quest="SpecialHelper05_XMAS2015" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="SpecialHelper05" />
+			<Requirement type="active quest" quest="SpecialHelper05_XMAS2015" />
+		</Requirement>
 		<Location name="DrHibbertFamilyPractice" />
 		<Character name="Ralph" skin="LittleHelperRalph" good="false" premiumJob="true" />
 	</Job>
@@ -383,13 +389,19 @@
 		<Character name="Bart" good="true" />
 	</Job>
 	<Job id="45190" name="ArgueAboutSequels" time="2h">
-		<Requirement type="active quest" quest="AllSequelsArentEqual_Alt" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="AllSequelsArentEqual" />
+			<Requirement type="active quest" quest="AllSequelsArentEqual_Alt" />
+		</Requirement>
 		<Location name="SequelStop" />
 		<CharacterGroup name="RegularCharacters" good="false" premiumJob="true" />
 		<CharacterGroup name="PremiumCharacters" good="false" premiumJob="true" />
 	</Job>
 	<Job id="45191" name="TryToScoreAFreeSequel" time="2h">
-		<Requirement type="active quest" quest="AllSequelsArentEqual_Alt" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="AllSequelsArentEqual" />
+			<Requirement type="active quest" quest="AllSequelsArentEqual_Alt" />
+		</Requirement>
 		<Location name="SequelStop" />
 		<Character name="Homer" good="true" premiumJob="true" />
 	</Job>
@@ -507,7 +519,10 @@
 		<Movement mode="randomrush" />
 	</Job>
 	<Job id="45257" name="ShowLisaHisPalace" rushMultiplier="2.0" time="12h" temp="true">
-		<Requirement type="active quest" quest="ThePrincessNerd02_Perm" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="ThePrincessNerd02" />
+			<Requirement type="active quest" quest="ThePrincessNerd02_Perm" />
+		</Requirement>
 		<Location name="IcePalace" />
 		<Character name="Martin" skin="PrinceMartin" good="true" premiumJob="true">
 			<Link job="ShowLisaHisPalace" character="Lisa" />
@@ -519,7 +534,10 @@
 		</Character>
 	</Job>
 	<Job id="45258" name="OstracizeIcePrincessMartin" time="1h" temp="true">
-		<Requirement type="active quest" quest="ThePrincessNerd04_Perm" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="ThePrincessNerd04" />
+			<Requirement type="active quest" quest="ThePrincessNerd04_Perm" />
+		</Requirement>
 		<Location name="IcePalace" />
 		<Character name="Bart" good="true" premiumJob="true" />
 		<Character name="Milhouse" good="true" premiumJob="true" />
@@ -533,7 +551,9 @@
 	</Job>
 	<Job id="45260" name="PlayInTheIcePalace" time="24h" temp="true">
 		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="ThePrincessNerd05" />
 			<Requirement type="active quest" quest="ThePrincessNerd05_Perm" />
+			<Requirement type="active quest" quest="ThePrincessNerd08" />
 			<Requirement type="active quest" quest="ThePrincessNerd08_Perm" />
 		</Requirement>
 		<Location name="IcePalace" />
@@ -541,13 +561,19 @@
 		<Character name="Milhouse" good="true" premiumJob="true" />
 	</Job>
 	<Job id="45263" name="SingHisCaresAway_BartMilhouse" time="1h" temp="true" textpoolName="JOB_SingHisCaresAway_name">
-		<Requirement type="active quest" quest="ThePrincessNerd06_Perm" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="ThePrincessNerd06" />
+			<Requirement type="active quest" quest="ThePrincessNerd06_Perm" />
+		</Requirement>
 		<Location name="IcePalace" />
 		<Character name="Bart" good="true" premiumJob="true" />
 		<Character name="Milhouse" good="true" premiumJob="true" />
 	</Job>
 	<Job id="45261" name="DefendThePalaceFromIceSculptors" time="8h" temp="true">
-		<Requirement type="active quest" quest="ThePrincessNerd07_Perm" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="ThePrincessNerd07" />
+			<Requirement type="active quest" quest="ThePrincessNerd07_Perm" />
+		</Requirement>
 		<Location name="IcePalace" />
 		<Character name="Martin" skin="PrinceMartin" good="false" premiumJob="true" />
 		<Character name="Lisa" good="false" premiumJob="true" />
@@ -555,7 +581,10 @@
 		<Character name="Milhouse" good="false" premiumJob="true" />
 	</Job>
 	<Job id="45262" name="PlayInTheIcePalace_Lisa" time="24h" temp="true" textpoolName="JOB_PlayInTheIcePalace_name">
-		<Requirement type="active quest" quest="ThePrincessNerd08_Perm" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="ThePrincessNerd08" />
+			<Requirement type="active quest" quest="ThePrincessNerd08_Perm" />
+		</Requirement>
 		<Location name="IcePalace" />
 		<Character name="Lisa" good="true" premiumJob="true" />
 	</Job>

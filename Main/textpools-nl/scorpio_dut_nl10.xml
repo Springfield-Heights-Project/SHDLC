@@ -15925,10 +15925,21 @@
     <item suffix="4_3_dlg_start_6_lisa">Zei je daar "lesgeven"? Dat gaat misschien een beetje ver.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">Speels van de rails</item>
+    <item suffix="2_obj_1">Plaats De Ontspoorde Trein</item>
+    <item suffix="2_obj_2">Laat fabrieksarbeiders een kerstdiner bij de Ontspoorde Trein bijwonen</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Eet maar op mijn kosten!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Uh, ik wil graag een ongeopend pakje crackers.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Klinkt veilig. Doe mij dat ook maar.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Als ik zo rondkijk kunnen we er beter gelijk 200 bestellen.</item>
     <item suffix="3_dlg_end_1_burns">Eet maar op mijn kosten!</item>
     <item suffix="3_dlg_end_2_homer">Uh, ik wil graag een ongeopend pakje crackers.</item>
     <item suffix="3_dlg_end_3_carl">Klinkt veilig. Doe mij dat ook maar.</item>
     <item suffix="3_dlg_end_4_lenny">Als ik zo rondkijk kunnen we er beter gelijk 200 bestellen.</item>
+    <item suffix="3_dlg_start_1_burns">Tijd voor het jaarlijkse diner voor onze gewaardeerde fabrieksarbeiders.</item>
+    <item suffix="3_dlg_start_2_burns">Laten we weer naar dat geweldige restaurant van vorig jaar gaan.</item>
+    <item suffix="3_dlg_start_3_smithers">De Ontspoorde Trein? Vorig jaar zijn 47 werknemers er ziek geworden.</item>
+    <item suffix="3_dlg_start_4_burns">Waarvoor het restaurant de rekening heeft gehalveerd. Op zo'n manier kan je klanten binden.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">Het geweldige avontuur van Cactus-Bart</item>

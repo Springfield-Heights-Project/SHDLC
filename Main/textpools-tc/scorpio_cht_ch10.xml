@@ -15943,10 +15943,21 @@
     <item suffix="4_3_dlg_start_6_lisa">妳說「教」？那可能有點誤解了。</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">在逃廚房</item>
+    <item suffix="2_obj_1">放置雲杉艙面廚房</item>
+    <item suffix="2_obj_2">讓工廠工人參加雲杉艙面廚房的節慶晚餐</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">讓我請大吃一頓吧，土包子！</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">呃，我要尚未開封的一包餅乾。</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">聽起來很安全，來兩包吧。</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">看看其他工人，我會認為你最好弄個兩百包。</item>
     <item suffix="3_dlg_end_1_burns">讓我請大吃一頓吧，土包子！</item>
     <item suffix="3_dlg_end_2_homer">呃，我要一包還沒開封的餅乾。</item>
     <item suffix="3_dlg_end_3_carl">聽起來是安全牌，來兩包吧。</item>
     <item suffix="3_dlg_end_4_lenny">看看其他工人，我會認為你最好弄個兩百包。</item>
+    <item suffix="3_dlg_start_1_burns">該是捨我們年度節日聚會，而就寶貴工廠工人的時候了。</item>
+    <item suffix="3_dlg_start_2_burns">讓我們回到我們去年用餐的討喜餐館。</item>
+    <item suffix="3_dlg_start_3_smithers">「雲杉艙面廚房」？去年 47 名工廠工人下機後食物中毒。</item>
+    <item suffix="3_dlg_start_4_burns">因為餐廳會帳單半價優待，顧客忠誠度就是這樣贏來的。</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">《仙人掌霸子的絕妙冒險》</item>

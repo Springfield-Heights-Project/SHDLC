@@ -15916,10 +15916,21 @@
     <item suffix="4_3_dlg_start_6_lisa">Você disse "ensinar", né? Isso talvez seja um exagero.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">Trem à Solta</item>
+    <item suffix="2_obj_1">Coloque o Spruce Caboose</item>
+    <item suffix="2_obj_2">Faça os Funcionários da Usina irem a um Jantar de Festas no Spruce Caboose</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Façam um banquete às minhas custas, plebe!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Hã, eu quero um pacote fechado de biscoitos.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Isso parece seguro. Pode ser dois.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Olhando para os outros trabalhadores, eu diria que é melhor ser duzentos.</item>
     <item suffix="3_dlg_end_1_burns">Faça um banquete às minhas custas, plebe!</item>
     <item suffix="3_dlg_end_2_homer">Hã, eu quero um pacote fechado de biscoitos.</item>
     <item suffix="3_dlg_end_3_carl">Isso parece seguro. Pode ser dois.</item>
     <item suffix="3_dlg_end_4_lenny">Olhando para os outros trabalhadores, eu diria que é melhor ser duzentos.</item>
+    <item suffix="3_dlg_start_1_burns">Hora de organizar o nosso Jantar Anual de Festas para os nossos estimados trabalhadores da usina.</item>
+    <item suffix="3_dlg_start_2_burns">Vamos voltar para aquele restaurante maravilhoso que fomos no ano passado.</item>
+    <item suffix="3_dlg_start_3_smithers">O “Spruce Caboose”? No ano passado, 47 funcionários da usina tiveram intoxicação alimentar.</item>
+    <item suffix="3_dlg_start_4_burns">Por causa disso o restaurante cortou a conta pela metade. É assim que você ganha a fidelidade do cliente.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">A Aventura Fantástica do Bart Cacto</item>

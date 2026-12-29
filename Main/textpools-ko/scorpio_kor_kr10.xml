@@ -15920,10 +15920,21 @@
     <item suffix="4_3_dlg_start_6_lisa">방금 "가르친다"고 했잖아요. 그건 아주 넓게 적용해야 하는 말이에요.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">열차 개조 식당</item>
+    <item suffix="2_obj_1">열차 개조 식당 놓기</item>
+    <item suffix="2_obj_2">발전소 직원들에게 연말 디너에 참석하라고 하기</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">내가 쏠 테니 마음껏 들게나, 촌뜨기들!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">음, 난 저기 포장을 뜯지 않은 크래커 상자를 하나 먹을래.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">그건 안전할 것 같군. 2개 주게.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">주위의 다른 직원들을 둘러봐. 아예 크래커만 200개를 시키는 게 낫겠어.</item>
     <item suffix="3_dlg_end_1_burns">내가 쏠 테니 마음껏 들게나, 촌뜨기들!</item>
     <item suffix="3_dlg_end_2_homer">음, 난 저기 포장을 뜯지 않은 크래커 상자를 하나 먹을래.</item>
     <item suffix="3_dlg_end_3_carl">그건 안전할 것 같군. 2개 주게.</item>
     <item suffix="3_dlg_end_4_lenny">주위의 다른 직원들을 둘러봐. 아예 크래커만 200개를 시키는 게 낫겠어.</item>
+    <item suffix="3_dlg_start_1_burns">소중한 발전소 직원들을 위해 연말 디너 파티를 열 때가 되었군.</item>
+    <item suffix="3_dlg_start_2_burns">작년에 갔던 그 식당에 다시 가도록 하지.</item>
+    <item suffix="3_dlg_start_3_smithers">열차 개조 식당이요? 작년에 그 식당에서 식사하고 발전소 직원 47명이 식중독으로 쓰러졌었죠.</item>
+    <item suffix="3_dlg_start_4_burns">대신에 음식값을 절반으로 깎아줬잖아. 단골 손님은 이렇게 얻는 거야.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">선인장 Bart의 멋진 모험</item>

@@ -15926,10 +15926,21 @@ kochen
     <item suffix="4_3_dlg_start_6_lisa">"Unterrichtet" ist vielleicht ein bisschen übertrieben.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">Ein Essen zum Vergessen</item>
+    <item suffix="2_obj_1">Platziere die Schmucke Kombüse</item>
+    <item suffix="2_obj_2">Lass Kraftwerksarbeiter zu einem Weihnachtsessen in der Schmucken Kombüse gehen</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Lasst es euch auf meine Kosten schmecken, ihr Hinterwäldler!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Äh, ich nehme ein ungeöffnetes Paket Kekse.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Hört sich sicher an. Machen Sie zwei draus.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Wenn ich mir die anderen Arbeiter ansehe, würde ich sagen, machen Sie besser zweihundert draus.</item>
     <item suffix="3_dlg_end_1_burns">Lasst es euch auf meine Kosten schmecken, ihr Hinterwäldler!</item>
     <item suffix="3_dlg_end_2_homer">Äh, ich nehme ein ungeöffnetes Paket Kekse.</item>
     <item suffix="3_dlg_end_3_carl">Hört sich sicher an. Machen Sie zwei draus.</item>
     <item suffix="3_dlg_end_4_lenny">Wenn ich mir die anderen Arbeiter ansehe, würde ich sagen, machen Sie besser zweihundert draus.</item>
+    <item suffix="3_dlg_start_1_burns">Es ist Zeit für unsere jährliche Weihnachtsfeier für unsere geschätzten Kraftwerksmitarbeiter.</item>
+    <item suffix="3_dlg_start_2_burns">Wir gehen wieder in dieses leckere Restaurant, in dem wir letztes Jahr waren.</item>
+    <item suffix="3_dlg_start_3_smithers">Die "Schmucke Kombüse"? Letztes Jahr hatten siebenundvierzig Kraftwerksarbeiter anschließend Lebensmittelvergiftung.</item>
+    <item suffix="3_dlg_start_4_burns">Wofür das Restaurant die Rechnung halbiert hat. So erarbeitet man sich Kundenbindung.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">Kaktus-Barts großartiges Abenteuer</item>

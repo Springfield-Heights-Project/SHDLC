@@ -1865,6 +1865,7 @@
 			<Requirement type="building" building="IcePalace" />
 			<Requirement type="quest" quest="FunAtYourExpense" />
 			<Requirement type="quest" quest="IcePalace_NotOwnedBeforeXMAS2016" />
+			<Requirement type="time" start="XMASTwentyFourteenPtOneStart" end="XMASTwentyFourteenPtTwoEnd" not="true" />
 		</Requirements>
 		<AntiReqs behaviour="ignore">
 			<AntiReq type="building" building="IcePalace" not="true" />
@@ -1876,7 +1877,11 @@
 		<Reward money="100" xp="10" />
 	</Quest>
 	<Quest id="167509" name="ThePrincessNerd02_Perm" textpoolName="QST_ThePrincessNerd02_1_name" tags="sidequest" icon="Martin_Prince">
-		<Requirement type="quest" quest="ThePrincessNerd01Alternate_Perm" />
+		<Requirements>
+			<Requirement type="quest" quest="ThePrincessNerd01Alternate_Perm" />
+			<Requirement type="quest started" quest="ThePrincessNerd01" not="true" />
+			<Requirement type="quest started" quest="ThePrincessNerd01Alternate" not="true" />
+		</Requirements>
 		<AntiReqs behaviour="ignore">
 			<AntiReq type="building" building="IcePalace" not="true" />
 		</AntiReqs>

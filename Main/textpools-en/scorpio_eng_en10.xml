@@ -15916,10 +15916,21 @@
     <item suffix="4_3_dlg_start_6_lisa">You said “teach”, right? That might be a bit of a stretch.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">Caboose on the Loose</item>
+    <item suffix="2_obj_1">Place the Spruce Caboose</item>
+    <item suffix="2_obj_2">Make Plant Workers Attend a Holiday Dinner at the Spruce Caboose</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Feast at my expense, bumpkins!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Uh, I'll have an unopened packet of crackers.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">That sounds safe. Make it two.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Looking around at the other workers, I'd say you better make it two hundred.</item>
     <item suffix="3_dlg_end_1_burns">Feast at my expense, bumpkins!</item>
     <item suffix="3_dlg_end_2_homer">Uh, I’ll have an unopened packet of crackers.</item>
     <item suffix="3_dlg_end_3_carl">That sounds safe. Make it two.</item>
     <item suffix="3_dlg_end_4_lenny">Looking around at the other workers, I’d say you better make it two hundred.</item>
+    <item suffix="3_dlg_start_1_burns">Time to throw our annual Holiday Dinner for our valued plant workers.</item>
+    <item suffix="3_dlg_start_2_burns">Let's go back to that delightful restaurant we went to last year.</item>
+    <item suffix="3_dlg_start_3_smithers">The “Spruce Caboose”? Last year forty- seven plant workers came down with food poisoning.</item>
+    <item suffix="3_dlg_start_4_burns">For which the restaurant cut the bill in half. That's how you earn customer loyalty.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">Cactus Bart's Excellent Adventure</item>

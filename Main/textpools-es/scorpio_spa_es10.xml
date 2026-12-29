@@ -15923,10 +15923,21 @@
     <item suffix="4_3_dlg_start_6_lisa">Has dicho "enseñar", ¿verdad? Eso es pasarse un poco.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">Ferrocarril gentil</item>
+    <item suffix="2_obj_1">Colocar el Ferrocarril gentil</item>
+    <item suffix="2_obj_2">Hacer que los trabajadores vayan a la cena de Navidad en el Ferrocarril gentil</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">¡Deléitense a mi costa, paletos!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Eh, yo quiero un paquete sin abrir de galletas.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Eso parece seguro. Que sean dos.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Viendo a los demás trabajadores, yo creo que lo mejor será que nos des doscientas.</item>
     <item suffix="3_dlg_end_1_burns">¡Deléitense a mi costa, paletos!</item>
     <item suffix="3_dlg_end_2_homer">Eh, yo quiero un paquete sin abrir de galletas.</item>
     <item suffix="3_dlg_end_3_carl">Eso parece seguro. Que sean dos.</item>
     <item suffix="3_dlg_end_4_lenny">Viendo a los demás trabajadores, yo creo que lo mejor será que nos des doscientas.</item>
+    <item suffix="3_dlg_start_1_burns">Es hora de celebrar la cena de Navidad anual para nuestros valorados trabajadores de la central.</item>
+    <item suffix="3_dlg_start_2_burns">Volvamos al delicioso restaurante al que fuimos el año pasado.</item>
+    <item suffix="3_dlg_start_3_smithers">¿El "Ferrocarril gentil"? El año pasado cuarenta y siete trabajadores de la central sufrieron una intoxicación alimentaria por comer allí.</item>
+    <item suffix="3_dlg_start_4_burns">Y el restaurante nos rebajó la mitad de la factura. Así se gana la lealtad de un cliente.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">La increíble aventura de Bart cactus</item>
