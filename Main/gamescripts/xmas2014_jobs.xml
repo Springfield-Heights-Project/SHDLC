@@ -230,12 +230,18 @@
 		<Character name="Ralph" skin="LittleHelperRalph" good="true" premiumJob="true" />
 	</Job>
 	<Job id="45020" name="HugSanta" time="1h" temp="true">
-		<Requirement type="active quest" quest="SpecialHelper06_XMAS2015" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="SpecialHelper06" />
+			<Requirement type="active quest" quest="SpecialHelper06_XMAS2015" />
+		</Requirement>
 		<Location name="WiggumHouse" />
 		<Character name="Ralph" skin="LittleHelperRalph" good="true" premiumJob="true" />
 	</Job>
 	<Job id="45021" name="GetTested" time="12h" temp="true">
-		<Requirement type="active quest" quest="SpecialHelper05_XMAS2015" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="SpecialHelper05" />
+			<Requirement type="active quest" quest="SpecialHelper05_XMAS2015" />
+		</Requirement>
 		<Location name="DrHibbertFamilyPractice" />
 		<Character name="Ralph" skin="LittleHelperRalph" good="false" premiumJob="true" />
 	</Job>
