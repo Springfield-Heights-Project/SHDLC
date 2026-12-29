@@ -15922,10 +15922,21 @@
     <item suffix="4_3_dlg_start_6_lisa">Ça se saurait, si on "enseignait" quoi que ce soit à l'école.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">M. Burns déraille</item>
+    <item suffix="2_obj_1">Placez La flèche brisée</item>
+    <item suffix="2_obj_2">Conviez les ouvriers à un repas de Noël à la Flèche brisée.</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Festoyez à mes frais, gougnafiers !</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Euh... je vais prendre un paquet non entamé de biscuits salés.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Ça m'a l'air plus prudent. Moi aussi.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Vu le nombre d'autres employés, je dirais qu'il va falloir environ deux cents paquets.</item>
     <item suffix="3_dlg_end_1_burns">Festoyez à mes frais, gougnafiers !</item>
     <item suffix="3_dlg_end_2_homer">Euh… je vais prendre un paquet non entamé de biscuits salés.</item>
     <item suffix="3_dlg_end_3_carl">Ça m'a l'air plus prudent. Moi aussi.</item>
     <item suffix="3_dlg_end_4_lenny">Vu le nombre d'autres employés, je dirais qu'il va falloir environ deux cents paquets.</item>
+    <item suffix="3_dlg_start_1_burns">C'est l'heure de notre traditionnel repas de fin d'année, visant à récompenser nos fidèles employés après douze mois de dur labeur.</item>
+    <item suffix="3_dlg_start_2_burns">Nous allons retourner à cet excellent restaurant que nous avions fréquenté l'an passé.</item>
+    <item suffix="3_dlg_start_3_smithers">La flèche brisée ? L'année dernière, quarante-sept employés sont revenus de ce restaurant en souffrant d'une intoxication alimentaire.</item>
+    <item suffix="3_dlg_start_4_burns">Et le restaurant a divisé l'addition par deux. Voilà comment on fidélise le client.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">L’incroyable aventure de Bart Cactus</item>

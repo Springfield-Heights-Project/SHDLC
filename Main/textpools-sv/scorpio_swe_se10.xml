@@ -15918,10 +15918,21 @@
     <item suffix="4_3_dlg_start_6_lisa">Lära oss … Hoppas inte på för mycket.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">En vagn på rymmen</item>
+    <item suffix="2_obj_1">Placera ut granvagnen</item>
+    <item suffix="2_obj_2">Få kraftverksarbetare att gå på julmiddag på Spruce Caboose</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Ät, jag bjuder!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Öh, jag tar ett oöppnat kexpaket.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Det låter säkert. Jag tar ett sånt jag med.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Med tanke på alla arbetarna är det nog bäst att vi tar tvåhundra.</item>
     <item suffix="3_dlg_end_1_burns">Ät, jag bjuder!</item>
     <item suffix="3_dlg_end_2_homer">Öh, jag tar ett oöppnat kexpaket.</item>
     <item suffix="3_dlg_end_3_carl">Det låter säkert. Jag tar ett sånt jag med.</item>
     <item suffix="3_dlg_end_4_lenny">Med tanke på alla arbetarna är det nog bäst att vi tar tvåhundra.</item>
+    <item suffix="3_dlg_start_1_burns">Dags för julmiddagen med våra högst värderade kraftverksanställda.</item>
+    <item suffix="3_dlg_start_2_burns">Vi går tillbaka till den där trevliga restaurangen som vi åt på förra året.</item>
+    <item suffix="3_dlg_start_3_smithers">Spruce Caboose? Förra året fick fyrtiosju medarbetare matförgiftning.</item>
+    <item suffix="3_dlg_start_4_burns">Där restaurangen halverar notan. Det är så man får tillbaka kunder.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">Kaktus-Barts otroliga äventyr</item>

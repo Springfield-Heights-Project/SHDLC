@@ -15934,10 +15934,21 @@
     <item suffix="4_3_dlg_start_6_lisa">你说“教”，对吧？这可能有些牵强。</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">《脱节的列车》</item>
+    <item suffix="2_obj_1">放置云杉号列车</item>
+    <item suffix="2_obj_2">让工人到云杉号列车上参加节日晚宴</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">我请客，土包子！</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">哦，我来一包没开口的鞭炮。</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">听起来很安全，来两包吧。</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">看看周围别的工人，你最好来两百包。</item>
     <item suffix="3_dlg_end_1_burns">我请客，土包子！</item>
     <item suffix="3_dlg_end_2_homer">哦，我来一包没开口的饼干。</item>
     <item suffix="3_dlg_end_3_carl">听起来很安全，来两包吧。</item>
     <item suffix="3_dlg_end_4_lenny">看看周围别的工人，你最好来两百包。</item>
+    <item suffix="3_dlg_start_1_burns">为我们尊贵的工人举办年度节日晚宴的时间到了。</item>
+    <item suffix="3_dlg_start_2_burns">去年那个餐厅不错，我们还去吧。</item>
+    <item suffix="3_dlg_start_3_smithers">“云杉号列车”？去年工人从上边下来后，有47人食物中毒。</item>
+    <item suffix="3_dlg_start_4_burns">那个餐厅减免了一半账单，这是他们维护顾客忠诚度的方法。</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">《仙人掌Bart奇遇记》</item>

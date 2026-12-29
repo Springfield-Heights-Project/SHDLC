@@ -15917,10 +15917,21 @@
     <item suffix="4_3_dlg_start_6_lisa">Sa du «undervise»? Det er kanskje å dra det litt langt.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">Caboose på rømmen</item>
+    <item suffix="2_obj_1">Plasser Caboose på rømmen</item>
+    <item suffix="2_obj_2">Få kraftverksansatte til å dra på julemiddag på Spruce Caboose</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Spis på min regning, knotter!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Øh, jeg tar en uåpnet pakke med kjeks.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Det høres trygt ut. Vi sier to.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Når jeg ser på de andre arbeiderne, så tror jeg det er best vi sier to hundre.</item>
     <item suffix="3_dlg_end_1_burns">Spis på min regning, knotter!</item>
     <item suffix="3_dlg_end_2_homer">Øh, jeg tar en uåpnet pakke med kjeks.</item>
     <item suffix="3_dlg_end_3_carl">Det høres trygt ut. Vi sier to.</item>
     <item suffix="3_dlg_end_4_lenny">Når jeg ser på de andre arbeiderne, så tror jeg det er best vi sier to hundre.</item>
+    <item suffix="3_dlg_start_1_burns">På tide å ha den årlige julemiddagen for våre kjære arbeidere.</item>
+    <item suffix="3_dlg_start_2_burns">La oss dra tilbake til den herlige restauranten vi var på for et år siden.</item>
+    <item suffix="3_dlg_start_3_smithers">Spruce Caboose? I fjor var det 47 ansatte som ble matforgiftet.</item>
+    <item suffix="3_dlg_start_4_burns">Der de kuttet regningen i to. Det er sånn du får lojale kunder.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">Kaktus-Barts utmerkede eventyr</item>

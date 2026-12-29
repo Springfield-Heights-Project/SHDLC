@@ -15923,10 +15923,21 @@
     <item suffix="4_3_dlg_start_6_lisa">Du sagde "undervise", ikke? Det er måske at strække den lidt.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">Den afsporede spisevogn</item>
+    <item suffix="2_obj_1">Placer Spruce Caboose</item>
+    <item suffix="2_obj_2">Få kraftværksarbejdere til at gå til julemiddag på Spruce Caboose</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Æd løs på min regning, bondeknolde!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Øh, jeg vil gerne bede om en uåbnet pakke kiks.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Det lyder sikkert. Vi siger to af dem.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Du skal nok sige to hundrede. Se lige på de andre arbejdere.</item>
     <item suffix="3_dlg_end_1_burns">Æd løs på min regning, bondeknolde!</item>
     <item suffix="3_dlg_end_2_homer">Øh, jeg vil gerne bede om en uåbnet pakke kiks.</item>
     <item suffix="3_dlg_end_3_carl">Det lyder sikkert. Vi siger to af dem.</item>
     <item suffix="3_dlg_end_4_lenny">Du skal nok sige to hundrede. Se lige på de andre arbejdere.</item>
+    <item suffix="3_dlg_start_1_burns">Det er tid til at holde den årlige julemiddag for vores værdifulde kraftværksarbejdere.</item>
+    <item suffix="3_dlg_start_2_burns">Lad os gå på den dejlige restaurant igen, hvor vi var sidste år.</item>
+    <item suffix="3_dlg_start_3_smithers">"Spruce Caboose"? Syvogfyrre af værkets ansatte fik madforgiftning sidste år.</item>
+    <item suffix="3_dlg_start_4_burns">Derfor slog restauranten halvtreds procent af. Det er sådan, man vinder kundernes loyalitet.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">Kaktus-Barts vilde eventyr</item>

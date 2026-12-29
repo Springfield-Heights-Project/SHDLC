@@ -15924,10 +15924,21 @@
     <item suffix="4_3_dlg_start_6_lisa">"Insegnare" è un po' un parolone, in questo caso…</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">Vagone sciolto</item>
+    <item suffix="2_obj_1">Piazza lo Spruce Caboose</item>
+    <item suffix="2_obj_2">Manda i lavoratori della centrale a una cena natalizia allo Spruce Caboose</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Mangiate a mie spese, zoticoni!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Uh, prenderò un pacchetto di cracker ancora chiuso.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Sembra sicuro. Prendine due.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Osservando gli altri impiegati direi che possiamo prenderne duecento.</item>
     <item suffix="3_dlg_end_1_burns">Mangiate a mie spese, zoticoni!</item>
     <item suffix="3_dlg_end_2_homer">Uh, prenderò un pacchetto di cracker ancora chiuso.</item>
     <item suffix="3_dlg_end_3_carl">Sembra sicuro. Prendine due.</item>
     <item suffix="3_dlg_end_4_lenny">A giudicare dall'espressione di tutti gli altri, direi che possiamo prenderne duecento.</item>
+    <item suffix="3_dlg_start_1_burns">È ora di organizzare la cena annuale natalizia per i nostri preziosi lavoratori della centrale.</item>
+    <item suffix="3_dlg_start_2_burns">Torniamo a quel delizioso ristorante dove andammo l'anno scorso.</item>
+    <item suffix="3_dlg_start_3_smithers">Lo “Spruce Caboose”? L'anno scorso quarantasette lavoratori della centrale hanno subito un'intossicazione alimentare.</item>
+    <item suffix="3_dlg_start_4_burns">Quello dove tagliano a metà il conto. Un ottimo metodo di fidelizzazione dei clienti.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">Il mitico viaggio di Bart cactus</item>

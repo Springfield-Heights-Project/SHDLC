@@ -15922,10 +15922,21 @@
     <item suffix="4_3_dlg_start_6_lisa">“Öğretmek” dedin değil mi? Bu kavram epey geniş tabii.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">Raydan Çıkmış Tren</item>
+    <item suffix="2_obj_1">Spruce Caboose'u Yerleştir</item>
+    <item suffix="2_obj_2">Fabrika İşçilerinin Spruce Caboose'ta Bir Bayram Yemeğine Katılmasını Sağla</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Benim üzerimden ziyafet çekin, hödükler!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">Şey, ben açılmamış bir paket kraker alacağım.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Bu kulağa güvenli gibi geliyor. İki olsun.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Etraftaki diğer işçilere bakınca, onu iki yüz yapsan iyi olur derim.</item>
     <item suffix="3_dlg_end_1_burns">Benim üzerimden ziyafet çekin, hödükler!</item>
     <item suffix="3_dlg_end_2_homer">Şey, ben açılmamış bir paket kraker alacağım.</item>
     <item suffix="3_dlg_end_3_carl">Bu kulağa güvenli gibi geliyor. İki olsun.</item>
     <item suffix="3_dlg_end_4_lenny">Etraftaki diğer işçilere bakınca, onu iki yüz yapsan iyi olur derim.</item>
+    <item suffix="3_dlg_start_1_burns">Değerli tesis işçilerimiz için yıllık Bayram Yemeğini verme zamanı geldi.</item>
+    <item suffix="3_dlg_start_2_burns">Hadi geçen yıl gittiğimiz o hoş lokantaya tekrar gidelim.</item>
+    <item suffix="3_dlg_start_3_smithers">“Spruce Caboose” mu? Geçen yıl kırk yedi tesis işçisi gıda zehirlenmesi geçirdi.</item>
+    <item suffix="3_dlg_start_4_burns">Ki o yemek için lokanta faturada yarı yarıya indirim yapmıştı. İşte müşteri sadakati böyle kazanılır.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">Kaktüs Bart'ın Mükemmel Macerası</item>

@@ -15922,10 +15922,21 @@
     <item suffix="4_3_dlg_start_6_lisa">Ты сказала "учат"? Процесс этот можно так назвать с большой натяжкой.</item>
   </group>
   <group prefix="qst_cabooseontheloose_">
+    <item suffix="1_name">Белая ворона</item>
+    <item suffix="2_obj_1">Поставить "Экспресс-люкс"</item>
+    <item suffix="2_obj_2">Отправить работников электростанции на праздничный обед в "Экспресс-люкс"</item>
+    <item suffix="3_dlg_all_obj_started_1_burns">Учитесь на моём опыте, простофили!</item>
+    <item suffix="3_dlg_all_obj_started_2_homer">О, у меня тут целая упаковка крекеров, даже не распакованная ещё.</item>
+    <item suffix="3_dlg_all_obj_started_3_carl">Вроде бы это безопасно. Я тоже буду.</item>
+    <item suffix="3_dlg_all_obj_started_4_lenny">Оглянись вокруг, тут полно и других работников. Уверен, они тоже захотят.</item>
     <item suffix="3_dlg_end_1_burns">Учитесь на моём опыте, простофили!</item>
     <item suffix="3_dlg_end_2_homer">О, у меня тут целая упаковка крекеров, даже не распакованная ещё.</item>
     <item suffix="3_dlg_end_3_carl">Вроде бы это безопасно. Я тоже буду.</item>
     <item suffix="3_dlg_end_4_lenny">Оглянись вокруг, тут полно и других работников. Уверен, они тоже захотят.</item>
+    <item suffix="3_dlg_start_1_burns">Пора устроить ежегодный праздничный обед для наших дорогих работников электростанции.</item>
+    <item suffix="3_dlg_start_2_burns">Давайте пойдём в тот замечательный ресторан, в котором мы были в прошлом году.</item>
+    <item suffix="3_dlg_start_3_smithers">"Экспресс-люкс"? В прошлом году сорок семь работников слегли с пищевым отравлением.</item>
+    <item suffix="3_dlg_start_4_burns">Ради этого ресторан сократил счёт в два раза. Вот как надо зарабатывать лояльность клиентов.</item>
   </group>
   <group prefix="qst_cactusbartsexcellentadventure_">
     <item suffix="1_name">Замечательные приключения Барта-кактуса</item>
