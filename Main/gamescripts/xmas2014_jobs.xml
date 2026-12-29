@@ -383,13 +383,19 @@
 		<Character name="Bart" good="true" />
 	</Job>
 	<Job id="45190" name="ArgueAboutSequels" time="2h">
-		<Requirement type="active quest" quest="AllSequelsArentEqual_Alt" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="AllSequelsArentEqual" />
+			<Requirement type="active quest" quest="AllSequelsArentEqual_Alt" />
+		</Requirement>
 		<Location name="SequelStop" />
 		<CharacterGroup name="RegularCharacters" good="false" premiumJob="true" />
 		<CharacterGroup name="PremiumCharacters" good="false" premiumJob="true" />
 	</Job>
 	<Job id="45191" name="TryToScoreAFreeSequel" time="2h">
-		<Requirement type="active quest" quest="AllSequelsArentEqual_Alt" />
+		<Requirement type="conditional" logic="OR">
+			<Requirement type="active quest" quest="AllSequelsArentEqual" />
+			<Requirement type="active quest" quest="AllSequelsArentEqual_Alt" />
+		</Requirement>
 		<Location name="SequelStop" />
 		<Character name="Homer" good="true" premiumJob="true" />
 	</Job>
