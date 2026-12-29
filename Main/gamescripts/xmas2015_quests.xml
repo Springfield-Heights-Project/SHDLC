@@ -2188,6 +2188,7 @@
 			<Requirement type="character" name="Ralph" unlockedskin="LittleHelperRalph" />
 			<Requirement type="quest" quest="DoesntHaveLittleHelperRalphPreXMAS2015" />
 			<Requirement type="quest started" quest="SpecialHelper01" not="true" />
+			<Requirement type="time" start="XMASTwentyFourteenPtOneStart" end="XMASTwentyFourteenPtTwoEnd" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper01_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2200,6 +2201,7 @@
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper01_XMAS2015" />
 			<Requirement type="quest started" quest="SpecialHelper02" not="true" />
+			<Requirement type="quest started" quest="SpecialHelper01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper02_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2214,6 +2216,7 @@
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper02_XMAS2015" />
 			<Requirement type="quest started" quest="SpecialHelper03" not="true" />
+			<Requirement type="quest started" quest="SpecialHelper01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper03_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2227,6 +2230,7 @@
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper03_XMAS2015" />
 			<Requirement type="quest started" quest="SpecialHelper04" not="true" />
+			<Requirement type="quest started" quest="SpecialHelper01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper04_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2239,6 +2243,7 @@
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper04_XMAS2015" />
 			<Requirement type="quest started" quest="SpecialHelper05" not="true" />
+			<Requirement type="quest started" quest="SpecialHelper01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper05_Start" triggerType="character" character="Ralph" />
 		<Objectives>
@@ -2252,6 +2257,7 @@
 			<Requirement type="level" level="26" />
 			<Requirement type="quest" quest="SpecialHelper05_XMAS2015" />
 			<Requirement type="quest started" quest="SpecialHelper06" not="true" />
+			<Requirement type="quest started" quest="SpecialHelper01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2014_Scripts" name="SpecialHelper06_Start" triggerType="character" character="Ralph" />
 		<Objectives>
