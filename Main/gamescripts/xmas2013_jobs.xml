@@ -972,14 +972,20 @@
 	</Job>
 	<Job id="8076" name="WorkOnTheWeapon" time="12h" temp="true">
 		<Requirements>
-			<Requirement type="active quest" quest="AHolidayHymn04_XMAS2015" />
+			<Requirement type="conditional" logic="OR">
+				<Requirement type="active quest" quest="AHolidayHymn04" />
+				<Requirement type="active quest" quest="AHolidayHymn04_XMAS2015" />
+			</Requirement>
 		</Requirements>
 		<Location name="PowerPlantLot" />
 		<Character name="Burns" skin="EbenezerBurns" good="true" />
 	</Job>
 	<Job id="8077" name="BlastHolidaySpirits" time="24h" temp="true">
 		<Requirements>
-			<Requirement type="active quest" quest="AHolidayHymn05_XMAS2015" />
+			<Requirement type="conditional" logic="OR">
+				<Requirement type="active quest" quest="AHolidayHymn05" />
+				<Requirement type="active quest" quest="AHolidayHymn05_XMAS2015" />
+			</Requirement>
 		</Requirements>
 		<Location name="PowerPlantLot" />
 		<Character name="Burns" skin="EbenezerBurns" good="true" />
