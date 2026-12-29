@@ -2055,6 +2055,7 @@
 			<Requirement type="level" level="11" />
 			<Requirement type="character" name="Burns" unlockedskin="EbenezerBurns" />
 			<Requirement type="quest" quest="DoesntHaveEbenezerBurnsPreXMAS2015" />
+			<Requirement type="time" start="XMASTwentyFourteenPtOneStart" end="XMASTwentyFourteenPtTwoEnd" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2013_Scripts" name="AHolidayHymn01_Start" triggerType="character" character="Burns" />
 		<Objectives>
@@ -2066,6 +2067,7 @@
 		<Requirements>
 			<Requirement type="level" level="11" />
 			<Requirement type="quest" quest="AHolidayHymn01_XMAS2015" />
+			<Requirement type="quest started" quest="AHolidayHymn01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2013_Scripts" name="AHolidayHymn02_Start" triggerType="character" character="Burns" />
 		<Objectives>
@@ -2077,6 +2079,7 @@
 		<Requirements>
 			<Requirement type="level" level="11" />
 			<Requirement type="quest" quest="AHolidayHymn02_XMAS2015" />
+			<Requirement type="quest started" quest="AHolidayHymn01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2013_Scripts" name="AHolidayHymn03_Start" triggerType="character" character="Burns" />
 		<Objectives>
@@ -2088,6 +2091,7 @@
 		<Requirements>
 			<Requirement type="level" level="11" />
 			<Requirement type="quest" quest="AHolidayHymn03_XMAS2015" />
+			<Requirement type="quest started" quest="AHolidayHymn01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2013_Scripts" name="AHolidayHymn04_Start" triggerType="character" character="Burns" />
 		<Objectives>
@@ -2099,6 +2103,7 @@
 		<Requirements>
 			<Requirement type="level" level="11" />
 			<Requirement type="quest" quest="AHolidayHymn04_XMAS2015" />
+			<Requirement type="quest started" quest="AHolidayHymn01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2013_Scripts" name="AHolidayHymn05_Start" triggerType="character" character="Burns" />
 		<Objectives>
@@ -2120,6 +2125,7 @@
 			<Requirement type="level" level="5" />
 			<Requirement type="character" name="Ned" unlockedskin="SantaSuit" />
 			<Requirement type="quest" quest="DoesntHaveSantaFlandersPreXMAS2015" />
+			<Requirement type="time" start="XMASTwentyFourteenPtOneStart" end="XMASTwentyFourteenPtTwoEnd" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2013_Scripts" name="FlandersDualColoredDreamcoat01_Start" triggerType="character" character="Ned" />
 		<Objectives>
@@ -2132,6 +2138,7 @@
 		<Requirements>
 			<Requirement type="level" level="9" />
 			<Requirement type="quest" quest="FlandersDualColoredDreamcoat01_XMAS2015" />
+			<Requirement type="quest started" quest="FlandersDualColoredDreamcoat01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2013_Scripts" name="FlandersDualColoredDreamcoat02_Start" triggerType="character" character="Ned" />
 		<Objectives>
@@ -2144,6 +2151,7 @@
 		<Requirements>
 			<Requirement type="level" level="14" />
 			<Requirement type="quest" quest="FlandersDualColoredDreamcoat02_XMAS2015" />
+			<Requirement type="quest started" quest="FlandersDualColoredDreamcoat01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2013_Scripts" name="FlandersDualColoredDreamcoat03_Start" triggerType="character" character="Ned" />
 		<Objectives>
@@ -2155,6 +2163,7 @@
 		<Requirements>
 			<Requirement type="level" level="14" />
 			<Requirement type="quest" quest="FlandersDualColoredDreamcoat03_XMAS2015" />
+			<Requirement type="quest started" quest="FlandersDualColoredDreamcoat01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2013_Scripts" name="FlandersDualColoredDreamcoat04_Start" triggerType="character" character="Ned" />
 		<Objectives>
@@ -2166,6 +2175,7 @@
 		<Requirements>
 			<Requirement type="level" level="14" />
 			<Requirement type="quest" quest="FlandersDualColoredDreamcoat04_XMAS2015" />
+			<Requirement type="quest started" quest="FlandersDualColoredDreamcoat01" not="true" />
 		</Requirements>
 		<StartScript package="XMAS2013_Scripts" name="FlandersDualColoredDreamcoat05_Start" triggerType="character" character="Ned" />
 		<Objectives>
